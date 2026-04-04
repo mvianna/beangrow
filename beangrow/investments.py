@@ -354,17 +354,25 @@ def handle_stock_exchange(entry: data.Directive, account: Account) -> List[CashF
             flows.append(cf)
     return flows
 
+def match_accounts_for_investment(inv: Investment) -> Set[Account]:
+    match_accounts: Set[Account] = set()
+    match_accounts.add(inv.assetaccount)
+    match_accounts.update(inv.dividendaccounts)
+    match_accounts.update(inv.matchaccounts)
+    return match_accounts
 
 def extract_transactions_for_account(entries: data.Entries,
-                                     config: Investment) -> List[data.Transaction]:
+                                     investment: Investment) -> List[data.Transaction]:
     """Get the list of transactions affecting an investment account."""
-    match_accounts = set([config.asset_account])
-    match_accounts.update(config.dividend_accounts)
-    match_accounts.update(config.match_accounts)
+    match_accounts = match_accounts_for_investment(investment)
     return [entry
             for entry in data.filter_txns(entries)
             if any(posting.account in match_accounts
                    for posting in entry.postings)]
+
+def investment_key(investment: Investment) -> Account:
+    # For now, identity is still the asset account
+    return investment.assetaccount
 
 
 def process_account_entries(entries: data.Entries,
@@ -372,7 +380,7 @@ def process_account_entries(entries: data.Entries,
                             investment: Investment,
                             check_explicit_flows: bool) -> AccountData:
     """Process a single account."""
-    account = investment.asset_account
+    account = investment_key(investment.asset_account)
     logging.debug("Processing account: %s", account)
 
     # Extract the relevant transactions.
