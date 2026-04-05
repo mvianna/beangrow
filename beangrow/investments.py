@@ -39,6 +39,7 @@ from beangrow.config_pb2 import Config
 from beangrow.config_pb2 import Investment
 from beangrow.config_pb2 import InvestmentConfig
 
+from icecream import ic
 
 # Basic type aliases.
 Account = str
@@ -80,17 +81,19 @@ class Cat(enum.Enum):
 # Al list of dated cash flows. This is the unit that this program operates in,
 # the sanitized time-series that allows us to compute returns.
 CashFlow = typing.NamedTuple("CashFlow", [
+    ("id", str),            # Investment id
     ("date", Date),
     ("amount", Amount),     # The amount of the cashflow.
     ("is_dividend", bool),  # True if the flow is a dividend.
     ("source", str),        # Source of this cash flow.
-    ("account", Account),   # Asset account for which this was generated.
+    ("account", Optional[Account]),   # Asset account for which this was generated.
     ("transaction", Optional[data.Transaction])  # Source transaction of this cash flow.
 ])
 
 
 # All flow information associated with an account.
 AccountData = typing.NamedTuple("AccountData", [
+    ('id', str),
     ('account', Account),
     ('currency', Currency),
     ('cost_currency', Currency),
@@ -168,7 +171,7 @@ def get_description(signature):
 
 
 def produce_cash_flows_general(entry: data.Directive,
-                               account: Account) -> List[CashFlow]:
+                               id: str) -> List[CashFlow]:
     """Produce cash flows using a generalized rule."""
     has_dividend = any(posting.meta["category"] == Cat.DIVIDEND
                        for posting in entry.postings)
@@ -177,15 +180,15 @@ def produce_cash_flows_general(entry: data.Directive,
         category = posting.meta["category"]
         if category == Cat.CASH:
             assert not posting.cost
-            cf = CashFlow(entry.date, convert.get_weight(posting), has_dividend,
-                          "cash", account, entry)
+            cf = CashFlow(id, entry.date, convert.get_weight(posting), has_dividend,
+                          "cash", None, entry)
             posting.meta["flow"] = cf
             flows.append(cf)
 
         elif category == Cat.OTHERASSET:
             # If the account deposits other assets, count this as an outflow.
-            cf = CashFlow(entry.date, convert.get_weight(posting), False,
-                          "other", account, entry)
+            cf = CashFlow(id, entry.date, convert.get_weight(posting), False,
+                          "other", None, entry)
             posting.meta["flow"] = cf
             flows.append(cf)
 
@@ -193,12 +196,12 @@ def produce_cash_flows_general(entry: data.Directive,
             # This handles a reinvested dividend. This transaction can
             # be split into two cash flows: one for the dividend itself, 
             # and one for the reinvestment            # 
-            cf = CashFlow(entry.date, convert.get_weight(posting), has_dividend,
-                          "dividend", account, entry)
+            cf = CashFlow(id, entry.date, convert.get_weight(posting), has_dividend,
+                          "dividend", None, entry)
             posting.meta["flow"] = cf
             flows.append(cf)
-            cf = CashFlow(entry.date, -convert.get_weight(posting), False,
-                          "reinvest", account, entry)
+            cf = CashFlow(id, entry.date, -convert.get_weight(posting), False,
+                          "reinvest", None, entry)
             posting.meta["flow"] = cf
             flows.append(cf)
 
@@ -356,23 +359,63 @@ def handle_stock_exchange(entry: data.Directive, account: Account) -> List[CashF
 
 def match_accounts_for_investment(inv: Investment) -> Set[Account]:
     match_accounts: Set[Account] = set()
-    match_accounts.add(inv.assetaccount)
-    match_accounts.update(inv.dividendaccounts)
-    match_accounts.update(inv.matchaccounts)
+    match_accounts.add(inv.asset_account)
+    match_accounts.update(inv.dividend_accounts)
+    match_accounts.update(inv.cash_accounts)
+    # TODO links; metafield key-value pairs
     return match_accounts
 
 def extract_transactions_for_account(entries: data.Entries,
                                      investment: Investment) -> List[data.Transaction]:
-    """Get the list of transactions affecting an investment account."""
-    match_accounts = match_accounts_for_investment(investment)
-    return [entry
-            for entry in data.filter_txns(entries)
-            if any(posting.account in match_accounts
-                   for posting in entry.postings)]
+    """Get transactions for an investment, identified by asset_account + currency.
 
-def investment_key(investment: Investment) -> Account:
-    # For now, identity is still the asset account
-    return investment.assetaccount
+    Includes:
+    - Transactions with a posting matching asset_account and currency.
+    - Transactions tagged with investment_id matching investment.id.
+    - Any transaction sharing a link with the above.
+    """
+    def is_direct_match(entry: data.Transaction) -> bool:
+
+        has_asset_posting = False
+        if investment.asset_account and investment.currency:
+            has_asset_posting = any(
+                posting.account == investment.asset_account
+                and posting.units.currency == investment.currency
+                for posting in entry.postings
+            )
+        elif investment.asset_account:
+            has_asset_posting = any(
+                posting.account == investment.asset_account
+                for posting in entry.postings
+            )
+        elif investment.currency:
+            has_asset_posting = any(
+                posting.units.currency == investment.currency
+                for posting in entry.postings
+            )
+
+        has_investment_id = \
+            entry.meta.get("investment_id") == investment.id
+        
+        return has_asset_posting or has_investment_id
+
+    all_txns = list(data.filter_txns(entries))
+    initial = [entry for entry in all_txns if is_direct_match(entry)]
+
+    links_in_initial = set()
+    for entry in initial:
+        links_in_initial.update(entry.links)
+
+    if links_in_initial:
+        initial_ids = {id(e) for e in initial}
+        linked = [
+            entry for entry in all_txns
+            if id(entry) not in initial_ids and bool(entry.links & links_in_initial)
+        ]
+    else:
+        linked = []
+
+    return initial + linked
 
 
 def process_account_entries(entries: data.Entries,
@@ -380,13 +423,15 @@ def process_account_entries(entries: data.Entries,
                             investment: Investment,
                             check_explicit_flows: bool) -> AccountData:
     """Process a single account."""
-    account = investment_key(investment.asset_account)
-    logging.debug("Processing account: %s", account)
+    investment_id = investment.id
+    account = investment.asset_account
+    logging.debug("Processing investment account: %s", investment_id)
 
     # Extract the relevant transactions.
+    # ic(entries)
     transactions = extract_transactions_for_account(entries, investment)
     if not transactions:
-        logging.warning("No transactions for %s; skipping.", account)
+        logging.warning("No transactions for investment %s; skipping.", investment_id)
         return None
 
     # Categorize the set of accounts encountered in the filtered transactions.
@@ -415,7 +460,7 @@ def process_account_entries(entries: data.Entries,
                     balance.add_position(posting)
 
         # Compute the cash flows associated with the transaction.
-        flows_general = produce_cash_flows_general(entry, account)
+        flows_general = produce_cash_flows_general(entry, investment_id)
         if check_explicit_flows:
             # Attempt the explicit method.
             flows_explicit = produce_cash_flows_explicit(entry, account)
@@ -446,13 +491,13 @@ def process_account_entries(entries: data.Entries,
     # Compute the final balance.
     balance = compute_balance_at(decorated_transactions)
 
-    return AccountData(account, currency, cost_currency, comm, opn, cls,
+    return AccountData(investment.id, investment.asset_account, currency, cost_currency, comm, opn, cls,
                        cash_flows, decorated_transactions, balance, catmap)
 
 
 def prune_entries(entries: data.Entries, config: Config) -> data.Entries:
-    """Prune the list of entries to exclude all transactions that include a
-    commodity name in at least one of its postings. This speeds up the
+    """Prune the list of entries to exclude all transactions that don't have 
+    commodity names in at least one of its postings. This speeds up the
     recovery process by removing the majority of non-trading transactions."""
 
     commodities = set(aconfig.currency for aconfig in config.investments.investment)
@@ -460,8 +505,8 @@ def prune_entries(entries: data.Entries, config: Config) -> data.Entries:
     for aconfig in config.investments.investment:
         accounts.add(aconfig.asset_account)
         accounts.update(aconfig.dividend_accounts)
-        accounts.update(aconfig.match_accounts)
-
+        accounts.update(aconfig.cash_accounts)
+        # ic(aconfig, aconfig.asset_account, aconfig.dividend_accounts, aconfig.cash_accounts, accounts)
     return [entry
             for entry in entries
             if ((isinstance(entry, data.Commodity) and
@@ -582,7 +627,7 @@ def extract(entries: data.Entries,
             config: Config,
             end_date: Date,
             check_explicit_flows: bool,
-            output_dir: str) -> Dict[Account, AccountData]:
+            output_dir: str) -> Dict[str, AccountData]:
     """Extract data from the list of entries."""
     # Note: It might be useful to have an option for "the end of its history"
     # for Ledger that aren't updated up to today.
@@ -594,19 +639,22 @@ def extract(entries: data.Entries,
                    if entry.date < end_date]
 
     # Prune the list of entries for performance.
-    pruned_entries = prune_entries(entries, config)
+    # pruned_entries = prune_entries(entries, config)
+    # ic(pruned_entries)
+    pruned_entries = entries
 
     # Process all the accounts.
     account_data = [process_account_entries(pruned_entries, config.investments, aconfig,
                                             check_explicit_flows)
                     for aconfig in config.investments.investment]
+    ic(account_data, config.investments.investment)
     account_data = list(filter(None, account_data))
-    account_data_map = {ad.account: ad for ad in account_data}
+    account_data_map = {ad.id: ad for ad in account_data}
 
     if output_dir:
         # Write out a details file for each account for debugging.
         for ad in account_data_map.values():
-            basename = path.join(output_dir, ad.account.replace(":", "_"))
+            basename = path.join(output_dir, ad.id)
             write_account_file(dcontext, ad, basename + ".org")
 
         # Output transactions for each type (for debugging).

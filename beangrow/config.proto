@@ -39,8 +39,8 @@ message Investment {
   // Account containing assets of the investmnet. This is the key name for it.
   optional string asset_account = 2;
 
-  // Account names allowing us to figure out this is a dividend. Typicaslly the
-  // dividend income account. posting to this account).
+  // Account names allowing us to figure out this is a dividend. Typically the
+  // dividend income account. posting to this account.
   repeated string dividend_accounts = 3;
 
   // Other account names to include (if a transaction has at least one posting
@@ -49,6 +49,8 @@ message Investment {
 
   // Cash accounts to generate flows for.
   repeated string cash_accounts = 5;
+
+  required string id = 6;
 }
 
 //------------------------------------------------------------------------------

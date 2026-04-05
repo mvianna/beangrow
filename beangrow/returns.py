@@ -302,6 +302,7 @@ def truncate_cash_flows( # noqa: C901
             if cost_position:
                 end_flows.append(
                     CashFlow(
+                        account_data.id,
                         date_end,
                         cost_position.units,
                         False,  # noqa: FBT003

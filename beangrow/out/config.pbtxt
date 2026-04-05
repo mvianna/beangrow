@@ -1,0 +1,23 @@
+investments {
+  investment {
+    currency: "GGBRR200"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton"
+    id: "gerdau"
+  }
+  investment {
+    currency: "TUPYI145"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton"
+    id: "tupy"
+  }
+}
+groups {
+  group {
+    name: "Long Combo"
+    investment: "gerdau"
+    investment: "tupy"
+    currency: "BRL"
+  }
+}
+

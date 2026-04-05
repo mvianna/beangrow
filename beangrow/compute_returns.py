@@ -19,6 +19,7 @@ from beangrow import investments
 from beangrow import reports
 from beangrow import config as configlib
 
+from icecream import ic
 
 def main():
     """Top-level function."""
@@ -58,8 +59,8 @@ def main():
 
     args = parser.parse_args()
     if args.verbose:
-        logging.basicConfig(level=logging.DEBUG, format='%(levelname)-8s: %(message)s')
-        logging.getLogger('matplotlib.font_manager').disabled = True
+        logging.basicConfig(level=logging.INFO, format='%(levelname)-8s: %(message)s')
+        logging.getLogger('matplotlib.font_manager').disabled = False
 
     # Figure out end date.
     end_date = args.end_date or datetime.date.today()
@@ -68,10 +69,12 @@ def main():
     logging.info("Reading ledger: %s", args.ledger)
     entries, _, options_map = loader.load_file(args.ledger)
     accounts = getters.get_accounts(entries)
+    ic(accounts)
     dcontext = options_map['dcontext']
 
     # Load, filter and expand the configuration.
     config = configlib.read_config(args.config, args.filter_reports, accounts)
+    ic(config)
     os.makedirs(args.output, exist_ok=True)
     with open(path.join(args.output, "config.pbtxt"), "w") as efile:
         print(config, file=efile)

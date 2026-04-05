@@ -13,6 +13,7 @@ from google.protobuf import text_format
 
 from beangrow.config_pb2 import Config
 
+from icecream import ic
 
 # Basic type aliases.
 Account = str
@@ -52,7 +53,7 @@ def read_config_from_string(config_string: str,
         investment.cash_accounts[:] = expand_globs(investment.cash_accounts, accounts)
 
     # Expand investment names.
-    investment_names = [investment.asset_account
+    investment_names = [investment.id
                         for investment in config.investments.investment]
     for report in config.groups.group:
         report.investment[:] = expand_globs(report.investment, investment_names)
@@ -72,7 +73,7 @@ def read_config_from_string(config_string: str,
                            for inv in report.investment)
     investments = [invest
                    for invest in config.investments.investment
-                   if invest.asset_account in used_investments]
+                   if invest.id in used_investments]
     del config.investments.investment[:]
     config.investments.investment.extend(investments)
 
@@ -83,7 +84,8 @@ def read_config(config_filename: str,
                 filter_reports: List[str],
                 accounts: List[Account]) -> Config:
     # Read the file.
-    with open(config_filename, "r") as infile:
+    with open(config_filename, "r", encoding="utf-8") as infile:
         config_string = infile.read()
+        # ic(config_string)
 
     return read_config_from_string(config_string, filter_reports, accounts)
