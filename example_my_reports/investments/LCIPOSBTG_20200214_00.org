@@ -1,0 +1,65 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Investimentos:Renda-fixa:Pós:Bs2
+Balance: ()
+** Category map
+
+
+{'Assets:Bs2:Cc-inv': <Cat.CASH: 2>,
+ 'Assets:Investimentos:Renda-fixa:Pós:Bs2': <Cat.ASSET: 1>,
+ 'Income:Investimentos:Renda-fixa:Pós': <Cat.INCOME: 5>}
+
+
+
+** Transactions
+
+2021-09-14 * "Aplicação LCI Pós BTG Pactual"
+  signature: "ASSET_CASH"
+  Assets:Bs2:Cc-inv                        -15000.00 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='LCIPOSBTG_20200214_00', date=datetime.date(2021, 9, 14), amount=-15000.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bs2_invest.beancount', 'lineno': 28, '__tolerances__': {'BRL': Decimal('0.005'), 'LCIPOSBTG': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2021, 9, 14), flag='*', payee=None, narration='Aplicação LCI Pós BTG Pactual', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Bs2:Cc-inv', units=-15000.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bs2_invest.beancount', 'lineno': 29, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='LCIPOSBTG_20200214_00', date=datetime.date(2021, 9, 14), amount=-15000.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bs2_invest.beancount', 'lineno': 28, '__tolerances__': {'BRL': Decimal('0.005'), 'LCIPOSBTG': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2021, 9, 14), flag='*', payee=None, narration='Aplicação LCI Pós BTG Pactual', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Renda-fixa:Pós:Bs2', units=15000.00 LCIPOSBTG, cost=Cost(number=Decimal('1.00'), currency='BRL', date=datetime.date(2021, 9, 14), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bs2_invest.beancount', 'lineno': 30, 'category': <Cat.ASSET: 1>})]))
+  Assets:Investimentos:Renda-fixa:Pós:Bs2   15000.00 LCIPOSBTG {1.00 BRL, 2021-09-14}
+    category: Cat.ASSET
+
+2021-09-17 * "Aplicação LCI Pós BTG Pactual"
+  signature: "ASSET_CASH"
+  Assets:Bs2:Cc-inv                        -10000.00 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='LCIPOSBTG_20200214_00', date=datetime.date(2021, 9, 17), amount=-10000.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bs2_invest.beancount', 'lineno': 44, '__tolerances__': {'BRL': Decimal('0.005'), 'LCIPOSBTG': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2021, 9, 17), flag='*', payee=None, narration='Aplicação LCI Pós BTG Pactual', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Bs2:Cc-inv', units=-10000.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bs2_invest.beancount', 'lineno': 45, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='LCIPOSBTG_20200214_00', date=datetime.date(2021, 9, 17), amount=-10000.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bs2_invest.beancount', 'lineno': 44, '__tolerances__': {'BRL': Decimal('0.005'), 'LCIPOSBTG': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2021, 9, 17), flag='*', payee=None, narration='Aplicação LCI Pós BTG Pactual', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Renda-fixa:Pós:Bs2', units=10000.00 LCIPOSBTG, cost=Cost(number=Decimal('1.00'), currency='BRL', date=datetime.date(2021, 9, 17), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bs2_invest.beancount', 'lineno': 46, 'category': <Cat.ASSET: 1>})]))
+  Assets:Investimentos:Renda-fixa:Pós:Bs2   10000.00 LCIPOSBTG {1.00 BRL, 2021-09-17}
+    category: Cat.ASSET
+
+2021-12-13 * "Resgate LCI Pós BTG Pactual"
+  signature: "ASSET_CASH_INCOME"
+  Assets:Bs2:Cc-inv                         15224.37 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='LCIPOSBTG_20200214_00', date=datetime.date(2021, 12, 13), amount=15224.37 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bs2_invest.beancount', 'lineno': 52, '__tolerances__': {'BRL': Decimal('0.005'), 'LCIPOSBTG': Decimal('0.005')}, 'signature': 'ASSET_CASH_INCOME'}, date=datetime.date(2021, 12, 13), flag='*', payee=None, narration='Resgate LCI Pós BTG Pactual', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Bs2:Cc-inv', units=15224.37 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bs2_invest.beancount', 'lineno': 53, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='LCIPOSBTG_20200214_00', date=datetime.date(2021, 12, 13), amount=15224.37 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bs2_invest.beancount', 'lineno': 52, '__tolerances__': {'BRL': Decimal('0.005'), 'LCIPOSBTG': Decimal('0.005')}, 'signature': 'ASSET_CASH_INCOME'}, date=datetime.date(2021, 12, 13), flag='*', payee=None, narration='Resgate LCI Pós BTG Pactual', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Renda-fixa:Pós:Bs2', units=-15000.00 LCIPOSBTG, cost=Cost(number=Decimal('1.00'), currency='BRL', date=datetime.date(2021, 9, 14), label=None), price=1.014958 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bs2_invest.beancount', 'lineno': 54, 'category': <Cat.ASSET: 1>}), Posting(account='Income:Investimentos:Renda-fixa:Pós', units=-224.37 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bs2_invest.beancount', 'lineno': 55, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Renda-fixa:Pós:Bs2  -15000.00 LCIPOSBTG {1.00 BRL, 2021-09-14} @ 1.0149580000 BRL
+    category: Cat.ASSET
+  Income:Investimentos:Renda-fixa:Pós        -224.37 BRL
+    category: Cat.INCOME
+
+2021-12-16 * "Resgate LCI Pós BTG Pactual"
+  signature: "ASSET_CASH_INCOME"
+  Assets:Bs2:Cc-inv                         10153.78 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='LCIPOSBTG_20200214_00', date=datetime.date(2021, 12, 16), amount=10153.78 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bs2_invest.beancount', 'lineno': 66, '__tolerances__': {'BRL': Decimal('0.005'), <class 'beancount.core.number.MISSING'>: Decimal('0.005')}, 'signature': 'ASSET_CASH_INCOME'}, date=datetime.date(2021, 12, 16), flag='*', payee=None, narration='Resgate LCI Pós BTG Pactual', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Bs2:Cc-inv', units=10153.78 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bs2_invest.beancount', 'lineno': 67, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='LCIPOSBTG_20200214_00', date=datetime.date(2021, 12, 16), amount=10153.78 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bs2_invest.beancount', 'lineno': 66, '__tolerances__': {'BRL': Decimal('0.005'), <class 'beancount.core.number.MISSING'>: Decimal('0.005')}, 'signature': 'ASSET_CASH_INCOME'}, date=datetime.date(2021, 12, 16), flag='*', payee=None, narration='Resgate LCI Pós BTG Pactual', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Renda-fixa:Pós:Bs2', units=-10000.00 LCIPOSBTG, cost=Cost(number=Decimal('1.00'), currency='BRL', date=datetime.date(2021, 9, 17), label=None), price=1.015378 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bs2_invest.beancount', 'lineno': 68, 'category': <Cat.ASSET: 1>}), Posting(account='Income:Investimentos:Renda-fixa:Pós', units=-153.78 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bs2_invest.beancount', 'lineno': 69, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Renda-fixa:Pós:Bs2  -10000.00 LCIPOSBTG {1.00 BRL, 2021-09-17} @ 1.0153780000 BRL
+    category: Cat.ASSET
+  Income:Investimentos:Renda-fixa:Pós        -153.78 BRL
+    category: Cat.INCOME
+
+
+
+
+** Cash flows
+
+         date    amount currency  is_dividend source investment                    transaction
+0  2021-09-14 -15000.00      BRL        False   cash       None  Aplicação LCI Pós BTG Pactual
+1  2021-09-17 -10000.00      BRL        False   cash       None  Aplicação LCI Pós BTG Pactual
+2  2021-12-13  15224.37      BRL        False   cash       None    Resgate LCI Pós BTG Pactual
+3  2021-12-16  10153.78      BRL        False   cash       None    Resgate LCI Pós BTG Pactual
+
+
+

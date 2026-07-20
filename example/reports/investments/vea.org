@@ -1,0 +1,118 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:US:ETrade:VEA
+Balance: (19 VEA)
+** Category map
+
+
+{'Assets:US:ETrade:Cash': <Cat.CASH: 2>,
+ 'Assets:US:ETrade:VEA': <Cat.ASSET: 1>,
+ 'Expenses:Financial:Commissions': <Cat.EXPENSES: 4>,
+ 'Income:US:ETrade:PnL': <Cat.INCOME: 5>}
+
+
+
+** Transactions
+
+2020-12-03 * "Buy shares of VEA"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash           -4393.11 USD
+    category: Cat.CASH
+    flow: CashFlow(id='vea', date=datetime.date(2020, 12, 3), amount=-4393.11 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2620, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2020, 12, 3), flag='*', payee=None, narration='Buy shares of VEA', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-4393.11 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2621, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='vea', date=datetime.date(2020, 12, 3), amount=-4393.11 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2620, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2020, 12, 3), flag='*', payee=None, narration='Buy shares of VEA', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:VEA', units=22 VEA, cost=Cost(number=Decimal('199.28'), currency='USD', date=datetime.date(2020, 12, 3), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2622, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2623, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:VEA                  22 VEA {199.28 USD, 2020-12-03}
+    category: Cat.ASSET
+  Expenses:Financial:Commissions      8.95 USD
+    category: Cat.EXPENSES
+
+2021-04-21 * "Sell shares of VEA"
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:US:ETrade:VEA                -22 VEA {199.28 USD, 2020-12-03} @ 207.53 USD
+    category: Cat.ASSET
+  Assets:US:ETrade:Cash           4556.71 USD
+    category: Cat.CASH
+    flow: CashFlow(id='vea', date=datetime.date(2021, 4, 21), amount=4556.71 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2633, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2021, 4, 21), flag='*', payee=None, narration='Sell shares of VEA', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:VEA', units=-22 VEA, cost=Cost(number=Decimal('199.28'), currency='USD', date=datetime.date(2020, 12, 3), label=None), price=207.53 USD, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2634, 'category': <Cat.ASSET: 1>}), Posting(account='Assets:US:ETrade:Cash', units=4556.71 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2635, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='vea', date=datetime.date(2021, 4, 21), amount=4556.71 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2633, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2021, 4, 21), flag='*', payee=None, narration='Sell shares of VEA', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2636, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:US:ETrade:PnL', units=-181.50 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2637, 'category': <Cat.INCOME: 5>})]))
+  Expenses:Financial:Commissions     8.95 USD
+    category: Cat.EXPENSES
+  Income:US:ETrade:PnL            -181.50 USD
+    category: Cat.INCOME
+
+2021-04-22 * "Buy shares of VEA"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash           -1046.60 USD
+    category: Cat.CASH
+    flow: CashFlow(id='vea', date=datetime.date(2021, 4, 22), amount=-1046.60 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2639, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 4, 22), flag='*', payee=None, narration='Buy shares of VEA', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-1046.60 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2640, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='vea', date=datetime.date(2021, 4, 22), amount=-1046.60 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2639, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 4, 22), flag='*', payee=None, narration='Buy shares of VEA', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:VEA', units=5 VEA, cost=Cost(number=Decimal('207.53'), currency='USD', date=datetime.date(2021, 4, 22), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2641, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2642, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:VEA                   5 VEA {207.53 USD, 2021-04-22}
+    category: Cat.ASSET
+  Expenses:Financial:Commissions      8.95 USD
+    category: Cat.EXPENSES
+
+2021-09-14 * "Buy shares of VEA"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash           -1543.42 USD
+    category: Cat.CASH
+    flow: CashFlow(id='vea', date=datetime.date(2021, 9, 14), amount=-1543.42 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2673, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 9, 14), flag='*', payee=None, narration='Buy shares of VEA', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-1543.42 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2674, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='vea', date=datetime.date(2021, 9, 14), amount=-1543.42 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2673, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 9, 14), flag='*', payee=None, narration='Buy shares of VEA', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:VEA', units=7 VEA, cost=Cost(number=Decimal('219.21'), currency='USD', date=datetime.date(2021, 9, 14), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2675, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2676, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:VEA                   7 VEA {219.21 USD, 2021-09-14}
+    category: Cat.ASSET
+  Expenses:Financial:Commissions      8.95 USD
+    category: Cat.EXPENSES
+
+2021-09-24 * "Buy shares of VEA"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash           -224.22 USD
+    category: Cat.CASH
+    flow: CashFlow(id='vea', date=datetime.date(2021, 9, 24), amount=-224.22 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2688, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 9, 24), flag='*', payee=None, narration='Buy shares of VEA', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-224.22 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2689, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='vea', date=datetime.date(2021, 9, 24), amount=-224.22 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2688, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 9, 24), flag='*', payee=None, narration='Buy shares of VEA', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:VEA', units=1 VEA, cost=Cost(number=Decimal('215.27'), currency='USD', date=datetime.date(2021, 9, 24), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2690, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2691, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:VEA                  1 VEA {215.27 USD, 2021-09-24}
+    category: Cat.ASSET
+  Expenses:Financial:Commissions     8.95 USD
+    category: Cat.EXPENSES
+
+2021-10-24 * "Buy shares of VEA"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash           -903.63 USD
+    category: Cat.CASH
+    flow: CashFlow(id='vea', date=datetime.date(2021, 10, 24), amount=-903.63 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2708, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 10, 24), flag='*', payee=None, narration='Buy shares of VEA', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-903.63 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2709, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='vea', date=datetime.date(2021, 10, 24), amount=-903.63 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2708, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 10, 24), flag='*', payee=None, narration='Buy shares of VEA', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:VEA', units=4 VEA, cost=Cost(number=Decimal('223.67'), currency='USD', date=datetime.date(2021, 10, 24), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2710, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2711, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:VEA                  4 VEA {223.67 USD, 2021-10-24}
+    category: Cat.ASSET
+  Expenses:Financial:Commissions     8.95 USD
+    category: Cat.EXPENSES
+
+2021-11-17 * "Sell shares of VEA"
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:US:ETrade:VEA                 -5 VEA {207.53 USD, 2021-04-22} @ 230.25 USD
+    category: Cat.ASSET
+  Assets:US:ETrade:Cash           1142.30 USD
+    category: Cat.CASH
+    flow: CashFlow(id='vea', date=datetime.date(2021, 11, 17), amount=1142.30 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2728, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2021, 11, 17), flag='*', payee=None, narration='Sell shares of VEA', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:VEA', units=-5 VEA, cost=Cost(number=Decimal('207.53'), currency='USD', date=datetime.date(2021, 4, 22), label=None), price=230.25 USD, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2729, 'category': <Cat.ASSET: 1>}), Posting(account='Assets:US:ETrade:Cash', units=1142.30 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2730, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='vea', date=datetime.date(2021, 11, 17), amount=1142.30 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2728, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2021, 11, 17), flag='*', payee=None, narration='Sell shares of VEA', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2731, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:US:ETrade:PnL', units=-113.60 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2732, 'category': <Cat.INCOME: 5>})]))
+  Expenses:Financial:Commissions     8.95 USD
+    category: Cat.EXPENSES
+  Income:US:ETrade:PnL            -113.60 USD
+    category: Cat.INCOME
+
+2021-12-06 * "Buy shares of VEA"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash           -1553.08 USD
+    category: Cat.CASH
+    flow: CashFlow(id='vea', date=datetime.date(2021, 12, 6), amount=-1553.08 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2734, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 12, 6), flag='*', payee=None, narration='Buy shares of VEA', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-1553.08 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2735, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='vea', date=datetime.date(2021, 12, 6), amount=-1553.08 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2734, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 12, 6), flag='*', payee=None, narration='Buy shares of VEA', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:VEA', units=7 VEA, cost=Cost(number=Decimal('220.59'), currency='USD', date=datetime.date(2021, 12, 6), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2736, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2737, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:VEA                   7 VEA {220.59 USD, 2021-12-06}
+    category: Cat.ASSET
+  Expenses:Financial:Commissions      8.95 USD
+    category: Cat.EXPENSES
+
+
+
+
+** Cash flows
+
+         date   amount currency  is_dividend source investment         transaction
+0  2020-12-03 -4393.11      USD        False   cash       None   Buy shares of VEA
+1  2021-04-21  4556.71      USD        False   cash       None  Sell shares of VEA
+2  2021-04-22 -1046.60      USD        False   cash       None   Buy shares of VEA
+3  2021-09-14 -1543.42      USD        False   cash       None   Buy shares of VEA
+4  2021-09-24  -224.22      USD        False   cash       None   Buy shares of VEA
+5  2021-10-24  -903.63      USD        False   cash       None   Buy shares of VEA
+6  2021-11-17  1142.30      USD        False   cash       None  Sell shares of VEA
+7  2021-12-06 -1553.08      USD        False   cash       None   Buy shares of VEA
+
+
+

@@ -1,0 +1,5 @@
+* by_ticker/DIRFALENCIAFTX
+** Cash Flows
+
+         date  amount currency  is_dividend source investment      transaction
+0  2022-11-11   620.9      USD        False  other       None  falência da FTX

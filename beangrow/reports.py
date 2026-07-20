@@ -125,6 +125,43 @@ def render_table(
     return oss.getvalue()
 
 
+def get_cost_currencies(account_data: List[AccountData]) -> List[Currency]:
+    """Return the sorted unique cost currencies for a report."""
+    return sorted({ad.cost_currency for ad in account_data if ad.cost_currency})
+
+
+def get_cash_flow_currencies(account_data: List[AccountData]) -> List[Currency]:
+    """Return the sorted unique currencies present in report cash flows."""
+    return sorted(
+        {
+            cf.amount.currency
+            for ad in account_data
+            for cf in ad.cash_flows
+            if cf.amount.currency
+        }
+    )
+
+
+def write_blocked_report(
+    fprint,
+    title: str,
+    reason: str,
+    account_data: List[AccountData],
+    cost_currencies: List[Currency],
+    flow_currencies: List[Currency],
+) -> None:
+    """Render a small report page for an intentionally skipped group."""
+    fprint(RETURNS_TEMPLATE_PRE.format(style=STYLE, title=title))
+    fprint("<h2>Report Skipped</h2>")
+    fprint(f"<p>{reason}</p>")
+    fprint(f"<p>Cost currencies: {cost_currencies or ['unknown']}</p>")
+    fprint(f"<p>Cash-flow currencies: {flow_currencies or ['unknown']}</p>")
+    fprint('<h2 class="new-page">Accounts</h2>')
+    accounts_df = get_accounts_table(account_data)
+    fprint(accounts_df.to_html())
+    fprint(RETURNS_TEMPLATE_POST)
+
+
 # A named date interval: (name, start date, end date).
 Interval = Tuple[str, Date, Date]
 
@@ -196,23 +233,39 @@ def write_returns_html(  # noqa: PLR0913
     Path(dirname).mkdir(parents=True, exist_ok=True)
     with Path(Path(dirname) / "index.html").open("w") as indexfile:
         fprint = partial(print, file=indexfile)
-        fprint(RETURNS_TEMPLATE_PRE.format(style=STYLE, title=title))
+        cost_currencies = get_cost_currencies(account_data)
+        flow_currencies = get_cash_flow_currencies(account_data)
 
-        if not target_currency:
-            cost_currencies = {r.cost_currency for r in account_data}
-            target_currency = cost_currencies.pop()
+        blocked_reason = None
+        if len(flow_currencies) > 1:
+            blocked_reason = (
+                "Mixed-currency cash-flow consolidation is intentionally blocked "
+                f"until a reliable conversion function is implemented: {flow_currencies}"
+            )
 
-            # assert (
-            #     not cost_currencies
-            # ), "Incompatible cost currencies {} for accounts {}".format(
-            #     cost_currencies, ",".join([r.account for r in account_data])
-            # )
-
-            if cost_currencies:
-                msg = "Incompatible cost currencies {} for accounts {}".format(
-                    cost_currencies, ",".join([r.account for r in account_data])
+        if not blocked_reason and not target_currency:
+            if len(cost_currencies) == 1:
+                target_currency = cost_currencies[0]
+            elif len(cost_currencies) > 1:
+                blocked_reason = (
+                    "Mixed cost currencies are present and no reliable conversion "
+                    f"mechanism is configured yet: {cost_currencies}"
                 )
-                raise ValueError(msg)
+            elif len(flow_currencies) == 1:
+                target_currency = flow_currencies[0]
+
+        if blocked_reason or not target_currency:
+            write_blocked_report(
+                fprint,
+                title,
+                blocked_reason or "Could not infer a unique reporting currency.",
+                account_data,
+                cost_currencies,
+                flow_currencies,
+            )
+            return indexfile.name
+
+        fprint(RETURNS_TEMPLATE_PRE.format(style=STYLE, title=title))
 
         # TOOD(blais): Prices should be plot separately, by currency.
         # fprint("<h2>Prices</h2>")
@@ -248,7 +301,8 @@ def write_returns_html(  # noqa: PLR0913
             returns.total,
         )
         fprint('<img src={} style="width: 100%"/>'.format(plots["flows"]))
-        fprint('<img src={} style="width: 100%"/>'.format(plots["cumvalue"]))
+        if "cumvalue" in plots:
+            fprint('<img src={} style="width: 100%"/>'.format(plots["cumvalue"]))
 
         fprint("<h2>Total returns</h2>")
 
@@ -447,22 +501,24 @@ def plot_flows(  # noqa: PLR0915, PLR0913
 
     # Render cash flows.
     outplots = {}
-    dates = [f.date for f in flows]
-    dates_exdiv = [f.date for f in flows if not f.is_dividend]
-    dates_div = [f.date for f in flows if f.is_dividend]
-    # amounts = np.array([f.amount.number for f in flows])
-    amounts_exdiv = np.array([f.amount.number for f in flows if not f.is_dividend])
-    amounts_div = np.array([f.amount.number for f in flows if f.is_dividend])
+    # Sort flows by date first
+    sorted_flows = sorted(flows, key=lambda f: f.date)
+    sorted_dates = [f.date for f in sorted_flows]
+    dates_exdiv = [f.date for f in sorted_flows if not f.is_dividend]
+    dates_div = [f.date for f in sorted_flows if f.is_dividend]
+    # amounts = np.array([f.amount.number for f in sorted_flows])
+    amounts_exdiv = np.array([f.amount.number for f in sorted_flows if not f.is_dividend])
+    amounts_div = np.array([f.amount.number for f in sorted_flows if f.is_dividend])
 
     ax: Axes
     fig, axs = plt.subplots(
         2, 1, sharex=True, figsize=[10, 4], gridspec_kw={"height_ratios": [3, 1]}
     )
     for ax in axs:
-        set_axis(ax, dates[0] if dates else None, dates[-1] if dates else None)  # type: ignore[]
+        set_axis(ax, sorted_dates[0] if sorted_dates else None, sorted_dates[-1] if sorted_dates else None)
         ax.axhline(0, color="#000", linewidth=0.2)
-        ax.vlines(dates_exdiv, 0, amounts_exdiv, linewidth=3, color="#000", alpha=0.7)  # type: ignore[]
-        ax.vlines(dates_div, 0, amounts_div, linewidth=3, color="#0A0", alpha=0.7)  # type: ignore[]
+        ax.vlines(dates_exdiv, 0, amounts_exdiv, linewidth=3, color="#000", alpha=0.7)
+        ax.vlines(dates_div, 0, amounts_div, linewidth=3, color="#0A0", alpha=0.7)
     axs[1].set_yscale("symlog")
 
     axs[0].set_title("Cash Flows")
@@ -477,25 +533,30 @@ def plot_flows(  # noqa: PLR0915, PLR0913
     # Render cumulative cash flows, with returns growth.
     lw = 0.8
 
-    if dates:
-        date_min = dates[0] - datetime.timedelta(days=1)
-        date_max = dates[-1]
+    if sorted_dates:
+        date_min = sorted_dates[0] - datetime.timedelta(days=1)
+        date_max = sorted_dates[-1]
         num_days = (date_max - date_min).days
-        dates_all = [dates[0] + datetime.timedelta(days=x) for x in range(num_days)]
+        dates_all = [date_min + datetime.timedelta(days=x+1) for x in range(num_days)]
         gamounts = np.zeros(num_days)
         rate = (1 + returns_rate) ** (1.0 / 365)
-        for flow in flows:
+        for flow in sorted_flows:
+            # Compute index of flow in dates_all
+            days_since_min = (flow.date - date_min).days - 1
             remaining_days = (date_max - flow.date).days
-            amt = -float(flow.amount.number)  # type: ignore[]
-            if remaining_days > 0:
-                gflow = amt * (rate ** np.arange(0, remaining_days))
-                gamounts[-remaining_days:] += gflow
-            else:
-                gamounts[-1] += amt
+            amt = -float(flow.amount.number)
+            if 0 <= days_since_min < num_days:
+                if remaining_days > 0:
+                    # Compute how many days we can actually apply
+                    apply_days = min(remaining_days, num_days - days_since_min)
+                    gflow = amt * (rate ** np.arange(0, apply_days))
+                    gamounts[days_since_min:days_since_min+apply_days] += gflow
+                else:
+                    gamounts[days_since_min] += amt
 
         fig, ax = plt.subplots(figsize=[10, 4])
         ax.set_title("Cumulative value")
-        set_axis(ax, dates[0] if dates else None, dates[-1] if dates else None)  # type: ignore[]
+        set_axis(ax, sorted_dates[0], sorted_dates[-1])
         ax.axhline(0, color="#000", linewidth=lw)
 
         # ax.scatter(dates_all, gamounts, color='#000', alpha=0.2, s=1.0)
@@ -507,7 +568,7 @@ def plot_flows(  # noqa: PLR0915, PLR0913
         )
 
         ax.plot(value_dates, value_values, color="#00F", alpha=0.5, linewidth=lw)
-        ax.scatter(value_dates, value_values, color="#00F", alpha=lw, s=2)  # type: ignore[]
+        ax.scatter(value_dates, value_values, color="#00F", alpha=lw, s=2)
         ax.legend(["Amortized value from flows", "Market value"], fontsize="xx-small")
 
         fig.autofmt_xdate()
@@ -583,6 +644,7 @@ def generate_reports(  # noqa: PLR0913
     """Produce the list of requested reports."""
 
     pricer = Pricer(price_map)
+    total_reports = len(config.groups.group)
 
     # Write out a returns file for every account.
     # os.makedirs(output_dir, exist_ok=True)
@@ -590,7 +652,8 @@ def generate_reports(  # noqa: PLR0913
         "spawn" if platform.system() == "Windows" else "fork"
     )
     calls = []
-    for report in config.groups.group:
+    report_calls = []
+    for index, report in enumerate(config.groups.group, start=1):
         adlist = [account_data_map[name] for name in report.investment]
 
         if not isinstance(adlist, list):
@@ -604,31 +667,29 @@ def generate_reports(  # noqa: PLR0913
         function = write_returns_pdf if pdf else write_returns_html
         basename = Path(output_dir) / report.name
         filename = f"{basename}.pdf" if pdf else basename
-        calls.append(
-            partial(
-                function,
-                filename,
-                pricer,
-                adlist,
-                report.name,
-                end_date,
-                report.currency,
-            )
+        html_or_pdf_call = partial(
+            function,
+            filename,
+            pricer,
+            adlist,
+            report.name,
+            end_date,
+            report.currency,
         )
-
-        calls.append(
-            partial(
-                write_returns_debugfile,
-                f"{basename}.org",
-                pricer,
-                adlist,
-                report.name,
-                end_date,
-                report.currency,
-            )
+        debug_call = partial(
+            write_returns_debugfile,
+            f"{basename}.org",
+            pricer,
+            adlist,
+            report.name,
+            end_date,
+            report.currency,
         )
+        report_calls.append((index, report.name, html_or_pdf_call, debug_call))
+        calls.extend([html_or_pdf_call, debug_call])
 
     if parallel:
+        print(f"INFO: Generating {total_reports} reports in parallel...")
         with multiprocessing.Pool(5) as pool:
             asyns = [pool.apply_async(func) for func in calls]
             for asyn in asyns:
@@ -637,8 +698,10 @@ def generate_reports(  # noqa: PLR0913
                     msg = f"Failed to produce report: {asyn.get()}"
                     raise RuntimeError(msg)
     else:
-        for func in calls:
-            func()
+        for index, report_name, report_call, debug_call in report_calls:
+            print(f"INFO: [{index}/{total_reports}] Generating report {report_name}")
+            report_call()
+            debug_call()
 
     return pricer
 
@@ -680,7 +743,10 @@ def generate_price_pages(
         if ad.currency and ad.cost_currency
     }
 
-    for base_quote in sorted(pairs):
+    sorted_pairs = sorted(pairs)
+    total_pairs = len(sorted_pairs)
+    for index, base_quote in enumerate(sorted_pairs, start=1):
+        print(f"INFO: [{index}/{total_pairs}] Generating price page for {base_quote}")
         logging.info("Producing price page for %s", base_quote)
         all_prices = prices.get_all_prices(price_map, base_quote)
         if not all_prices:

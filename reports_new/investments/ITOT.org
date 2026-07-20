@@ -1,0 +1,80 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:US:ETrade:ITOT
+Balance: (49 ITOT)
+** Category map
+
+
+{'Assets:US:ETrade:Cash': <Cat.CASH: 2>,
+ 'Assets:US:ETrade:ITOT': <Cat.ASSET: 1>,
+ 'Expenses:Financial:Commissions': <Cat.EXPENSES: 4>}
+
+
+
+** Transactions
+
+2020-10-04 * "Buy shares of ITOT"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash           -1061.65 USD
+    category: Cat.CASH
+    flow: CashFlow(id='ITOT', date=datetime.date(2020, 10, 4), amount=-1061.65 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2605, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2020, 10, 4), flag='*', payee=None, narration='Buy shares of ITOT', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-1061.65 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2606, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='ITOT', date=datetime.date(2020, 10, 4), amount=-1061.65 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2605, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2020, 10, 4), flag='*', payee=None, narration='Buy shares of ITOT', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:ITOT', units=10 ITOT, cost=Cost(number=Decimal('105.27'), currency='USD', date=datetime.date(2020, 10, 4), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2607, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2608, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:ITOT                 10 ITOT {105.27 USD, 2020-10-04}
+    category: Cat.ASSET
+  Expenses:Financial:Commissions      8.95 USD
+    category: Cat.EXPENSES
+
+2021-04-22 * "Buy shares of ITOT"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash           -1046.15 USD
+    category: Cat.CASH
+    flow: CashFlow(id='ITOT', date=datetime.date(2021, 4, 22), amount=-1046.15 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2649, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 4, 22), flag='*', payee=None, narration='Buy shares of ITOT', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-1046.15 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2650, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='ITOT', date=datetime.date(2021, 4, 22), amount=-1046.15 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2649, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 4, 22), flag='*', payee=None, narration='Buy shares of ITOT', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:ITOT', units=10 ITOT, cost=Cost(number=Decimal('103.72'), currency='USD', date=datetime.date(2021, 4, 22), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2651, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2652, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:ITOT                 10 ITOT {103.72 USD, 2021-04-22}
+    category: Cat.ASSET
+  Expenses:Financial:Commissions      8.95 USD
+    category: Cat.EXPENSES
+
+2021-09-14 * "Buy shares of ITOT"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash           -1678.18 USD
+    category: Cat.CASH
+    flow: CashFlow(id='ITOT', date=datetime.date(2021, 9, 14), amount=-1678.18 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2663, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 9, 14), flag='*', payee=None, narration='Buy shares of ITOT', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-1678.18 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2664, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='ITOT', date=datetime.date(2021, 9, 14), amount=-1678.18 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2663, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 9, 14), flag='*', payee=None, narration='Buy shares of ITOT', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:ITOT', units=17 ITOT, cost=Cost(number=Decimal('98.19'), currency='USD', date=datetime.date(2021, 9, 14), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2665, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2666, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:ITOT                 17 ITOT {98.19 USD, 2021-09-14}
+    category: Cat.ASSET
+  Expenses:Financial:Commissions      8.95 USD
+    category: Cat.EXPENSES
+
+2021-09-24 * "Buy shares of ITOT"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash           -305.71 USD
+    category: Cat.CASH
+    flow: CashFlow(id='ITOT', date=datetime.date(2021, 9, 24), amount=-305.71 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2698, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 9, 24), flag='*', payee=None, narration='Buy shares of ITOT', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-305.71 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2699, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='ITOT', date=datetime.date(2021, 9, 24), amount=-305.71 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2698, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 9, 24), flag='*', payee=None, narration='Buy shares of ITOT', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:ITOT', units=3 ITOT, cost=Cost(number=Decimal('98.92'), currency='USD', date=datetime.date(2021, 9, 24), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2700, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2701, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:ITOT                 3 ITOT {98.92 USD, 2021-09-24}
+    category: Cat.ASSET
+  Expenses:Financial:Commissions     8.95 USD
+    category: Cat.EXPENSES
+
+2021-10-24 * "Buy shares of ITOT"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash           -919.03 USD
+    category: Cat.CASH
+    flow: CashFlow(id='ITOT', date=datetime.date(2021, 10, 24), amount=-919.03 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2718, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 10, 24), flag='*', payee=None, narration='Buy shares of ITOT', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-919.03 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2719, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='ITOT', date=datetime.date(2021, 10, 24), amount=-919.03 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2718, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 10, 24), flag='*', payee=None, narration='Buy shares of ITOT', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:ITOT', units=9 ITOT, cost=Cost(number=Decimal('101.12'), currency='USD', date=datetime.date(2021, 10, 24), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2720, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2721, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:ITOT                 9 ITOT {101.12 USD, 2021-10-24}
+    category: Cat.ASSET
+  Expenses:Financial:Commissions     8.95 USD
+    category: Cat.EXPENSES
+
+
+
+
+** Cash flows
+
+         date   amount currency  is_dividend source investment         transaction
+0  2020-10-04 -1061.65      USD        False   cash       None  Buy shares of ITOT
+1  2021-04-22 -1046.15      USD        False   cash       None  Buy shares of ITOT
+2  2021-09-14 -1678.18      USD        False   cash       None  Buy shares of ITOT
+3  2021-09-24  -305.71      USD        False   cash       None  Buy shares of ITOT
+4  2021-10-24  -919.03      USD        False   cash       None  Buy shares of ITOT
+
+
+

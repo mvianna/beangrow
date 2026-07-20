@@ -1,0 +1,10 @@
+* by_ticker/GLD
+** Cash Flows
+
+         date   amount currency  is_dividend source            investment        transaction
+0  2020-10-04 -1009.11      USD        False   cash                  None  Buy shares of GLD
+1  2021-04-22  -985.52      USD        False   cash                  None  Buy shares of GLD
+2  2021-09-24  -287.41      USD        False   cash                  None  Buy shares of GLD
+3  2021-10-24  -977.89      USD        False   cash                  None  Buy shares of GLD
+4  2021-12-20 -4012.95      USD        False   cash                  None  Buy shares of GLD
+5  2026-07-11  7517.64      USD        False  close  Assets:US:ETrade:GLD                   

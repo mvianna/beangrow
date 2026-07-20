@@ -1,0 +1,185 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Investimentos:Variável:Necton
+Balance: (142 LFTB11)
+** Category map
+
+
+{'Assets:Investimentos:IR-retido:ETF:Swing': None,
+ 'Assets:Investimentos:IR-retido:Opções:Swing': None,
+ 'Assets:Investimentos:Variável:Necton': <Cat.ASSET: 1>,
+ 'Assets:Necton:Liquidação': <Cat.CASH: 2>,
+ 'Equity:Ajuste-arredondamento': None,
+ 'Expenses:Investimentos:Variável:Corretagem': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:IRPF': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:ISS': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:Outros': <Cat.EXPENSES: 4>,
+ 'Income:Investimentos:Variável': <Cat.INCOME: 5>,
+ 'Income:Investimentos:Variável:ETF': <Cat.INCOME: 5>}
+
+
+
+** Transactions
+
+2026-03-10 * "Compra de LFTB11"
+  institution: "necton"
+  no_nota: "30077533"
+  data_liquidacao: "2026-03-11"
+  signature: "ASSET_CASH_EXPENSES_OTHER"
+  Assets:Necton:Liquidação                    -2968.56 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='LFTB11_20260220_01', date=datetime.date(2026, 3, 10), amount=-2968.56 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 706, 'institution': 'necton', 'no_nota': '30077533', 'data_liquidacao': '2026-03-11', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 3, 10), flag='*', payee=None, narration='Compra de LFTB11', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Necton:Liquidação', units=-2968.56 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 710, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='LFTB11_20260220_01', date=datetime.date(2026, 3, 10), amount=-2968.56 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 706, 'institution': 'necton', 'no_nota': '30077533', 'data_liquidacao': '2026-03-11', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 3, 10), flag='*', payee=None, narration='Compra de LFTB11', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Necton', units=25 LFTB11, cost=Cost(number=Decimal('118.7424'), currency='BRL', date=datetime.date(2026, 3, 10), label=None), price=118.62 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 711, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=1.99 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 712, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=0.87 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 713, 'category': <Cat.EXPENSES: 4>}), Posting(account='Assets:Investimentos:IR-retido:ETF:Swing', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 714, 'category': <Cat.OTHER: 6>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.20 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 715, 'category': <Cat.EXPENSES: 4>}), Posting(account='Equity:Ajuste-arredondamento', units=-3.06 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 716, '__automatic__': True, 'category': <Cat.OTHER: 6>})]))
+  Assets:Investimentos:Variável:Necton              25 LFTB11 {118.74 BRL, 2026-03-10} @ 118.6200000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem      1.99 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros          0.87 BRL
+    category: Cat.EXPENSES
+  Assets:Investimentos:IR-retido:ETF:Swing        0.00 BRL
+    category: Cat.OTHER
+  Expenses:Investimentos:Variável:ISS             0.20 BRL
+    category: Cat.EXPENSES
+  Equity:Ajuste-arredondamento                   -3.06 BRL
+    category: Cat.OTHER
+
+2026-03-23 * "Compra de LFTB11"
+  institution: "necton"
+  no_nota: "30617364"
+  data_liquidacao: "2026-03-24"
+  signature: "ASSET_CASH_EXPENSES_OTHER"
+  Assets:Necton:Liquidação                    -11088.31 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='LFTB11_20260220_01', date=datetime.date(2026, 3, 23), amount=-11088.31 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 630, 'institution': 'necton', 'no_nota': '30617364', 'data_liquidacao': '2026-03-24', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 3, 23), flag='*', payee=None, narration='Compra de LFTB11', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Necton:Liquidação', units=-11088.31 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 634, '__automatic__': True, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='LFTB11_20260220_01', date=datetime.date(2026, 3, 23), amount=-11088.31 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 630, 'institution': 'necton', 'no_nota': '30617364', 'data_liquidacao': '2026-03-24', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 3, 23), flag='*', payee=None, narration='Compra de LFTB11', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Necton', units=93 LFTB11, cost=Cost(number=Decimal('119.17'), currency='BRL', date=datetime.date(2026, 3, 23), label=None), price=119.17 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 635, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=1.99 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 636, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=3.31 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 637, 'category': <Cat.EXPENSES: 4>}), Posting(account='Assets:Investimentos:IR-retido:ETF:Swing', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 638, 'category': <Cat.OTHER: 6>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.20 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 639, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:Investimentos:Variável:Necton               93 LFTB11 {119.17 BRL, 2026-03-23} @ 119.1700000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem       1.99 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros           3.31 BRL
+    category: Cat.EXPENSES
+  Assets:Investimentos:IR-retido:ETF:Swing         0.00 BRL
+    category: Cat.OTHER
+  Expenses:Investimentos:Variável:ISS              0.20 BRL
+    category: Cat.EXPENSES
+
+2026-04-01 * "Compra de LFTB11"
+  institution: "necton"
+  no_nota: "30958415"
+  data_liquidacao: "2026-04-02"
+  signature: "ASSET_CASH_EXPENSES_OTHER"
+  Assets:Necton:Liquidação                    -5028.15 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='LFTB11_20260220_01', date=datetime.date(2026, 4, 1), amount=-5028.15 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 619, 'institution': 'necton', 'no_nota': '30958415', 'data_liquidacao': '2026-04-02', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 4, 1), flag='*', payee=None, narration='Compra de LFTB11', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Necton:Liquidação', units=-5028.15 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 623, '__automatic__': True, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='LFTB11_20260220_01', date=datetime.date(2026, 4, 1), amount=-5028.15 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 619, 'institution': 'necton', 'no_nota': '30958415', 'data_liquidacao': '2026-04-02', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 4, 1), flag='*', payee=None, narration='Compra de LFTB11', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Necton', units=42 LFTB11, cost=Cost(number=Decimal('119.63'), currency='BRL', date=datetime.date(2026, 4, 1), label=None), price=119.63 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 624, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=1.99 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 625, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=1.50 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 626, 'category': <Cat.EXPENSES: 4>}), Posting(account='Assets:Investimentos:IR-retido:ETF:Swing', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 627, 'category': <Cat.OTHER: 6>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.20 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 628, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:Investimentos:Variável:Necton              42 LFTB11 {119.63 BRL, 2026-04-01} @ 119.6300000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem      1.99 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros          1.50 BRL
+    category: Cat.EXPENSES
+  Assets:Investimentos:IR-retido:ETF:Swing        0.00 BRL
+    category: Cat.OTHER
+  Expenses:Investimentos:Variável:ISS             0.20 BRL
+    category: Cat.EXPENSES
+
+2026-04-08 * "Compra de LFTB11"
+  institution: "necton"
+  no_nota: "31140117"
+  data_liquidacao: "2026-04-09"
+  signature: "ASSET_CASH_EXPENSES_OTHER"
+  Assets:Necton:Liquidação                     -9001.50 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='LFTB11_20260220_01', date=datetime.date(2026, 4, 8), amount=-9001.5 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 596, 'institution': 'necton', 'no_nota': '31140117', 'data_liquidacao': '2026-04-09', '__tolerances__': {'BRL': Decimal('0.05')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 4, 8), flag='*', payee=None, narration='Compra de LFTB11', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Necton:Liquidação', units=-9001.5 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 600, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='LFTB11_20260220_01', date=datetime.date(2026, 4, 8), amount=-9001.5 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 596, 'institution': 'necton', 'no_nota': '31140117', 'data_liquidacao': '2026-04-09', '__tolerances__': {'BRL': Decimal('0.05')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 4, 8), flag='*', payee=None, narration='Compra de LFTB11', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Necton', units=75 LFTB11, cost=Cost(number=Decimal('120.02'), currency='BRL', date=datetime.date(2026, 4, 8), label=None), price=120.02 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 601, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=1.99 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 602, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=2.69 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 603, 'category': <Cat.EXPENSES: 4>}), Posting(account='Assets:Investimentos:IR-retido:Opções:Swing', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 604, 'category': <Cat.OTHER: 6>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.20 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 605, 'category': <Cat.EXPENSES: 4>}), Posting(account='Equity:Ajuste-arredondamento', units=-4.9 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 606, '__automatic__': True, 'category': <Cat.OTHER: 6>})]))
+  Assets:Investimentos:Variável:Necton               75 LFTB11 {120.02 BRL, 2026-04-08} @ 120.0200000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem       1.99 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros           2.69 BRL
+    category: Cat.EXPENSES
+  Assets:Investimentos:IR-retido:Opções:Swing      0.00 BRL
+    category: Cat.OTHER
+  Expenses:Investimentos:Variável:ISS              0.20 BRL
+    category: Cat.EXPENSES
+  Equity:Ajuste-arredondamento                    -4.90 BRL
+    category: Cat.OTHER
+
+2026-05-15 * "Venda de LFTB11"
+  institution: "necton"
+  no_nota: "31999975"
+  data_liquidacao: "2026-05-18"
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:Necton:Liquidação                    4975.38 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='LFTB11_20260220_01', date=datetime.date(2026, 5, 15), amount=4975.38 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 374, 'institution': 'necton', 'no_nota': '31999975', 'data_liquidacao': '2026-05-18', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2026, 5, 15), flag='*', payee=None, narration='Venda de LFTB11', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Necton:Liquidação', units=4975.38 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 378, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='LFTB11_20260220_01', date=datetime.date(2026, 5, 15), amount=4975.38 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 374, 'institution': 'necton', 'no_nota': '31999975', 'data_liquidacao': '2026-05-18', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2026, 5, 15), flag='*', payee=None, narration='Venda de LFTB11', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Necton', units=-25 LFTB11, cost=Cost(number=Decimal('118.7424'), currency='BRL', date=datetime.date(2026, 3, 10), label=None), price=121.44 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 379, 'category': <Cat.ASSET: 1>}), Posting(account='Assets:Investimentos:Variável:Necton', units=-16 LFTB11, cost=Cost(number=Decimal('119.17'), currency='BRL', date=datetime.date(2026, 3, 23), label=None), price=121.44 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 379, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=1.99 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 380, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=1.47 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 381, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:IRPF', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 382, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.20 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 383, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável:ETF', units=-103.76 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 384, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Variável:Necton            -25 LFTB11 {118.74 BRL, 2026-03-10} @ 121.4400000000 BRL
+    category: Cat.ASSET
+  Assets:Investimentos:Variável:Necton            -16 LFTB11 {119.17 BRL, 2026-03-23} @ 121.4400000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem     1.99 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros         1.47 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:IRPF           0.00 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:ISS            0.20 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável:ETF           -103.76 BRL
+    category: Cat.INCOME
+
+2026-05-21 * "Venda de LFTB11"
+  institution: "necton"
+  no_nota: "32111859"
+  data_liquidacao: "2026-05-22"
+  signature: "ASSET_CASH_EXPENSES_INCOME_OTHER"
+  Assets:Necton:Liquidação                     4255.65 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='LFTB11_20260220_01', date=datetime.date(2026, 5, 21), amount=4255.65 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 298, 'institution': 'necton', 'no_nota': '32111859', 'data_liquidacao': '2026-05-22', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHER'}, date=datetime.date(2026, 5, 21), flag='*', payee=None, narration='Venda de LFTB11', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Necton:Liquidação', units=4255.65 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 302, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='LFTB11_20260220_01', date=datetime.date(2026, 5, 21), amount=4255.65 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 298, 'institution': 'necton', 'no_nota': '32111859', 'data_liquidacao': '2026-05-22', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHER'}, date=datetime.date(2026, 5, 21), flag='*', payee=None, narration='Venda de LFTB11', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Necton', units=-35 LFTB11, cost=Cost(number=Decimal('119.17'), currency='BRL', date=datetime.date(2026, 3, 23), label=None), price=121.59 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 303, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=1.99 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 304, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=1.27 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 305, 'category': <Cat.EXPENSES: 4>}), Posting(account='Assets:Investimentos:IR-retido:Opções:Swing', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 306, 'category': <Cat.OTHER: 6>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.20 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 307, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável', units=-88.16 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 308, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Variável:Necton             -35 LFTB11 {119.17 BRL, 2026-03-23} @ 121.5900000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem      1.99 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros          1.27 BRL
+    category: Cat.EXPENSES
+  Assets:Investimentos:IR-retido:Opções:Swing     0.00 BRL
+    category: Cat.OTHER
+  Expenses:Investimentos:Variável:ISS             0.20 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável                 -88.16 BRL
+    category: Cat.INCOME
+
+2026-05-28 * "Venda de LFTB11"
+  institution: "necton"
+  no_nota: "32227435"
+  data_liquidacao: "2026-05-29"
+  signature: "ASSET_CASH_EXPENSES_INCOME_OTHER"
+  Assets:Necton:Liquidação                     2075.36 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='LFTB11_20260220_01', date=datetime.date(2026, 5, 28), amount=2075.36 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 214, 'institution': 'necton', 'no_nota': '32227435', 'data_liquidacao': '2026-05-29', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHER'}, date=datetime.date(2026, 5, 28), flag='*', payee=None, narration='Venda de LFTB11', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Necton:Liquidação', units=2075.36 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 218, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='LFTB11_20260220_01', date=datetime.date(2026, 5, 28), amount=2075.36 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 214, 'institution': 'necton', 'no_nota': '32227435', 'data_liquidacao': '2026-05-29', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHER'}, date=datetime.date(2026, 5, 28), flag='*', payee=None, narration='Venda de LFTB11', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Necton', units=-17 LFTB11, cost=Cost(number=Decimal('119.17'), currency='BRL', date=datetime.date(2026, 3, 23), label=None), price=122.08 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 219, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=1.99 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 220, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=0.61 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 221, 'category': <Cat.EXPENSES: 4>}), Posting(account='Assets:Investimentos:IR-retido:Opções:Swing', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 222, 'category': <Cat.OTHER: 6>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.20 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 223, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável', units=-52.27 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 224, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Variável:Necton             -17 LFTB11 {119.17 BRL, 2026-03-23} @ 122.0800000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem      1.99 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros          0.61 BRL
+    category: Cat.EXPENSES
+  Assets:Investimentos:IR-retido:Opções:Swing     0.00 BRL
+    category: Cat.OTHER
+  Expenses:Investimentos:Variável:ISS             0.20 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável                 -52.27 BRL
+    category: Cat.INCOME
+
+
+
+
+** Cash flows
+
+         date    amount currency  is_dividend source investment       transaction
+0  2026-03-10  -2968.56      BRL        False   cash       None  Compra de LFTB11
+1  2026-03-23 -11088.31      BRL        False   cash       None  Compra de LFTB11
+2  2026-04-01  -5028.15      BRL        False   cash       None  Compra de LFTB11
+3  2026-04-08  -9001.50      BRL        False   cash       None  Compra de LFTB11
+4  2026-05-15   4975.38      BRL        False   cash       None   Venda de LFTB11
+5  2026-05-21   4255.65      BRL        False   cash       None   Venda de LFTB11
+6  2026-05-28   2075.36      BRL        False   cash       None   Venda de LFTB11
+
+
+

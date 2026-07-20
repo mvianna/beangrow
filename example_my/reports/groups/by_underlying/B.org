@@ -1,0 +1,8 @@
+* by_underlying/B
+** Cash Flows
+
+         date   amount currency  is_dividend source                            investment       transaction
+0  2026-03-06 -3126.79      BRL        False   cash                                   NaN  Compra de B5P211
+1  2026-03-06 -1667.14      BRL        False   cash                                   NaN  Compra de B5P211
+2  2026-03-11 -4696.19      BRL        False   cash                                   NaN  Compra de B5P211
+3  2026-07-11  9489.48      BRL        False  close  Assets:Investimentos:Variável:Necton                  

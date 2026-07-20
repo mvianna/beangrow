@@ -1,0 +1,51 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Investimentos:Variável:Necton
+Balance: (200 CMINI521)
+** Category map
+
+
+{'Assets:Investimentos:Variável:Necton': <Cat.ASSET: 1>,
+ 'Assets:Investimentos:Variável:Swing:IRPF-prévio': None,
+ 'Assets:Necton:Liquidação': <Cat.CASH: 2>,
+ 'Equity:Ajuste-arredondamento': None,
+ 'Expenses:Investimentos:Variável:Corretagem': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:ISS': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:Outros': <Cat.EXPENSES: 4>}
+
+
+
+** Transactions
+
+2026-05-07 * "Compra de CMINI521 ON"
+  institution: "necton"
+  no_nota: "31815803"
+  data_liquidacao: "2026-05-08"
+  signature: "ASSET_CASH_EXPENSES_OTHER"
+  Assets:Necton:Liquidação                         -80.00 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='CMINI521_20260305_00', date=datetime.date(2026, 5, 7), amount=-80.0 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 364, 'institution': 'necton', 'no_nota': '31815803', 'data_liquidacao': '2026-05-08', '__tolerances__': {'BRL': Decimal('0.05')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 5, 7), flag='*', payee=None, narration='Compra de CMINI521 ON', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Necton:Liquidação', units=-80.0 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 368, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='CMINI521_20260305_00', date=datetime.date(2026, 5, 7), amount=-80.0 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 364, 'institution': 'necton', 'no_nota': '31815803', 'data_liquidacao': '2026-05-08', '__tolerances__': {'BRL': Decimal('0.05')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 5, 7), flag='*', payee=None, narration='Compra de CMINI521 ON', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Necton', units=200 CMINI521, cost=Cost(number=Decimal('0.4'), currency='BRL', date=datetime.date(2026, 5, 7), label=None), price=0.4 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 369, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=1.99 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 370, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=0.10 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 371, 'category': <Cat.EXPENSES: 4>}), Posting(account='Assets:Investimentos:Variável:Swing:IRPF-prévio', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 372, 'category': <Cat.OTHER: 6>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.21 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 373, 'category': <Cat.EXPENSES: 4>}), Posting(account='Equity:Ajuste-arredondamento', units=-2.3 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 374, '__automatic__': True, 'category': <Cat.OTHER: 6>})]))
+  Assets:Investimentos:Variável:Necton                200 CMINI521 {0.40 BRL, 2026-05-07} @ 0.4000000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem         1.99 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros             0.10 BRL
+    category: Cat.EXPENSES
+  Assets:Investimentos:Variável:Swing:IRPF-prévio    0.00 BRL
+    category: Cat.OTHER
+  Expenses:Investimentos:Variável:ISS                0.21 BRL
+    category: Cat.EXPENSES
+  Equity:Ajuste-arredondamento                      -2.30 BRL
+    category: Cat.OTHER
+
+
+
+
+** Cash flows
+
+         date  amount currency  is_dividend source investment            transaction
+0  2026-05-07   -80.0      BRL        False   cash       None  Compra de CMINI521 ON
+
+
+

@@ -1,0 +1,6 @@
+* by_ticker/SAPRT409
+** Cash Flows
+
+         date  amount currency  is_dividend source                            investment            transaction
+0  2026-05-04   150.0      BRL        False   cash                                   NaN  Venda de SAPRT409 UNT
+1  2026-07-19  -150.0      BRL        False  close  Assets:Investimentos:Variável:Necton                       

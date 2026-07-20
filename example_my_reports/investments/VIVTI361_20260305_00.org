@@ -1,0 +1,49 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Investimentos:Variável:Necton
+Balance: (200 VIVTI361)
+** Category map
+
+
+{'Assets:Investimentos:IR-retido:Opções:Swing': None,
+ 'Assets:Investimentos:Variável:Necton': <Cat.ASSET: 1>,
+ 'Assets:Necton:Liquidação': <Cat.CASH: 2>,
+ 'Expenses:Investimentos:Variável:Corretagem': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:ISS': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:Outros': <Cat.EXPENSES: 4>}
+
+
+
+** Transactions
+
+2026-06-24 * "Compra de VIVTI361 ON"
+  institution: "necton"
+  no_nota: "32737636"
+  data_liquidacao: "2026-06-25"
+  operacao: "Combo de alta VIVT OTM"
+  signature: "ASSET_CASH_EXPENSES_OTHER"
+  Assets:Necton:Liquidação                     -323.34 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='VIVTI361_20260305_00', date=datetime.date(2026, 6, 24), amount=-323.34 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 53, 'institution': 'necton', 'no_nota': '32737636', 'data_liquidacao': '2026-06-25', 'operacao': 'Combo de alta VIVT OTM', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 6, 24), flag='*', payee=None, narration='Compra de VIVTI361 ON', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Necton:Liquidação', units=-323.34 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 58, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='VIVTI361_20260305_00', date=datetime.date(2026, 6, 24), amount=-323.34 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 53, 'institution': 'necton', 'no_nota': '32737636', 'data_liquidacao': '2026-06-25', 'operacao': 'Combo de alta VIVT OTM', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 6, 24), flag='*', payee=None, narration='Compra de VIVTI361 ON', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Necton', units=200 VIVTI361, cost=Cost(number=Decimal('1.6'), currency='BRL', date=datetime.date(2026, 6, 24), label=None), price=1.6 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 59, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=2.65 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 60, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=0.42 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 61, 'category': <Cat.EXPENSES: 4>}), Posting(account='Assets:Investimentos:IR-retido:Opções:Swing', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 62, 'category': <Cat.OTHER: 6>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.27 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 63, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:Investimentos:Variável:Necton             200 VIVTI361 {1.60 BRL, 2026-06-24} @ 1.6000000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem      2.65 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros          0.42 BRL
+    category: Cat.EXPENSES
+  Assets:Investimentos:IR-retido:Opções:Swing     0.00 BRL
+    category: Cat.OTHER
+  Expenses:Investimentos:Variável:ISS             0.27 BRL
+    category: Cat.EXPENSES
+
+
+
+
+** Cash flows
+
+         date  amount currency  is_dividend source investment            transaction
+0  2026-06-24 -323.34      BRL        False   cash       None  Compra de VIVTI361 ON
+
+
+

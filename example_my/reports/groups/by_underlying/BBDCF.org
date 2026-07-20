@@ -1,0 +1,6 @@
+* by_underlying/BBDCF
+** Cash Flows
+
+         date  amount currency  is_dividend source                            investment         transaction
+0  2026-05-26   55.04      BRL        False   cash                                   NaN  Venda de BBDCF4 PN
+1  2026-07-11  -58.00      BRL        False  close  Assets:Investimentos:Variável:Necton                    

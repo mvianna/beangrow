@@ -1,0 +1,9 @@
+* by_underlying/BBA
+** Cash Flows
+
+         date   amount currency  is_dividend source                            investment             transaction
+0  2026-03-10 -2545.97      BRL        False   cash                                   NaN    Compra de BBAS3 ON I
+1  2026-03-10 -2526.93      BRL        False   cash                                   NaN   Compra de BBAS3 ON II
+2  2026-06-19  2000.25      BRL        False   cash                                   NaN  Exercício de BBASR201E
+3  2026-06-19   -24.00      BRL        False  other                                   NaN  Exercício de BBASR201E
+4  2026-07-19  1942.00      BRL        False  close  Assets:Investimentos:Variável:Necton                        

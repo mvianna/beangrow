@@ -1,0 +1,70 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:US:ETrade:CORP
+Balance: (250 CORP)
+** Category map
+
+
+{'Assets:US:ETrade:CORP': <Cat.ASSET: 1>,
+ 'Assets:US:ETrade:Cash': <Cat.CASH: 2>,
+ 'Expenses:Financial:Fees': <Cat.EXPENSES: 4>,
+ 'Income:US:ETrade:PnL': <Cat.INCOME: 5>}
+
+
+
+** Transactions
+
+2023-02-01 * "Buy 100 CORP"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash    -110.00 USD
+    category: Cat.CASH
+    flow: CashFlow(id='corp', date=datetime.date(2023, 2, 1), amount=-110.00 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 5151, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2023, 2, 1), flag='*', payee=None, narration='Buy 100 CORP', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-110.00 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 5152, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='corp', date=datetime.date(2023, 2, 1), amount=-110.00 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 5151, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2023, 2, 1), flag='*', payee=None, narration='Buy 100 CORP', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:CORP', units=100 CORP, cost=Cost(number=Decimal('1'), currency='USD', date=datetime.date(2023, 2, 1), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 5153, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Fees', units=10.00 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 5154, '__automatic__': True, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:CORP        100 CORP {1.00 USD, 2023-02-01}
+    category: Cat.ASSET
+  Expenses:Financial:Fees    10.00 USD
+    category: Cat.EXPENSES
+
+2023-03-15 * "Buy 100 CORP"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash    -210.00 USD
+    category: Cat.CASH
+    flow: CashFlow(id='corp', date=datetime.date(2023, 3, 15), amount=-210.00 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 5160, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2023, 3, 15), flag='*', payee=None, narration='Buy 100 CORP', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-210.00 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 5161, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='corp', date=datetime.date(2023, 3, 15), amount=-210.00 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 5160, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2023, 3, 15), flag='*', payee=None, narration='Buy 100 CORP', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:CORP', units=100 CORP, cost=Cost(number=Decimal('2'), currency='USD', date=datetime.date(2023, 3, 15), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 5162, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Fees', units=10.00 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 5163, '__automatic__': True, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:CORP        100 CORP {2.00 USD, 2023-03-15}
+    category: Cat.ASSET
+  Expenses:Financial:Fees    10.00 USD
+    category: Cat.EXPENSES
+
+2023-05-01 * "Buy 100 CORP"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash    -310.00 USD
+    category: Cat.CASH
+    flow: CashFlow(id='corp', date=datetime.date(2023, 5, 1), amount=-310.00 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 5170, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2023, 5, 1), flag='*', payee=None, narration='Buy 100 CORP', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-310.00 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 5171, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='corp', date=datetime.date(2023, 5, 1), amount=-310.00 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 5170, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2023, 5, 1), flag='*', payee=None, narration='Buy 100 CORP', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:CORP', units=100 CORP, cost=Cost(number=Decimal('3'), currency='USD', date=datetime.date(2023, 5, 1), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 5172, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Fees', units=10.00 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 5173, '__automatic__': True, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:CORP        100 CORP {3.00 USD, 2023-05-01}
+    category: Cat.ASSET
+  Expenses:Financial:Fees    10.00 USD
+    category: Cat.EXPENSES
+
+2023-06-01 * "Sell 50 CORP"
+  signature: "ASSET_CASH_INCOME"
+  Assets:US:ETrade:Cash   90.00 USD
+    category: Cat.CASH
+    flow: CashFlow(id='corp', date=datetime.date(2023, 6, 1), amount=90 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 5185, '__tolerances__': {}, 'signature': 'ASSET_CASH_INCOME'}, date=datetime.date(2023, 6, 1), flag='*', payee=None, narration='Sell 50 CORP', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=90 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 5186, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='corp', date=datetime.date(2023, 6, 1), amount=90 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 5185, '__tolerances__': {}, 'signature': 'ASSET_CASH_INCOME'}, date=datetime.date(2023, 6, 1), flag='*', payee=None, narration='Sell 50 CORP', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:CORP', units=-50 CORP, cost=Cost(number=Decimal('1'), currency='USD', date=datetime.date(2023, 2, 1), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 5187, 'category': <Cat.ASSET: 1>}), Posting(account='Income:US:ETrade:PnL', units=-40 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 5188, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:US:ETrade:CORP     -50 CORP {1.00 USD, 2023-02-01}
+    category: Cat.ASSET
+  Income:US:ETrade:PnL   -40.00 USD
+    category: Cat.INCOME
+
+
+
+
+** Cash flows
+
+         date  amount currency  is_dividend source investment   transaction
+0  2023-02-01  -110.0      USD        False   cash       None  Buy 100 CORP
+1  2023-03-15  -210.0      USD        False   cash       None  Buy 100 CORP
+2  2023-05-01  -310.0      USD        False   cash       None  Buy 100 CORP
+3  2023-06-01    90.0      USD        False   cash       None  Sell 50 CORP
+
+
+

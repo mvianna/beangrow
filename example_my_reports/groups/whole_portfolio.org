@@ -1,0 +1,217 @@
+* whole_portfolio
+** Cash Flows
+
+           date        amount currency  is_dividend source                                     investment                                                                                transaction
+0    2024-09-16   -852.090000      BRL        False   cash                                            NaN                                             Comprovante de Bolsa para 2024-09-16 NC: 69475
+1    2024-09-16    194.560000      BRL        False  other                                            NaN                                             Comprovante de Bolsa para 2024-09-16 NC: 69475
+2    2024-09-16    597.760000      BRL        False  other                                            NaN                                             Comprovante de Bolsa para 2024-09-16 NC: 69475
+3    2026-07-19     59.520000      BRL        False  close             Assets:Investimentos:Variável:Toro                                                                                           
+4    2021-10-22   -103.400000      BRL        False   cash                                            NaN                                                                         Compra de ALPHABET
+5    2026-07-19    103.400000      BRL        False  close             Assets:Investimentos:Variável:Toro                                                                                           
+6    2026-02-25  -1185.340000      BRL        False   cash                                            NaN                                                                         Compra de AUREN NM
+7    2026-05-07   1398.000000      BRL        False   cash                                            NaN                                                                       Venda de AUREN ON NM
+8    2024-09-16   -852.090000      BRL        False   cash                                            NaN                                             Comprovante de Bolsa para 2024-09-16 NC: 69475
+9    2024-09-16     59.520000      BRL        False  other                                            NaN                                             Comprovante de Bolsa para 2024-09-16 NC: 69475
+10   2024-09-16    597.760000      BRL        False  other                                            NaN                                             Comprovante de Bolsa para 2024-09-16 NC: 69475
+11   2026-07-19    264.480000      BRL        False  close             Assets:Investimentos:Variável:Toro                                                                                           
+12   2026-05-28  -3309.170000      BRL        False   cash                                            NaN                                                                         Compra de B3SA3 ON
+13   2026-07-19   3306.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+14   2026-03-06  -3126.790000      BRL        False   cash                                            NaN                                                                           Compra de B5P211
+15   2026-03-06  -1667.140000      BRL        False   cash                                            NaN                                                                           Compra de B5P211
+16   2026-03-11  -4696.190000      BRL        False   cash                                            NaN                                                                           Compra de B5P211
+17   2026-07-19   9489.480000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+18   2026-03-10  -2545.970000      BRL        False   cash                                            NaN                                                                       Compra de BBAS3 ON I
+19   2026-03-10  -2526.930000      BRL        False   cash                                            NaN                                                                      Compra de BBAS3 ON II
+20   2026-06-19   2000.250000      BRL        False   cash                                            NaN                                                                     Exercício de BBASR201E
+21   2026-06-19    -24.000000      BRL        False  other                                            NaN                                                                     Exercício de BBASR201E
+22   2026-07-19   1942.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+23   2026-05-22     70.600000      BRL        False   cash                                            NaN                                                                       Venda de BBASF218 ON
+24   2026-07-19    -74.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+25   2026-05-22    -25.100000      BRL        False   cash                                            NaN                                                                      Compra de BBASR201 ON
+26   2026-06-19   2000.250000      BRL        False   cash                                            NaN                                                                     Exercício de BBASR201E
+27   2026-06-19  -2536.450000      BRL        False  other                                            NaN                                                                     Exercício de BBASR201E
+28   2026-05-15  -1769.000000      BRL        False   cash                                            NaN                                                                         Compra de BBDC4 PN
+29   2026-06-19   1750.980000      BRL        False   cash                                            NaN                                                                     Exercício de BBDCR200E
+30   2026-06-19    -30.000000      BRL        False  other                                            NaN                                                                     Exercício de BBDCR200E
+31   2026-05-26     55.040000      BRL        False   cash                                            NaN                                                                         Venda de BBDCF4 PN
+32   2026-07-19    -58.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+33   2026-05-26    -31.540000      BRL        False   cash                                            NaN                                                                      Compra de BBDCR200 PN
+34   2026-06-19   1750.980000      BRL        False   cash                                            NaN                                                                     Exercício de BBDCR200E
+35   2026-06-19  -1768.000000      BRL        False  other                                            NaN                                                                     Exercício de BBDCR200E
+36   2026-04-16    429.420000      BRL        False   cash                                            NaN                                                                       Venda de BBSES356 ON
+37   2026-06-18     28.360000      BRL        False   cash                                            NaN                                                                      Compra de BBSES356 ON
+38   2026-05-27   -828.110000      BRL        False   cash                                            NaN                                                                     Compra de BPACH560 UNT
+39   2026-07-19    824.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+40   2026-05-27    374.120000      BRL        False   cash                                            NaN                                                                      Venda de BPACT530 UNT
+41   2026-07-19   -376.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+42   2023-02-08  -1790.000000      BRL        False   cash                                            NaN                                   Aplicação Fundo Investimento - BRADESCO FIC FIM OURO USD
+43   2023-06-02      0.000000      BRL        False   cash                                            NaN                                                                           IR s/ Come Cotas
+44   2023-11-30      0.000000      BRL        False   cash                                            NaN                                                                           IR s/ Come Cotas
+45   2024-05-29      0.000000      BRL        False   cash                                            NaN                                              Resgate de Fundo de Investimento - Come cotas
+46   2024-11-28      0.000000      BRL        False   cash                                            NaN                                              Resgate de Fundo de Investimento - Come cotas
+47   2025-05-25      0.000000      BRL        False   cash                                            NaN                                              Resgate de Fundo de Investimento - Come cotas
+48   2025-11-27      0.000000      BRL        False   cash                                            NaN                                              Resgate de Fundo de Investimento - Come cotas
+49   2026-04-22   3819.930000      BRL        False   cash                                            NaN                 RESGATE DO FUNDO BRADESCO FC FI MULT OURO USD BRADESCO FC FI MULT OURO USD
+50   2026-04-22    -36.290000      BRL        False   cash                                            NaN         IR S/ RESGATE DE FUNDO - BRADESCO FC FI MULT OURO USD BRADESCO FC FI MULT OURO USD
+51   2026-02-02  -4884.000000      BRL        False   cash                                            NaN                                                          Compra de SILVER TRUST BSLV39 DRE
+52   2026-02-02  -9768.000000      BRL        False   cash                                            NaN                                                          Compra de SILVER TRUST BSLV39 DRE
+53   2026-02-02  -4810.000000      BRL        False   cash                                            NaN                                                          Compra de SILVER TRUST BSLV39 DRE
+54   2026-04-23   8462.640000      BRL        False   cash                                            NaN                                                                  Venda de SILVER TRUST DRE
+55   2026-07-19   8462.640000      BRL        False  close               Assets:Investimentos:Variável:Xp                                                                                           
+56   2025-01-09 -21000.000000      BRL        False   cash                                            NaN                                                          COMPRA CDB | CDB AFINZ - JAN/2026
+57   2026-01-09  24328.070000      BRL        False   cash                                            NaN                                              Vencimento CDB12532M1A | CDB AFINZ - JAN/2026
+58   2022-11-25  -9999.910000      BRL        False   cash                                            NaN                                                    COMPRA CDB422AJWEU | CDB BMG - NOV/2024
+59   2022-11-25  -4499.930000      BRL        False   cash                                            NaN                                                    COMPRA CDB422HCXRD | CDB BMG - NOV/2024
+60   2024-11-04  12544.250000      BRL        False   cash                                            NaN                                                                RESGATE CDB FLU CDB422AJWEU
+61   2024-11-22   5673.620000      BRL        False   cash                                            NaN                                                                RESGATE CDB FLU CDB422HCXRD
+62   2024-11-22   -176.050000      BRL        False   cash                                            NaN                                                           IR - RESGATE CDB FLU CDB422HCXRD
+63   2022-11-25  -3281.230000      BRL        False   cash                                            NaN                                           COMPRA CDB1222XTO0 | CDB BANCO BV S/A - FEV/2023
+64   2023-02-16   3392.460000      BRL        False   cash                                            NaN                                                                RESGATE CDB FLU CDB1222XTO0
+65   2023-02-16    -25.030000      BRL        False   cash                                            NaN                                                           IR - RESGATE CDB FLU CDB1222XTO0
+66   2020-02-14  -1000.000000      BRL        False   cash                                            NaN                                                                Aplicação CDB Pós Banco BS2
+67   2021-09-14   1039.080000      BRL        False   cash                                            NaN                                                                  Resgate CDB Pós Banco BS2
+68   2021-09-15  -2539.000000      BRL        False   cash                                            NaN                                                                Aplicação CDB Pós Banco BS2
+69   2021-12-14   2576.770000      BRL        False   cash                                            NaN                                                                  Resgate CDB Pós Banco BS2
+70   2026-07-19  18482.000000      BRL        False  close         Assets:Investimentos:Renda-fixa:Pós:C6                                                                                           
+71   2024-09-16  -6000.000000      BRL        False   cash                                            NaN                                           Investimento renda fixa CDB BANCO SANTANDER S.A.
+72   2026-07-19   6000.000000      BRL        False  close       Assets:Investimentos:Renda-fixa:Pós:Toro                                                                                           
+73   2021-09-20  -5050.000000      BRL        False   cash                                            NaN  Investimento renda fixa CDB BANCO SEMEAR 105% CDI resgate a partir de __ e vencimentos em
+74   2024-09-09   7143.020000      BRL        False   cash                                            NaN                                                        Resgate renda fixa CDB BANCO SEMEAR
+75   2024-09-09   -313.950000      BRL        False   cash                                            NaN                                                  IR do resgate renda fixa CDB BANCO SEMEAR
+76   2022-11-25  -2000.000000      BRL        False   cash                                            NaN                                                    COMPRA CDB | CDB BANCO XP SA - FEV/2023
+77   2023-02-24   2068.310000      BRL        False   cash                                            NaN                                                                RESGATE CDB FLU CDB422I0HTJ
+78   2023-02-24    -15.370000      BRL        False   cash                                            NaN                                                           IR - RESGATE CDB FLU CDB422I0HTJ
+79   2026-05-07    -80.000000      BRL        False   cash                                            NaN                                                                      Compra de CMINI521 ON
+80   2026-07-19     80.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+81   2026-05-07     80.000000      BRL        False   cash                                            NaN                                                                        Venda de CPLEU15 ON
+82   2026-07-19    -80.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+83   2026-04-24   1030.000000      BRL        False   cash                                            NaN                                                                       Venda de CYRES272 ON
+84   2026-07-19  -1030.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+85   2022-11-11   2879.100000      USD        False  other                                            NaN                                                                            falência da FTX
+86   2026-07-19    620.900000      USD        False  close                    Assets:Direitos-creditórios                                                                                           
+87   2022-11-11    620.900000      USD        False  other                                            NaN                                                                            falência da FTX
+88   2026-04-06   -359.650000      BRL        False   cash                                            NaN                                                                      Compra de DIRRF150 ON
+89   2026-04-15    114.000000      BRL        False   cash                                            NaN                                                                       Venda de DIRRF150 ON
+90   2026-04-17    -10.000000      BRL        False   cash                                            NaN                                                                       Venda de DIRRF150 ON
+91   2026-07-19    560.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+92   2026-07-15    510.180000      BRL        False   cash                                            NaN                                                                       Venda de DIRRI117 ON
+93   2026-07-19   -507.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+94   2026-07-16   -141.850000      BRL        False   cash                                            NaN                                                                      Compra de DIRRI142 ON
+95   2026-07-19    138.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+96   2026-07-15    378.240000      BRL        False   cash                                            NaN                                                                       Venda de DIRRU142 ON
+97   2026-07-19   -387.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+98   2026-07-19  29000.000000      BRL        False  close                                    Assets:Bens                                                                                           
+99   2026-03-11    328.370000      BRL        False   cash                                            NaN                                                                       Venda de GGBRR200 PN
+100  2026-05-04    -12.000000      BRL        False   cash                                            NaN                                                                      Compra de GGBRR200 PN
+101  2026-05-08    -10.190000      BRL        False   cash                                            NaN                                                                      Compra de GGBRR200 PN
+102  2026-03-03  -3788.910000      BRL        False   cash                                            NaN                                                                  Compra de INVESTO GLDX CI
+103  2026-07-19   3787.800000      BRL        False  close       Assets:Investimentos:Variável:Cm-capital                                                                                           
+104  2021-10-22   -103.420000      BRL        False   cash                                            NaN                                             Comprovante de Bolsa para 2021-10-22 NC: 37413
+105  2026-07-19    103.420000      BRL        False  close             Assets:Investimentos:Variável:Toro                                                                                           
+106  2026-07-19    502.080000      BRL        False  close               Assets:Investimentos:Variável:C6                                                                                           
+107  2026-02-27  -1602.040000      BRL        False   cash                                            NaN                                                                      Compra de IT NOW IB5M
+108  2026-07-19   1576.380000      BRL        False  close       Assets:Investimentos:Variável:Cm-capital                                                                                           
+109  2026-03-05  -2913.290000      BRL        False   cash                                            NaN                                                                           Compra de IB5M11
+110  2026-07-19   2910.240000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+111  2026-06-16    710.090000      BRL        False   cash                                            NaN                                                                       Venda de KLBNV22 UNT
+112  2026-07-19   -672.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+113  2026-07-19   2500.000000      BRL        False  close                                    Assets:Bens                                                                                           
+114  2025-01-09 -19535.110000      BRL        False   cash                                            NaN                                     COMPRA 24I02532519 | LCA BANCO BOCOM BBM SA - SET/2025
+115  2025-09-30  21171.000000      BRL        False   cash                                            NaN                                 Vencimento 24I02532519 | LCA BANCO BOCOM BBM SA - SET/2025
+116  2022-11-25  -5462.640000      BRL        False   cash                                            NaN                                COMPRA 22C00196169 | LCA China Construction Bank - MAR/2023
+117  2023-03-08   5632.630000      BRL        False   cash                                            NaN                                                                    RESGATE LCA 22C00196169
+118  2025-01-09 -15000.000000      BRL        False   cash                                            NaN                                       COMPRA LCA | LCA BANCO COOPERATIVO SICOOB - JAN/2027
+119  2026-07-19  15000.000000      BRL        False  close         Assets:Investimentos:Renda-fixa:Pós:Xp                                                                                           
+120  2021-09-14 -15000.000000      BRL        False   cash                                            NaN                                                              Aplicação LCI Pós BTG Pactual
+121  2021-09-17 -10000.000000      BRL        False   cash                                            NaN                                                              Aplicação LCI Pós BTG Pactual
+122  2021-12-13  15224.370000      BRL        False   cash                                            NaN                                                                Resgate LCI Pós BTG Pactual
+123  2021-12-16  10153.780000      BRL        False   cash                                            NaN                                                                Resgate LCI Pós BTG Pactual
+124  2026-02-25  -1652.770000      BRL        False   cash                                            NaN                                                                  Compra de INVESTO LFTBF11
+125  2026-02-27  -2248.460000      BRL        False   cash                                            NaN                                                                     Compra de INVESTO LFTB
+126  2026-02-27  -2011.780000      BRL        False   cash                                            NaN                                                                     Compra de INVESTO LFTB
+127  2026-07-19   6104.000000      BRL        False  close       Assets:Investimentos:Variável:Cm-capital                                                                                           
+128  2026-07-19   3052.000000      BRL        False  close  Assets:Investimentos:Renda-fixa:Fundos:Genial                                                                                           
+129  2026-03-10  -2968.560000      BRL        False   cash                                            NaN                                                                           Compra de LFTB11
+130  2026-03-23 -11088.310000      BRL        False   cash                                            NaN                                                                           Compra de LFTB11
+131  2026-04-01  -5028.150000      BRL        False   cash                                            NaN                                                                           Compra de LFTB11
+132  2026-04-08  -9001.500000      BRL        False   cash                                            NaN                                                                           Compra de LFTB11
+133  2026-05-15   4975.380000      BRL        False   cash                                            NaN                                                                            Venda de LFTB11
+134  2026-05-21   4255.650000      BRL        False   cash                                            NaN                                                                            Venda de LFTB11
+135  2026-05-28   2075.360000      BRL        False   cash                                            NaN                                                                            Venda de LFTB11
+136  2026-07-19  17335.360000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+137  2026-04-24   -270.000000      BRL        False   cash                                            NaN                                                                      Compra de LWSAH450 ON
+138  2026-07-19    270.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+139  2024-09-16   -852.090000      BRL        False   cash                                            NaN                                             Comprovante de Bolsa para 2024-09-16 NC: 69475
+140  2024-09-16     59.520000      BRL        False  other                                            NaN                                             Comprovante de Bolsa para 2024-09-16 NC: 69475
+141  2024-09-16    194.560000      BRL        False  other                                            NaN                                             Comprovante de Bolsa para 2024-09-16 NC: 69475
+142  2026-07-19    597.760000      BRL        False  close             Assets:Investimentos:Variável:Toro                                                                                           
+143  2026-04-17   -243.670000      BRL        False   cash                                            NaN                                                                         Compra de ROXOG140
+144  2026-07-19    240.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+145  2026-04-17    118.170000      BRL        False   cash                                            NaN                                                                          Venda de ROXOS125
+146  2026-06-16   -573.860000      BRL        False   cash                                            NaN                                                                         Compra de ROXOS125
+147  2026-04-24    270.000000      BRL        False   cash                                            NaN                                                                      Venda de SANBT292 UNT
+148  2026-07-19   -270.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+149  2026-05-04   -510.000000      BRL        False   cash                                            NaN                                                                     Compra de SAPRH434 UNT
+150  2026-07-19    510.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+151  2026-05-04    150.000000      BRL        False   cash                                            NaN                                                                      Venda de SAPRT409 UNT
+152  2026-07-19   -150.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+153  2026-06-12    443.600000      BRL        False   cash                                            NaN                                                                      Compra de SBSPJ289 ON
+154  2026-06-12   -887.200000      BRL        False   cash                                            NaN                                                                      Compra de SBSPJ289 ON
+155  2026-07-19    440.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+156  2026-06-12   -198.370000      BRL        False   cash                                            NaN                                                                        Venda de SBSPZ74 ON
+157  2026-06-12    396.740000      BRL        False   cash                                            NaN                                                                        Venda de SBSPZ74 ON
+158  2026-07-19   -200.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+159  2026-05-15 -14597.280000      BRL        False   cash                                            NaN                                                                   EXERC OPC VENDA SUZBQ497
+160  2026-05-15    513.000000      BRL        False  other                                            NaN                                                                   EXERC OPC VENDA SUZBQ497
+161  2026-07-19  12510.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+162  2026-04-16    509.950000      BRL        False   cash                                            NaN                                                                       Venda de SUZBQ497 ON
+163  2026-05-15 -14597.280000      BRL        False   cash                                            NaN                                                                   EXERC OPC VENDA SUZBQ497
+164  2026-05-15  12510.000000      BRL        False  other                                            NaN                                                                   EXERC OPC VENDA SUZBQ497
+165  2026-05-08    235.480000      BRL        False   cash                                            NaN                                                                       Venda de SUZBS426 ON
+166  2026-07-19   -240.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+167  2022-11-29  -2686.410000      BRL        False   cash                                            NaN                                                 COMPRA TESOURO DIRETO CLIENTES PRÉ 13,64 %
+168  2025-01-02   3496.840000      BRL        False   cash                                            NaN                                                                  LIQUIDAÇÃO TESOURO DIRETO
+169  2025-01-02   -123.540000      BRL        False   cash                                            NaN                                                                            IRPF S/ TITULOS
+170  2024-11-14  -2018.022000      BRL        False  other                                            NaN                                                        transferência de custodia para a XP
+171  2024-11-14  -2418.638400      BRL        False  other                                            NaN                                                        transferência de custodia para a XP
+172  2024-11-14  -5324.040800      BRL        False  other                                            NaN                                                        transferência de custodia para a XP
+173  2025-03-05   3227.000000      BRL        False   cash                                            NaN                                                                LIQUIDAÇÃO TESOURO DIRETO I
+174  2025-03-05   3549.700000      BRL        False   cash                                            NaN                                                               LIQUIDAÇÃO TESOURO DIRETO II
+175  2025-03-05   8874.250000      BRL        False   cash                                            NaN                                                              LIQUIDAÇÃO TESOURO DIRETO III
+176  2025-03-05   -200.270000      BRL        False   cash                                            NaN                                                                            IRPF S/ TITULOS
+177  2025-03-05   -181.690000      BRL        False   cash                                            NaN                                                                            IRPF S/ TITULOS
+178  2025-03-05   -503.330000      BRL        False   cash                                            NaN                                                                            IRPF S/ TITULOS
+179  2019-04-15 -28528.820000      BRL        False   cash                                            NaN                                                                        CPAS TESOURO DIRETO
+180  2019-05-06  -2418.630000      BRL        False   cash                                            NaN                                                                        CPAS TESOURO DIRETO
+181  2019-05-13  -2018.020000      BRL        False   cash                                            NaN                                                                        CPAS TESOURO DIRETO
+182  2020-03-26   4218.000000      BRL        False   cash                                            NaN                                                                       VENDA TESOURO DIRETO
+183  2020-04-01   2532.150000      BRL        False   cash                                            NaN                                                                       VENDA TESOURO DIRETO
+184  2020-05-06   3068.650000      BRL        False   cash                                            NaN                                                                       VENDA TESOURO DIRETO
+185  2020-06-12   1485.230000      BRL        False   cash                                            NaN                                                                       VENDA TESOURO DIRETO
+186  2020-08-07   7032.760000      BRL        False   cash                                            NaN                                                                       VENDA TESOURO DIRETO
+187  2020-11-26   1381.840000      BRL        False   cash                                            NaN                                                                       VENDA TESOURO DIRETO
+188  2021-11-30   4989.630000      BRL        False   cash                                            NaN                                                                       VENDA TESOURO DIRETO
+189  2024-11-14   2018.022000      BRL        False  other                                            NaN                                                        transferência de custodia para a XP
+190  2024-11-14   2418.638400      BRL        False  other                                            NaN                                                        transferência de custodia para a XP
+191  2024-11-14   5324.040800      BRL        False  other                                            NaN                                                        transferência de custodia para a XP
+192  2020-02-20  -2000.000000      BRL        False   cash                                            NaN            TED TER BCO 017 AGE 0001 CTA 3979 9 - TED APLICAÇÃO FUNDOS Trend Ouro Dólar FIM
+193  2022-11-28  -2000.000000      BRL        False   cash                                            NaN                TED TER BCO 17 AGE 1 CTA 3979 9 - TED APLICAÇÃO FUNDOS Trend Ouro Dólar FIM
+194  2026-07-19   4452.564578      BRL        False  close        Assets:Investimentos:Variável:Fundos:Xp                                                                                           
+195  2026-03-11   -337.660000      BRL        False   cash                                            NaN                                                                      Compra de TUPYI145 ON
+196  2026-07-19    334.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+197  2026-06-24   -323.340000      BRL        False   cash                                            NaN                                                                      Compra de VIVTI361 ON
+198  2026-07-19    320.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+199  2026-06-24    158.320000      BRL        False   cash                                            NaN                                                                       Venda de VIVTU343 ON
+200  2026-07-19   -160.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+201  2026-05-19  -4170.420000      BRL        False   cash                                            NaN                                                                         Compra de WEGE3 ON
+202  2026-07-19   4167.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+203  2026-05-20    187.730000      BRL        False   cash                                            NaN                                                                       Venda de WEGEF420 ON
+204  2026-07-19   -185.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+205  2026-07-16    -27.750000      BRL        False   cash                                            NaN                                                                      Compra de WEGEG442 ON
+206  2026-07-19     27.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+207  2026-06-18    300.740000      BRL        False   cash                                            NaN                                                                       Venda de WEGEG449 ON
+208  2026-07-19   -362.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+209  2026-05-20   -148.540000      BRL        False   cash                                            NaN                                                                      Compra de WEGES417 ON
+210  2026-07-19    141.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           
+211  2026-04-24   -783.000000      BRL        False   cash                                            NaN                                                                      Compra de WIZCD120 ON
+212  2026-07-19    783.000000      BRL        False  close           Assets:Investimentos:Variável:Necton                                                                                           

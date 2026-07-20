@@ -1,0 +1,6 @@
+* by_underlying/GLD
+** Cash Flows
+
+         date   amount currency  is_dividend source                                investment                transaction
+0  2026-03-03 -3788.91      BRL        False   cash                                       NaN  Compra de INVESTO GLDX CI
+1  2026-07-19  3787.80      BRL        False  close  Assets:Investimentos:Variável:Cm-capital                           

@@ -1,0 +1,198 @@
+investments {
+  investment {
+    currency: "CORPEUR"
+    asset_account: "Assets:US:ETrade:CORPEUR"
+    cash_accounts: "Assets:US:ETrade:CashEUR"
+    id: "CORPEUR"
+  }
+  investment {
+    currency: "GLD"
+    asset_account: "Assets:US:ETrade:GLD"
+    cash_accounts: "Assets:US:ETrade:Cash"
+    id: "GLD"
+  }
+  investment {
+    currency: "ITOT"
+    asset_account: "Assets:US:ETrade:ITOT"
+    cash_accounts: "Assets:US:ETrade:Cash"
+    id: "ITOT"
+  }
+  investment {
+    currency: "CORPSPL"
+    asset_account: "Assets:US:ETrade:CORPSPL"
+    cash_accounts: "Assets:US:ETrade:Cash"
+    id: "CORPSPL"
+  }
+  investment {
+    currency: "VEA"
+    asset_account: "Assets:US:ETrade:VEA"
+    cash_accounts: "Assets:US:ETrade:Cash"
+    id: "VEA"
+  }
+  investment {
+    currency: "EUR"
+    asset_account: "Assets:US:ETrade:CashEUR"
+    cash_accounts: "Assets:US:ETrade:CashEUR"
+    id: "EUR"
+  }
+  investment {
+    currency: "CORP"
+    asset_account: "Assets:US:ETrade:CORP"
+    cash_accounts: "Assets:US:ETrade:Cash"
+    id: "CORP"
+  }
+  investment {
+    currency: "VHT"
+    asset_account: "Assets:US:ETrade:VHT"
+    cash_accounts: "Assets:US:ETrade:Cash"
+    id: "VHT"
+  }
+  investment {
+    currency: "VBMPX"
+    asset_account: "Assets:US:Vanguard:VBMPX"
+    cash_accounts: "Assets:US:Vanguard:Cash"
+    id: "VBMPX"
+  }
+  investment {
+    currency: "RGAGX"
+    asset_account: "Assets:US:Vanguard:RGAGX"
+    cash_accounts: "Assets:US:Vanguard:Cash"
+    id: "RGAGX"
+  }
+}
+groups {
+  group {
+    name: "by_ticker/CORPEUR"
+    investment: "CORPEUR"
+  }
+  group {
+    name: "by_ticker/GLD"
+    investment: "GLD"
+  }
+  group {
+    name: "by_ticker/ITOT"
+    investment: "ITOT"
+  }
+  group {
+    name: "by_ticker/CORPSPL"
+    investment: "CORPSPL"
+  }
+  group {
+    name: "by_ticker/VEA"
+    investment: "VEA"
+  }
+  group {
+    name: "by_ticker/EUR"
+    investment: "EUR"
+  }
+  group {
+    name: "by_ticker/CORP"
+    investment: "CORP"
+  }
+  group {
+    name: "by_ticker/VHT"
+    investment: "VHT"
+  }
+  group {
+    name: "by_ticker/VBMPX"
+    investment: "VBMPX"
+  }
+  group {
+    name: "by_ticker/RGAGX"
+    investment: "RGAGX"
+  }
+  group {
+    name: "by_underlying/CORPEUR"
+    investment: "CORPEUR"
+  }
+  group {
+    name: "by_underlying/GLD"
+    investment: "GLD"
+  }
+  group {
+    name: "by_underlying/ITOT"
+    investment: "ITOT"
+  }
+  group {
+    name: "by_underlying/CORPSPL"
+    investment: "CORPSPL"
+  }
+  group {
+    name: "by_underlying/VEA"
+    investment: "VEA"
+  }
+  group {
+    name: "by_underlying/EUR"
+    investment: "EUR"
+  }
+  group {
+    name: "by_underlying/CORP"
+    investment: "CORP"
+  }
+  group {
+    name: "by_underlying/VHT"
+    investment: "VHT"
+  }
+  group {
+    name: "by_underlying/VBMPX"
+    investment: "VBMPX"
+  }
+  group {
+    name: "by_underlying/RGAGX"
+    investment: "RGAGX"
+  }
+  group {
+    name: "by_asset_class/options"
+    investment: "CORPEUR"
+  }
+  group {
+    name: "by_asset_class/etfs"
+    investment: "GLD"
+  }
+  group {
+    name: "by_asset_class/etfs"
+    investment: "ITOT"
+  }
+  group {
+    name: "by_asset_class/options"
+    investment: "CORPSPL"
+  }
+  group {
+    name: "by_asset_class/etfs"
+    investment: "VEA"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "EUR"
+  }
+  group {
+    name: "by_asset_class/options"
+    investment: "CORP"
+  }
+  group {
+    name: "by_asset_class/etfs"
+    investment: "VHT"
+  }
+  group {
+    name: "by_asset_class/etfs"
+    investment: "VBMPX"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "RGAGX"
+  }
+  group {
+    name: "whole_portfolio"
+    investment: "CORPEUR"
+    investment: "GLD"
+    investment: "ITOT"
+    investment: "CORPSPL"
+    investment: "VEA"
+    investment: "EUR"
+    investment: "CORP"
+    investment: "VHT"
+    investment: "VBMPX"
+    investment: "RGAGX"
+  }
+}
+

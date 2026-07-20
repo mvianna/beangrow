@@ -1,0 +1,7 @@
+* by_ticker/SUZBQ497
+** Cash Flows
+
+         date    amount currency  is_dividend source investment               transaction
+0  2026-04-16    509.95      BRL        False   cash       None      Venda de SUZBQ497 ON
+1  2026-05-15 -14597.28      BRL        False   cash       None  EXERC OPC VENDA SUZBQ497
+2  2026-05-15  12510.00      BRL        False  other       None  EXERC OPC VENDA SUZBQ497

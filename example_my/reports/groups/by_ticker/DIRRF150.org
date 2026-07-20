@@ -1,0 +1,8 @@
+* by_ticker/DIRRF150
+** Cash Flows
+
+         date  amount currency  is_dividend source                            investment            transaction
+0  2026-04-06 -359.65      BRL        False   cash                                   NaN  Compra de DIRRF150 ON
+1  2026-04-15  114.00      BRL        False   cash                                   NaN   Venda de DIRRF150 ON
+2  2026-04-17  -10.00      BRL        False   cash                                   NaN   Venda de DIRRF150 ON
+3  2026-07-11  560.00      BRL        False  close  Assets:Investimentos:Variável:Necton                       

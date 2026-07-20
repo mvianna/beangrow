@@ -1,0 +1,6 @@
+* by_underlying/WIZC
+** Cash Flows
+
+         date  amount currency  is_dividend source                            investment            transaction
+0  2026-04-24  -783.0      BRL        False   cash                                   NaN  Compra de WIZCD120 ON
+1  2026-07-19   783.0      BRL        False  close  Assets:Investimentos:Variável:Necton                       

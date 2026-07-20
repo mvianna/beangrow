@@ -1,0 +1,58 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Investimentos:Renda-fixa:Pós:Toro
+Balance: ()
+** Category map
+
+
+{'Assets:Investimentos:Renda-fixa:Pós:Toro': <Cat.ASSET: 1>,
+ 'Assets:Toro:Cc-inv': <Cat.CASH: 2>,
+ 'Expenses:Investimentos:IR': <Cat.EXPENSES: 4>,
+ 'Income:Investimentos:Renda-fixa:Pós': <Cat.INCOME: 5>}
+
+
+
+** Transactions
+
+2021-09-20 * "Investimento renda fixa CDB BANCO SEMEAR 105% CDI resgate a partir de __ e vencimentos em " ^resgate-cdb-2024-09-09
+  liquido: "2021-09-20"
+  signature: "ASSET_CASH"
+  Assets:Toro:Cc-inv                        -5050.00 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='CDBSEMEAR_20210920_00', date=datetime.date(2021, 9, 20), amount=-5050.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\toro.beancount', 'lineno': 18, 'liquido': '2021-09-20', '__tolerances__': {'BRL': Decimal('0.005'), 'CDBSEMEAR': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2021, 9, 20), flag='*', payee=None, narration='Investimento renda fixa CDB BANCO SEMEAR 105% CDI resgate a partir de __ e vencimentos em ', tags=frozenset(), links=frozenset({'resgate-cdb-2024-09-09'}), postings=[Posting(account='Assets:Toro:Cc-inv', units=-5050.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\toro.beancount', 'lineno': 20, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='CDBSEMEAR_20210920_00', date=datetime.date(2021, 9, 20), amount=-5050.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\toro.beancount', 'lineno': 18, 'liquido': '2021-09-20', '__tolerances__': {'BRL': Decimal('0.005'), 'CDBSEMEAR': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2021, 9, 20), flag='*', payee=None, narration='Investimento renda fixa CDB BANCO SEMEAR 105% CDI resgate a partir de __ e vencimentos em ', tags=frozenset(), links=frozenset({'resgate-cdb-2024-09-09'}), postings=[...]))}), Posting(account='Assets:Investimentos:Renda-fixa:Pós:Toro', units=5050.00 CDBSEMEAR, cost=Cost(number=Decimal('1.00'), currency='BRL', date=datetime.date(2021, 9, 20), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\toro.beancount', 'lineno': 21, 'category': <Cat.ASSET: 1>})]))
+  Assets:Investimentos:Renda-fixa:Pós:Toro   5050.00 CDBSEMEAR {1.00 BRL, 2021-09-20}
+    category: Cat.ASSET
+
+2024-09-09 * "Resgate renda fixa CDB BANCO SEMEAR" ^resgate-cdb-2024-09-09
+  liquido: "2024-09-09"
+  signature: "ASSET_CASH_INCOME"
+  Assets:Toro:Cc-inv                         7143.02 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='CDBSEMEAR_20210920_00', date=datetime.date(2024, 9, 9), amount=7143.02 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\toro.beancount', 'lineno': 85, 'liquido': '2024-09-09', '__tolerances__': {'BRL': Decimal('0.005'), 'CDBSEMEAR': Decimal('0.005')}, 'signature': 'ASSET_CASH_INCOME'}, date=datetime.date(2024, 9, 9), flag='*', payee=None, narration='Resgate renda fixa CDB BANCO SEMEAR', tags=frozenset(), links=frozenset({'resgate-cdb-2024-09-09'}), postings=[Posting(account='Assets:Toro:Cc-inv', units=7143.02 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\toro.beancount', 'lineno': 87, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='CDBSEMEAR_20210920_00', date=datetime.date(2024, 9, 9), amount=7143.02 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\toro.beancount', 'lineno': 85, 'liquido': '2024-09-09', '__tolerances__': {'BRL': Decimal('0.005'), 'CDBSEMEAR': Decimal('0.005')}, 'signature': 'ASSET_CASH_INCOME'}, date=datetime.date(2024, 9, 9), flag='*', payee=None, narration='Resgate renda fixa CDB BANCO SEMEAR', tags=frozenset(), links=frozenset({'resgate-cdb-2024-09-09'}), postings=[...]))}), Posting(account='Income:Investimentos:Renda-fixa:Pós', units=-2093.02 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\toro.beancount', 'lineno': 88, '__automatic__': True, 'category': <Cat.INCOME: 5>}), Posting(account='Assets:Investimentos:Renda-fixa:Pós:Toro', units=-5050.00 CDBSEMEAR, cost=Cost(number=Decimal('1.00'), currency='BRL', date=datetime.date(2021, 9, 20), label=None), price=1.414459405940594059405940594 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\toro.beancount', 'lineno': 89, 'category': <Cat.ASSET: 1>})]))
+  Income:Investimentos:Renda-fixa:Pós       -2093.02 BRL
+    category: Cat.INCOME
+  Assets:Investimentos:Renda-fixa:Pós:Toro  -5050.00 CDBSEMEAR {1.00 BRL, 2021-09-20} @ 1.4144594059 BRL
+    category: Cat.ASSET
+
+2024-09-09 * "IR do resgate renda fixa CDB BANCO SEMEAR" ^resgate-cdb-2024-09-09
+  liquido: "2024-09-09"
+  signature: "CASH_EXPENSES"
+  Assets:Toro:Cc-inv         -313.95 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='CDBSEMEAR_20210920_00', date=datetime.date(2024, 9, 9), amount=-313.95 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\toro.beancount', 'lineno': 91, 'liquido': '2024-09-09', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'CASH_EXPENSES'}, date=datetime.date(2024, 9, 9), flag='*', payee=None, narration='IR do resgate renda fixa CDB BANCO SEMEAR', tags=frozenset(), links=frozenset({'resgate-cdb-2024-09-09'}), postings=[Posting(account='Assets:Toro:Cc-inv', units=-313.95 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\toro.beancount', 'lineno': 93, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='CDBSEMEAR_20210920_00', date=datetime.date(2024, 9, 9), amount=-313.95 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\toro.beancount', 'lineno': 91, 'liquido': '2024-09-09', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'CASH_EXPENSES'}, date=datetime.date(2024, 9, 9), flag='*', payee=None, narration='IR do resgate renda fixa CDB BANCO SEMEAR', tags=frozenset(), links=frozenset({'resgate-cdb-2024-09-09'}), postings=[...]))}), Posting(account='Expenses:Investimentos:IR', units=313.95 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\toro.beancount', 'lineno': 94, '__automatic__': True, 'category': <Cat.EXPENSES: 4>})]))
+  Expenses:Investimentos:IR   313.95 BRL
+    category: Cat.EXPENSES
+
+
+
+
+** Cash flows
+
+         date   amount currency  is_dividend source investment                                                                                transaction
+0  2021-09-20 -5050.00      BRL        False   cash       None  Investimento renda fixa CDB BANCO SEMEAR 105% CDI resgate a partir de __ e vencimentos em
+1  2024-09-09  7143.02      BRL        False   cash       None                                                        Resgate renda fixa CDB BANCO SEMEAR
+2  2024-09-09  -313.95      BRL        False   cash       None                                                  IR do resgate renda fixa CDB BANCO SEMEAR
+
+
+

@@ -1,0 +1,157 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Investimentos:Variável:Cm-capital
+Balance: ()
+** Category map
+
+
+{'Assets:Cm-capital:Cc-inv': <Cat.CASH: 2>,
+ 'Assets:Investimentos:Variável:Cm-capital': <Cat.ASSET: 1>,
+ 'Equity:Ajuste-arredondamento': None,
+ 'Expenses:Investimentos:IR': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:Corretagem': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:IRPF': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:ISS': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:Outros': <Cat.EXPENSES: 4>,
+ 'Income:Investimentos:Variável': <Cat.INCOME: 5>,
+ 'Income:Investimentos:Variável:Ações:GC': <Cat.INCOME: 5>}
+
+
+
+** Transactions
+
+2023-02-08 * "Aplicação Fundo Investimento - BRADESCO FIC FIM OURO USD"
+  signature: "ASSET_CASH"
+  Assets:Cm-capital:Cc-inv                       -1790.00 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='BRADESCOOURODOLAR_20230208_00', date=datetime.date(2023, 2, 8), amount=-1790.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 193, '__tolerances__': {'BRL': Decimal('0.005'), 'BRADESCOOURODOLAR': Decimal('5E-9')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2023, 2, 8), flag='*', payee=None, narration='Aplicação Fundo Investimento - BRADESCO FIC FIM OURO USD', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Cm-capital:Cc-inv', units=-1790.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 194, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='BRADESCOOURODOLAR_20230208_00', date=datetime.date(2023, 2, 8), amount=-1790.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 193, '__tolerances__': {'BRL': Decimal('0.005'), 'BRADESCOOURODOLAR': Decimal('5E-9')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2023, 2, 8), flag='*', payee=None, narration='Aplicação Fundo Investimento - BRADESCO FIC FIM OURO USD', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Cm-capital', units=1626.09277522 BRADESCOOURODOLAR, cost=Cost(number=Decimal('1.1007982000'), currency='BRL', date=datetime.date(2023, 6, 2), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 195, 'category': <Cat.ASSET: 1>})]))
+  Assets:Investimentos:Variável:Cm-capital  1626.09277522 BRADESCOOURODOLAR {1.10 BRL, 2023-06-02}
+    category: Cat.ASSET
+
+2023-06-02 * "IR s/ Come Cotas"
+  signature: "ASSET_CASH_EXPENSES_INCOME_OTHER"
+  Assets:Cm-capital:Cc-inv                         0.00 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='BRADESCOOURODOLAR_20230208_00', date=datetime.date(2023, 6, 2), amount=0.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 199, '__tolerances__': {'BRL': Decimal('0.005'), 'BRADESCOOURODOLAR': Decimal('5E-9')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHER'}, date=datetime.date(2023, 6, 2), flag='*', payee=None, narration='IR s/ Come Cotas', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Cm-capital:Cc-inv', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 200, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='BRADESCOOURODOLAR_20230208_00', date=datetime.date(2023, 6, 2), amount=0.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 199, '__tolerances__': {'BRL': Decimal('0.005'), 'BRADESCOOURODOLAR': Decimal('5E-9')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHER'}, date=datetime.date(2023, 6, 2), flag='*', payee=None, narration='IR s/ Come Cotas', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Cm-capital', units=-3.12967293 BRADESCOOURODOLAR, cost=Cost(number=Decimal('1.1007982000'), currency='BRL', date=datetime.date(2023, 6, 2), label=None), price=1.1151325000 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 201, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:IR', units=1.24 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 202, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável:Ações:GC', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 203, 'category': <Cat.INCOME: 5>}), Posting(account='Equity:Ajuste-arredondamento', units=2.21 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 204, '__automatic__': True, 'category': <Cat.OTHER: 6>})]))
+  Assets:Investimentos:Variável:Cm-capital  -3.12967293 BRADESCOOURODOLAR {1.10 BRL, 2023-06-02} @ 1.1151325000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:IR                        1.24 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável:Ações:GC           0.00 BRL
+    category: Cat.INCOME
+  Equity:Ajuste-arredondamento                     2.21 BRL
+    category: Cat.OTHER
+
+2023-11-30 * "IR s/ Come Cotas"
+  signature: "ASSET_CASH_EXPENSES_INCOME_OTHER"
+  Assets:Cm-capital:Cc-inv                         0.00 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='BRADESCOOURODOLAR_20230208_00', date=datetime.date(2023, 11, 30), amount=0.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 206, '__tolerances__': {'BRL': Decimal('0.005'), 'BRADESCOOURODOLAR': Decimal('5E-9')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHER'}, date=datetime.date(2023, 11, 30), flag='*', payee=None, narration='IR s/ Come Cotas', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Cm-capital:Cc-inv', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 207, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='BRADESCOOURODOLAR_20230208_00', date=datetime.date(2023, 11, 30), amount=0.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 206, '__tolerances__': {'BRL': Decimal('0.005'), 'BRADESCOOURODOLAR': Decimal('5E-9')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHER'}, date=datetime.date(2023, 11, 30), flag='*', payee=None, narration='IR s/ Come Cotas', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Cm-capital', units=-1.11108064 BRADESCOOURODOLAR, cost=Cost(number=Decimal('1.1007982000'), currency='BRL', date=datetime.date(2023, 6, 2), label=None), price=1.1202453000 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 208, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:IR', units=1.24 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 209, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável:Ações:GC', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 210, 'category': <Cat.INCOME: 5>}), Posting(account='Equity:Ajuste-arredondamento', units=-0.02 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 211, '__automatic__': True, 'category': <Cat.OTHER: 6>})]))
+  Assets:Investimentos:Variável:Cm-capital  -1.11108064 BRADESCOOURODOLAR {1.10 BRL, 2023-06-02} @ 1.1202453000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:IR                        1.24 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável:Ações:GC           0.00 BRL
+    category: Cat.INCOME
+  Equity:Ajuste-arredondamento                    -0.02 BRL
+    category: Cat.OTHER
+
+2024-05-29 * "Resgate de Fundo de Investimento - Come cotas"
+  signature: "ASSET_CASH_EXPENSES_INCOME_OTHER"
+  Assets:Cm-capital:Cc-inv                          0.00 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='BRADESCOOURODOLAR_20230208_00', date=datetime.date(2024, 5, 29), amount=0.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 213, '__tolerances__': {'BRL': Decimal('0.005'), 'BRADESCOOURODOLAR': Decimal('5E-9')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHER'}, date=datetime.date(2024, 5, 29), flag='*', payee=None, narration='Resgate de Fundo de Investimento - Come cotas', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Cm-capital:Cc-inv', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 214, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='BRADESCOOURODOLAR_20230208_00', date=datetime.date(2024, 5, 29), amount=0.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 213, '__tolerances__': {'BRL': Decimal('0.005'), 'BRADESCOOURODOLAR': Decimal('5E-9')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHER'}, date=datetime.date(2024, 5, 29), flag='*', payee=None, narration='Resgate de Fundo de Investimento - Come cotas', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Cm-capital', units=-39.46006732 BRADESCOOURODOLAR, cost=Cost(number=Decimal('1.1007982000'), currency='BRL', date=datetime.date(2023, 6, 2), label=None), price=1.3517463000 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 215, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:IR', units=53.34 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 216, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável:Ações:GC', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 217, 'category': <Cat.INCOME: 5>}), Posting(account='Equity:Ajuste-arredondamento', units=-9.90 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 218, '__automatic__': True, 'category': <Cat.OTHER: 6>})]))
+  Assets:Investimentos:Variável:Cm-capital  -39.46006732 BRADESCOOURODOLAR {1.10 BRL, 2023-06-02} @ 1.3517463000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:IR                        53.34 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável:Ações:GC            0.00 BRL
+    category: Cat.INCOME
+  Equity:Ajuste-arredondamento                     -9.90 BRL
+    category: Cat.OTHER
+
+2024-11-28 * "Resgate de Fundo de Investimento - Come cotas"
+  signature: "ASSET_CASH_EXPENSES_INCOME_OTHER"
+  Assets:Cm-capital:Cc-inv                          0.00 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='BRADESCOOURODOLAR_20230208_00', date=datetime.date(2024, 11, 28), amount=0.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 220, '__tolerances__': {'BRL': Decimal('0.005'), 'BRADESCOOURODOLAR': Decimal('5E-9')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHER'}, date=datetime.date(2024, 11, 28), flag='*', payee=None, narration='Resgate de Fundo de Investimento - Come cotas', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Cm-capital:Cc-inv', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 221, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='BRADESCOOURODOLAR_20230208_00', date=datetime.date(2024, 11, 28), amount=0.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 220, '__tolerances__': {'BRL': Decimal('0.005'), 'BRADESCOOURODOLAR': Decimal('5E-9')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHER'}, date=datetime.date(2024, 11, 28), flag='*', payee=None, narration='Resgate de Fundo de Investimento - Come cotas', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Cm-capital', units=-54.22327475 BRADESCOOURODOLAR, cost=Cost(number=Decimal('1.1007982000'), currency='BRL', date=datetime.date(2023, 6, 2), label=None), price=1.7595765000 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 222, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:IR', units=95.41 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 223, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável:Ações:GC', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 224, 'category': <Cat.INCOME: 5>}), Posting(account='Equity:Ajuste-arredondamento', units=-35.72 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 225, '__automatic__': True, 'category': <Cat.OTHER: 6>})]))
+  Assets:Investimentos:Variável:Cm-capital  -54.22327475 BRADESCOOURODOLAR {1.10 BRL, 2023-06-02} @ 1.7595765000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:IR                        95.41 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável:Ações:GC            0.00 BRL
+    category: Cat.INCOME
+  Equity:Ajuste-arredondamento                    -35.72 BRL
+    category: Cat.OTHER
+
+2025-05-25 * "Resgate de Fundo de Investimento - Come cotas"
+  signature: "ASSET_CASH_EXPENSES_INCOME_OTHER"
+  Assets:Cm-capital:Cc-inv                          0.00 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='BRADESCOOURODOLAR_20230208_00', date=datetime.date(2025, 5, 25), amount=0.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 227, '__tolerances__': {'BRL': Decimal('0.005'), 'BRADESCOOURODOLAR': Decimal('5E-9')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHER'}, date=datetime.date(2025, 5, 25), flag='*', payee=None, narration='Resgate de Fundo de Investimento - Come cotas', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Cm-capital:Cc-inv', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 228, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='BRADESCOOURODOLAR_20230208_00', date=datetime.date(2025, 5, 25), amount=0.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 227, '__tolerances__': {'BRL': Decimal('0.005'), 'BRADESCOOURODOLAR': Decimal('5E-9')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHER'}, date=datetime.date(2025, 5, 25), flag='*', payee=None, narration='Resgate de Fundo de Investimento - Come cotas', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Cm-capital', units=-35.31494079 BRADESCOOURODOLAR, cost=Cost(number=Decimal('1.1007982000'), currency='BRL', date=datetime.date(2023, 6, 2), label=None), price=2.0617336000 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 229, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:IR', units=72.81 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 230, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável:Ações:GC', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 231, 'category': <Cat.INCOME: 5>}), Posting(account='Equity:Ajuste-arredondamento', units=-33.94 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 232, '__automatic__': True, 'category': <Cat.OTHER: 6>})]))
+  Assets:Investimentos:Variável:Cm-capital  -35.31494079 BRADESCOOURODOLAR {1.10 BRL, 2023-06-02} @ 2.0617336000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:IR                        72.81 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável:Ações:GC            0.00 BRL
+    category: Cat.INCOME
+  Equity:Ajuste-arredondamento                    -33.94 BRL
+    category: Cat.OTHER
+
+2025-11-27 * "Resgate de Fundo de Investimento - Come cotas"
+  signature: "ASSET_CASH_EXPENSES_INCOME_OTHER"
+  Assets:Cm-capital:Cc-inv                          0.00 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='BRADESCOOURODOLAR_20230208_00', date=datetime.date(2025, 11, 27), amount=0.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 236, '__tolerances__': {'BRL': Decimal('0.005'), 'BRADESCOOURODOLAR': Decimal('5E-9')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHER'}, date=datetime.date(2025, 11, 27), flag='*', payee=None, narration='Resgate de Fundo de Investimento - Come cotas', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Cm-capital:Cc-inv', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 237, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='BRADESCOOURODOLAR_20230208_00', date=datetime.date(2025, 11, 27), amount=0.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 236, '__tolerances__': {'BRL': Decimal('0.005'), 'BRADESCOOURODOLAR': Decimal('5E-9')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHER'}, date=datetime.date(2025, 11, 27), flag='*', payee=None, narration='Resgate de Fundo de Investimento - Come cotas', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Cm-capital', units=-35.71167937 BRADESCOOURODOLAR, cost=Cost(number=Decimal('1.1007982000'), currency='BRL', date=datetime.date(2023, 6, 2), label=None), price=2.4706203000 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 238, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:IR', units=88.23 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 239, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável:Ações:GC', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 240, 'category': <Cat.INCOME: 5>}), Posting(account='Equity:Ajuste-arredondamento', units=-48.92 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 241, '__automatic__': True, 'category': <Cat.OTHER: 6>})]))
+  Assets:Investimentos:Variável:Cm-capital  -35.71167937 BRADESCOOURODOLAR {1.10 BRL, 2023-06-02} @ 2.4706203000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:IR                        88.23 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável:Ações:GC            0.00 BRL
+    category: Cat.INCOME
+  Equity:Ajuste-arredondamento                    -48.92 BRL
+    category: Cat.OTHER
+
+2026-04-22 * "RESGATE DO FUNDO BRADESCO FC FI MULT OURO USD" "BRADESCO FC FI MULT OURO USD" ^2026-04-22_resg_bradescoourodolar
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:Cm-capital:Cc-inv                           3819.93 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='BRADESCOOURODOLAR_20230208_00', date=datetime.date(2026, 4, 22), amount=3819.93 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 357, '__tolerances__': {'BRL': Decimal('0.005'), 'BRADESCOOURODOLAR': Decimal('5E-9')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2026, 4, 22), flag='*', payee='RESGATE DO FUNDO BRADESCO FC FI MULT OURO USD', narration='BRADESCO FC FI MULT OURO USD', tags=frozenset(), links=frozenset({'2026-04-22_resg_bradescoourodolar'}), postings=[Posting(account='Assets:Cm-capital:Cc-inv', units=3819.93 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 358, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='BRADESCOOURODOLAR_20230208_00', date=datetime.date(2026, 4, 22), amount=3819.93 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 357, '__tolerances__': {'BRL': Decimal('0.005'), 'BRADESCOOURODOLAR': Decimal('5E-9')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2026, 4, 22), flag='*', payee='RESGATE DO FUNDO BRADESCO FC FI MULT OURO USD', narration='BRADESCO FC FI MULT OURO USD', tags=frozenset(), links=frozenset({'2026-04-22_resg_bradescoourodolar'}), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Cm-capital', units=-1457.14205942 BRADESCOOURODOLAR, cost=Cost(number=Decimal('1.1007982000'), currency='BRL', date=datetime.date(2023, 6, 2), label=None), price=2.5384788 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 359, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 360, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 361, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 362, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável', units=-2215.91 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 363, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Variável:Cm-capital    -1457.14205942 BRADESCOOURODOLAR {1.10 BRL, 2023-06-02} @ 2.5384788000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem            0.00 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros                0.00 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:ISS                   0.00 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável                     -2215.91 BRL
+    category: Cat.INCOME
+
+2026-04-22 * "IR S/ RESGATE DE FUNDO - BRADESCO FC FI MULT OURO USD" "BRADESCO FC FI MULT OURO USD" ^2026-04-22_resg_bradescoourodolar
+  signature: "CASH_EXPENSES"
+  Assets:Cm-capital:Cc-inv              -36.29 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='BRADESCOOURODOLAR_20230208_00', date=datetime.date(2026, 4, 22), amount=-36.29 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 271, '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'CASH_EXPENSES'}, date=datetime.date(2026, 4, 22), flag='*', payee='IR S/ RESGATE DE FUNDO - BRADESCO FC FI MULT OURO USD', narration='BRADESCO FC FI MULT OURO USD', tags=frozenset(), links=frozenset({'2026-04-22_resg_bradescoourodolar'}), postings=[Posting(account='Assets:Cm-capital:Cc-inv', units=-36.29 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 272, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='BRADESCOOURODOLAR_20230208_00', date=datetime.date(2026, 4, 22), amount=-36.29 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 271, '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'CASH_EXPENSES'}, date=datetime.date(2026, 4, 22), flag='*', payee='IR S/ RESGATE DE FUNDO - BRADESCO FC FI MULT OURO USD', narration='BRADESCO FC FI MULT OURO USD', tags=frozenset(), links=frozenset({'2026-04-22_resg_bradescoourodolar'}), postings=[...]))}), Posting(account='Expenses:Investimentos:Variável:IRPF', units=36.29 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 273, '__automatic__': True, 'category': <Cat.EXPENSES: 4>})]))
+  Expenses:Investimentos:Variável:IRPF   36.29 BRL
+    category: Cat.EXPENSES
+
+
+
+
+** Cash flows
+
+         date   amount currency  is_dividend source investment                                                                         transaction
+0  2023-02-08 -1790.00      BRL        False   cash       None                            Aplicação Fundo Investimento - BRADESCO FIC FIM OURO USD
+1  2023-06-02     0.00      BRL        False   cash       None                                                                    IR s/ Come Cotas
+2  2023-11-30     0.00      BRL        False   cash       None                                                                    IR s/ Come Cotas
+3  2024-05-29     0.00      BRL        False   cash       None                                       Resgate de Fundo de Investimento - Come cotas
+4  2024-11-28     0.00      BRL        False   cash       None                                       Resgate de Fundo de Investimento - Come cotas
+5  2025-05-25     0.00      BRL        False   cash       None                                       Resgate de Fundo de Investimento - Come cotas
+6  2025-11-27     0.00      BRL        False   cash       None                                       Resgate de Fundo de Investimento - Come cotas
+7  2026-04-22  3819.93      BRL        False   cash       None          RESGATE DO FUNDO BRADESCO FC FI MULT OURO USD BRADESCO FC FI MULT OURO USD
+8  2026-04-22   -36.29      BRL        False   cash       None  IR S/ RESGATE DE FUNDO - BRADESCO FC FI MULT OURO USD BRADESCO FC FI MULT OURO USD
+
+
+

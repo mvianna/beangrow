@@ -1,0 +1,55 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Investimentos:Renda-fixa:Pós:Xp
+Balance: ()
+** Category map
+
+
+{'Assets:Investimentos:Renda-fixa:Pós:Xp': <Cat.ASSET: 1>,
+ 'Assets:Xp:Cc-inv': <Cat.CASH: 2>,
+ 'Expenses:Investimentos:IR': <Cat.EXPENSES: 4>,
+ 'Income:Investimentos:Renda-fixa:Pós': <Cat.INCOME: 5>}
+
+
+
+** Transactions
+
+2022-11-25 * "COMPRA CDB | CDB BANCO XP SA - FEV/2023" ^resgate-cdb-2023-02-24
+  signature: "ASSET_CASH"
+  Assets:Xp:Cc-inv                        -2000.00 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='CDBXPFEV2023_20221125_00', date=datetime.date(2022, 11, 25), amount=-2000.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 58, '__tolerances__': {'BRL': Decimal('0.005'), 'CDBXPFEV2023': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2022, 11, 25), flag='*', payee=None, narration='COMPRA CDB | CDB BANCO XP SA - FEV/2023', tags=frozenset(), links=frozenset({'resgate-cdb-2023-02-24'}), postings=[Posting(account='Assets:Xp:Cc-inv', units=-2000.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 59, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='CDBXPFEV2023_20221125_00', date=datetime.date(2022, 11, 25), amount=-2000.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 58, '__tolerances__': {'BRL': Decimal('0.005'), 'CDBXPFEV2023': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2022, 11, 25), flag='*', payee=None, narration='COMPRA CDB | CDB BANCO XP SA - FEV/2023', tags=frozenset(), links=frozenset({'resgate-cdb-2023-02-24'}), postings=[...]))}), Posting(account='Assets:Investimentos:Renda-fixa:Pós:Xp', units=2000.00 CDBXPFEV2023, cost=Cost(number=Decimal('1'), currency='BRL', date=datetime.date(2022, 11, 25), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 60, 'category': <Cat.ASSET: 1>})]))
+  Assets:Investimentos:Renda-fixa:Pós:Xp   2000.00 CDBXPFEV2023 {1.00 BRL, 2022-11-25}
+    category: Cat.ASSET
+
+2023-02-24 * "RESGATE CDB FLU CDB422I0HTJ" ^resgate-cdb-2023-02-24
+  signature: "ASSET_CASH_INCOME"
+  Assets:Xp:Cc-inv                         2068.31 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='CDBXPFEV2023_20221125_00', date=datetime.date(2023, 2, 24), amount=2068.31 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 97, '__tolerances__': {'BRL': Decimal('0.005'), 'CDBXPFEV2023': Decimal('0.005')}, 'signature': 'ASSET_CASH_INCOME'}, date=datetime.date(2023, 2, 24), flag='*', payee=None, narration='RESGATE CDB FLU CDB422I0HTJ', tags=frozenset(), links=frozenset({'resgate-cdb-2023-02-24'}), postings=[Posting(account='Assets:Xp:Cc-inv', units=2068.31 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 98, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='CDBXPFEV2023_20221125_00', date=datetime.date(2023, 2, 24), amount=2068.31 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 97, '__tolerances__': {'BRL': Decimal('0.005'), 'CDBXPFEV2023': Decimal('0.005')}, 'signature': 'ASSET_CASH_INCOME'}, date=datetime.date(2023, 2, 24), flag='*', payee=None, narration='RESGATE CDB FLU CDB422I0HTJ', tags=frozenset(), links=frozenset({'resgate-cdb-2023-02-24'}), postings=[...]))}), Posting(account='Income:Investimentos:Renda-fixa:Pós', units=-68.31 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 99, '__automatic__': True, 'category': <Cat.INCOME: 5>}), Posting(account='Assets:Investimentos:Renda-fixa:Pós:Xp', units=-2000.00 CDBXPFEV2023, cost=Cost(number=Decimal('1'), currency='BRL', date=datetime.date(2022, 11, 25), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 100, 'category': <Cat.ASSET: 1>})]))
+  Income:Investimentos:Renda-fixa:Pós       -68.31 BRL
+    category: Cat.INCOME
+  Assets:Investimentos:Renda-fixa:Pós:Xp  -2000.00 CDBXPFEV2023 {1.00 BRL, 2022-11-25}
+    category: Cat.ASSET
+
+2023-02-24 * "IR - RESGATE CDB FLU CDB422I0HTJ" ^resgate-cdb-2023-02-24
+  signature: "CASH_EXPENSES"
+  Assets:Xp:Cc-inv           -15.37 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='CDBXPFEV2023_20221125_00', date=datetime.date(2023, 2, 24), amount=-15.37 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 102, '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'CASH_EXPENSES'}, date=datetime.date(2023, 2, 24), flag='*', payee=None, narration='IR - RESGATE CDB FLU CDB422I0HTJ', tags=frozenset(), links=frozenset({'resgate-cdb-2023-02-24'}), postings=[Posting(account='Assets:Xp:Cc-inv', units=-15.37 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 103, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='CDBXPFEV2023_20221125_00', date=datetime.date(2023, 2, 24), amount=-15.37 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 102, '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'CASH_EXPENSES'}, date=datetime.date(2023, 2, 24), flag='*', payee=None, narration='IR - RESGATE CDB FLU CDB422I0HTJ', tags=frozenset(), links=frozenset({'resgate-cdb-2023-02-24'}), postings=[...]))}), Posting(account='Expenses:Investimentos:IR', units=15.37 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 104, 'category': <Cat.EXPENSES: 4>})]))
+  Expenses:Investimentos:IR   15.37 BRL
+    category: Cat.EXPENSES
+
+
+
+
+** Cash flows
+
+         date   amount currency  is_dividend source investment                              transaction
+0  2022-11-25 -2000.00      BRL        False   cash       None  COMPRA CDB | CDB BANCO XP SA - FEV/2023
+1  2023-02-24  2068.31      BRL        False   cash       None              RESGATE CDB FLU CDB422I0HTJ
+2  2023-02-24   -15.37      BRL        False   cash       None         IR - RESGATE CDB FLU CDB422I0HTJ
+
+
+

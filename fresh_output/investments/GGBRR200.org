@@ -1,0 +1,97 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Investimentos:Variável:Necton
+Balance: ()
+** Category map
+
+
+{'Assets:Investimentos:IR-retido:Opções:Swing': None,
+ 'Assets:Investimentos:Variável:Necton': <Cat.ASSET: 1>,
+ 'Assets:Investimentos:Variável:Swing:IRPF-prévio': None,
+ 'Assets:Necton:Liquidação': <Cat.CASH: 2>,
+ 'Equity:Ajuste-arredondamento': None,
+ 'Expenses:Investimentos:Variável:Corretagem': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:ISS': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:Outros': <Cat.EXPENSES: 4>,
+ 'Income:Investimentos:Variável:Opções': <Cat.INCOME: 5>}
+
+
+
+** Transactions
+
+2026-03-11 * "Venda de GGBRR200 PN"
+  institution: "necton"
+  no_nota: "3010001"
+  data_liquidacao: "2026-03-12"
+  signature: "ASSET_CASH_EXPENSES_OTHER"
+  Assets:Necton:Liquidação                     328.37 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='GGBRR200', date=datetime.date(2026, 3, 11), amount=328.37 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 585, 'institution': 'necton', 'no_nota': '3010001', 'data_liquidacao': '2026-03-12', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 3, 11), flag='*', payee=None, narration='Venda de GGBRR200 PN', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Necton:Liquidação', units=328.37 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 589, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='GGBRR200', date=datetime.date(2026, 3, 11), amount=328.37 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 585, 'institution': 'necton', 'no_nota': '3010001', 'data_liquidacao': '2026-03-12', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 3, 11), flag='*', payee=None, narration='Venda de GGBRR200 PN', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Necton', units=-400 GGBRR200, cost=Cost(number=Decimal('0.8209'), currency='BRL', date=datetime.date(2026, 3, 11), label=None), price=0.83 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 590, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=1.98 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 591, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=1.44 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 592, 'category': <Cat.EXPENSES: 4>}), Posting(account='Assets:Investimentos:IR-retido:Opções:Swing', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 593, 'category': <Cat.OTHER: 6>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.21 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 594, 'category': <Cat.EXPENSES: 4>}), Posting(account='Equity:Ajuste-arredondamento', units=-3.64 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 595, '__automatic__': True, 'category': <Cat.OTHER: 6>})]))
+  Assets:Investimentos:Variável:Necton           -400 GGBRR200 {0.82 BRL, 2026-03-11} @ 0.8300000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem     1.98 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros         1.44 BRL
+    category: Cat.EXPENSES
+  Assets:Investimentos:IR-retido:Opções:Swing    0.00 BRL
+    category: Cat.OTHER
+  Expenses:Investimentos:Variável:ISS            0.21 BRL
+    category: Cat.EXPENSES
+  Equity:Ajuste-arredondamento                  -3.64 BRL
+    category: Cat.OTHER
+
+2026-05-04 * "Compra de GGBRR200 PN"
+  institution: "necton"
+  no_nota: "31724712"
+  data_liquidacao: "2026-05-05"
+  signature: "ASSET_CASH_EXPENSES_OTHER"
+  Assets:Necton:Liquidação                          -12.00 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='GGBRR200', date=datetime.date(2026, 5, 4), amount=-12.0 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 388, 'institution': 'necton', 'no_nota': '31724712', 'data_liquidacao': '2026-05-05', '__tolerances__': {'BRL': Decimal('0.05')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 5, 4), flag='*', payee=None, narration='Compra de GGBRR200 PN', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Necton:Liquidação', units=-12.0 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 392, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='GGBRR200', date=datetime.date(2026, 5, 4), amount=-12.0 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 388, 'institution': 'necton', 'no_nota': '31724712', 'data_liquidacao': '2026-05-05', '__tolerances__': {'BRL': Decimal('0.05')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 5, 4), flag='*', payee=None, narration='Compra de GGBRR200 PN', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Necton', units=200 GGBRR200, cost=Cost(number=Decimal('0.8209'), currency='BRL', date=datetime.date(2026, 3, 11), label=None), price=0.06 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 393, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=0.11 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 394, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=0.02 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 395, 'category': <Cat.EXPENSES: 4>}), Posting(account='Assets:Investimentos:Variável:Swing:IRPF-prévio', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 396, 'category': <Cat.OTHER: 6>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.01 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 397, 'category': <Cat.EXPENSES: 4>}), Posting(account='Equity:Ajuste-arredondamento', units=-152.3 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 398, '__automatic__': True, 'category': <Cat.OTHER: 6>})]))
+  Assets:Investimentos:Variável:Necton                 200 GGBRR200 {0.82 BRL, 2026-03-11} @ 0.0600000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem          0.11 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros              0.02 BRL
+    category: Cat.EXPENSES
+  Assets:Investimentos:Variável:Swing:IRPF-prévio     0.00 BRL
+    category: Cat.OTHER
+  Expenses:Investimentos:Variável:ISS                 0.01 BRL
+    category: Cat.EXPENSES
+  Equity:Ajuste-arredondamento                     -152.30 BRL
+    category: Cat.OTHER
+
+2026-05-08 * "Compra de GGBRR200 PN"
+  institution: "necton"
+  no_nota: "31842710"
+  data_liquidacao: "2026-05-11"
+  signature: "ASSET_CASH_EXPENSES_INCOME_OTHER"
+  Assets:Necton:Liquidação                          -10.19 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='GGBRR200', date=datetime.date(2026, 5, 8), amount=-10.19 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 341, 'institution': 'necton', 'no_nota': '31842710', 'data_liquidacao': '2026-05-11', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHER'}, date=datetime.date(2026, 5, 8), flag='*', payee=None, narration='Compra de GGBRR200 PN', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Necton:Liquidação', units=-10.19 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 345, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='GGBRR200', date=datetime.date(2026, 5, 8), amount=-10.19 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 341, 'institution': 'necton', 'no_nota': '31842710', 'data_liquidacao': '2026-05-11', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHER'}, date=datetime.date(2026, 5, 8), flag='*', payee=None, narration='Compra de GGBRR200 PN', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Necton', units=200 GGBRR200, cost=Cost(number=Decimal('0.8209'), currency='BRL', date=datetime.date(2026, 3, 11), label=None), price=0.05 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 346, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=0.16 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 347, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=0.01 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 348, 'category': <Cat.EXPENSES: 4>}), Posting(account='Assets:Investimentos:Variável:Swing:IRPF-prévio', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 349, 'category': <Cat.OTHER: 6>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.02 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 350, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável:Opções', units=-154.18 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 351, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Variável:Necton                 200 GGBRR200 {0.82 BRL, 2026-03-11} @ 0.0500000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem          0.16 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros              0.01 BRL
+    category: Cat.EXPENSES
+  Assets:Investimentos:Variável:Swing:IRPF-prévio     0.00 BRL
+    category: Cat.OTHER
+  Expenses:Investimentos:Variável:ISS                 0.02 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável:Opções             -154.18 BRL
+    category: Cat.INCOME
+
+
+
+
+** Cash flows
+
+         date  amount currency  is_dividend source investment            transaction
+0  2026-03-11  328.37      BRL        False   cash       None   Venda de GGBRR200 PN
+1  2026-05-04  -12.00      BRL        False   cash       None  Compra de GGBRR200 PN
+2  2026-05-08  -10.19      BRL        False   cash       None  Compra de GGBRR200 PN
+
+
+

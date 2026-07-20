@@ -1,0 +1,13 @@
+* by_ticker/BRADESCOOURODOLAR
+** Cash Flows
+
+         date   amount currency  is_dividend source investment                                                                         transaction
+0  2023-02-08 -1790.00      BRL        False   cash       None                            Aplicação Fundo Investimento - BRADESCO FIC FIM OURO USD
+1  2023-06-02     0.00      BRL        False   cash       None                                                                    IR s/ Come Cotas
+2  2023-11-30     0.00      BRL        False   cash       None                                                                    IR s/ Come Cotas
+3  2024-05-29     0.00      BRL        False   cash       None                                       Resgate de Fundo de Investimento - Come cotas
+4  2024-11-28     0.00      BRL        False   cash       None                                       Resgate de Fundo de Investimento - Come cotas
+5  2025-05-25     0.00      BRL        False   cash       None                                       Resgate de Fundo de Investimento - Come cotas
+6  2025-11-27     0.00      BRL        False   cash       None                                       Resgate de Fundo de Investimento - Come cotas
+7  2026-04-22  3819.93      BRL        False   cash       None          RESGATE DO FUNDO BRADESCO FC FI MULT OURO USD BRADESCO FC FI MULT OURO USD
+8  2026-04-22   -36.29      BRL        False   cash       None  IR S/ RESGATE DE FUNDO - BRADESCO FC FI MULT OURO USD BRADESCO FC FI MULT OURO USD

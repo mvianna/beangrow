@@ -1,0 +1,14 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+description: Fee paid from liquidation
+number_entries: 1
+
+2019-01-02 * "Laptop HP"
+  signature: "ASSET_EXPENSES"
+  Assets:Bens                           -1 LAPTOP_HP {1800.00 BRL, 2019-01-01} @ 900.0000000000 BRL
+    category: Cat.ASSET
+  Expenses:Fraude                   900.00 BRL
+    category: Cat.EXPENSES
+  Expenses:Depreciação:Eletrônicos  900.00 BRL
+    category: Cat.EXPENSES
+
+

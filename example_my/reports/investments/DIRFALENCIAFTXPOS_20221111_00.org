@@ -1,0 +1,34 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Direitos-creditórios
+Balance: (620.90 DIRFALENCIAFTXPOS)
+** Category map
+
+
+{'Assets:Direitos-creditórios': <Cat.ASSET: 1>, 'Assets:Ftx': None}
+
+
+
+** Transactions
+
+2022-11-11 * "falência da FTX"
+  signature: "ASSET_OTHER_OTHERASSET"
+  Assets:Ftx                   -3500.00 USD
+    category: Cat.OTHER
+  Assets:Direitos-creditórios   2879.10 DIRFALENCIAFTX {1.00 USD, 2022-11-11}
+    category: Cat.OTHERASSET
+    flow: CashFlow(id='DIRFALENCIAFTXPOS_20221111_00', date=datetime.date(2022, 11, 11), amount=2879.10 USD, is_dividend=False, source='other', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bancos.beancount', 'lineno': 49, '__tolerances__': {'DIRFALENCIAFTX': Decimal('0.005'), 'DIRFALENCIAFTXPOS': Decimal('0.005')}, 'signature': 'ASSET_OTHER_OTHERASSET'}, date=datetime.date(2022, 11, 11), flag='*', payee=None, narration='falência da FTX', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Ftx', units=-3500.00 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bancos.beancount', 'lineno': 50, '__automatic__': True, 'category': <Cat.OTHER: 6>}), Posting(account='Assets:Direitos-creditórios', units=2879.10 DIRFALENCIAFTX, cost=Cost(number=Decimal('1'), currency='USD', date=datetime.date(2022, 11, 11), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bancos.beancount', 'lineno': 51, 'category': <Cat.OTHERASSET: 7>, 'flow': CashFlow(id='DIRFALENCIAFTXPOS_20221111_00', date=datetime.date(2022, 11, 11), amount=2879.10 USD, is_dividend=False, source='other', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bancos.beancount', 'lineno': 49, '__tolerances__': {'DIRFALENCIAFTX': Decimal('0.005'), 'DIRFALENCIAFTXPOS': Decimal('0.005')}, 'signature': 'ASSET_OTHER_OTHERASSET'}, date=datetime.date(2022, 11, 11), flag='*', payee=None, narration='falência da FTX', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Direitos-creditórios', units=620.90 DIRFALENCIAFTXPOS, cost=Cost(number=Decimal('1'), currency='USD', date=datetime.date(2022, 11, 11), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\bancos.beancount', 'lineno': 52, 'category': <Cat.ASSET: 1>})]))
+  Assets:Direitos-creditórios    620.90 DIRFALENCIAFTXPOS {1.00 USD, 2022-11-11}
+    category: Cat.ASSET
+
+
+
+
+** Cash flows
+
+         date  amount currency  is_dividend source investment      transaction
+0  2022-11-11  2879.1      USD        False  other       None  falência da FTX
+
+
+

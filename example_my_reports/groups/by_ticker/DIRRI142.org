@@ -1,0 +1,6 @@
+* by_ticker/DIRRI142
+** Cash Flows
+
+         date  amount currency  is_dividend source                            investment            transaction
+0  2026-07-16 -141.85      BRL        False   cash                                   NaN  Compra de DIRRI142 ON
+1  2026-07-19  138.00      BRL        False  close  Assets:Investimentos:Variável:Necton                       

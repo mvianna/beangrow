@@ -1,0 +1,6 @@
+* by_ticker/WEGEF420
+** Cash Flows
+
+         date  amount currency  is_dividend source                            investment           transaction
+0  2026-05-20  187.73      BRL        False   cash                                   NaN  Venda de WEGEF420 ON
+1  2026-07-19 -185.00      BRL        False  close  Assets:Investimentos:Variável:Necton                      

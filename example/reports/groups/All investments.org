@@ -1,0 +1,187 @@
+* All investments
+** Cash Flows
+
+           date       amount currency  is_dividend source                investment                     transaction
+0    2023-02-01   -110.00000      USD        False   cash                       NaN                    Buy 100 CORP
+1    2023-03-15   -210.00000      USD        False   cash                       NaN                    Buy 100 CORP
+2    2023-05-01   -310.00000      USD        False   cash                       NaN                    Buy 100 CORP
+3    2023-06-01     90.00000      USD        False   cash                       NaN                    Sell 50 CORP
+4    2026-07-11    750.00000      USD        False  close     Assets:US:ETrade:CORP                                
+5    2023-02-01   -110.00000      EUR        False   cash                       NaN                 Buy 100 CORPEUR
+6    2023-06-01     90.00000      EUR        False   cash                       NaN                Sell 100 CORPEUR
+7    2023-08-02   -110.00000      USD        False   cash                       NaN                  Buy 50 CORPSPL
+8    2026-07-11     50.00000      USD        False  close  Assets:US:ETrade:CORPSPL                                
+9    2020-10-04  -1009.11000      USD        False   cash                       NaN               Buy shares of GLD
+10   2021-04-22   -985.52000      USD        False   cash                       NaN               Buy shares of GLD
+11   2021-09-24   -287.41000      USD        False   cash                       NaN               Buy shares of GLD
+12   2021-10-24   -977.89000      USD        False   cash                       NaN               Buy shares of GLD
+13   2021-12-20  -4012.95000      USD        False   cash                       NaN               Buy shares of GLD
+14   2026-07-11   7517.64000      USD        False  close      Assets:US:ETrade:GLD                                
+15   2020-10-04  -1061.65000      USD        False   cash                       NaN              Buy shares of ITOT
+16   2021-04-22  -1046.15000      USD        False   cash                       NaN              Buy shares of ITOT
+17   2021-09-14  -1678.18000      USD        False   cash                       NaN              Buy shares of ITOT
+18   2021-09-24   -305.71000      USD        False   cash                       NaN              Buy shares of ITOT
+19   2021-10-24   -919.03000      USD        False   cash                       NaN              Buy shares of ITOT
+20   2026-07-11   4975.95000      USD        False  close     Assets:US:ETrade:ITOT                                
+21   2020-01-06   -719.97000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+22   2020-01-06   -360.04000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+23   2020-01-20   -720.01000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+24   2020-01-20   -360.06000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+25   2020-02-03   -720.03000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+26   2020-02-03   -360.01000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+27   2020-02-17   -719.96000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+28   2020-02-17   -360.04000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+29   2020-03-02   -719.93000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+30   2020-03-02   -360.08000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+31   2020-03-16   -719.95000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+32   2020-03-16   -360.03000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+33   2020-03-30   -719.94000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+34   2020-03-30   -360.03000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+35   2020-04-13   -720.04000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+36   2020-04-13   -360.02000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+37   2020-04-27   -719.97000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+38   2020-04-27   -360.04000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+39   2020-05-11   -719.98000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+40   2020-05-11   -359.99000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+41   2020-05-25   -719.96000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+42   2020-05-25   -359.98000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+43   2020-06-08   -720.03000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+44   2020-06-08   -360.02000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+45   2020-06-22   -719.88000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+46   2020-06-22   -360.06000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+47   2020-07-06   -719.93000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+48   2020-07-06   -359.96000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+49   2020-07-20   -720.01000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+50   2020-07-20   -360.00000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+51   2020-08-03   -300.07000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+52   2020-08-03   -149.92000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+53   2021-01-18   -720.07000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+54   2021-01-18   -359.98000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+55   2021-02-01   -719.95000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+56   2021-02-01   -360.03000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+57   2021-02-15   -720.00000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+58   2021-02-15   -360.00000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+59   2021-03-01   -719.97000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+60   2021-03-01   -359.93000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+61   2021-03-15   -720.07000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+62   2021-03-15   -359.98000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+63   2021-03-29   -719.97000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+64   2021-03-29   -359.93000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+65   2021-04-12   -720.00000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+66   2021-04-12   -359.94000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+67   2021-04-26   -720.09000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+68   2021-04-26   -359.92000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+69   2021-05-10   -720.06000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+70   2021-05-10   -360.03000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+71   2021-05-24   -720.01000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+72   2021-05-24   -360.01000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+73   2021-06-07   -720.02000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+74   2021-06-07   -359.95000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+75   2021-06-21   -719.97000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+76   2021-06-21   -360.11000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+77   2021-07-05   -719.94000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+78   2021-07-05   -360.03000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+79   2021-07-19   -719.95000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+80   2021-07-19   -359.97000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+81   2021-08-02   -720.08000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+82   2021-08-02   -359.98000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+83   2021-08-16   -300.04000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+84   2021-08-16   -150.02000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+85   2022-01-17   -719.95000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+86   2022-01-17   -359.97000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+87   2022-01-31   -719.94000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+88   2022-01-31   -359.97000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+89   2022-02-14   -720.10000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+90   2022-02-14   -359.98000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+91   2022-02-28   -720.05000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+92   2022-02-28   -360.02000      USD        False   cash                       NaN  Investing 60% of cash in RGAGX
+93   2026-07-11  45877.18693      USD        False  close  Assets:US:Vanguard:RGAGX                                
+94   2020-01-06   -479.96000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+95   2020-01-06   -239.98000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+96   2020-01-20   -479.98000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+97   2020-01-20   -239.99000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+98   2020-02-03   -480.04000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+99   2020-02-03   -239.96000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+100  2020-02-17   -480.02000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+101  2020-02-17   -240.01000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+102  2020-03-02   -479.96000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+103  2020-03-02   -239.98000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+104  2020-03-16   -480.06000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+105  2020-03-16   -239.96000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+106  2020-03-30   -479.94000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+107  2020-03-30   -240.04000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+108  2020-04-13   -479.96000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+109  2020-04-13   -239.98000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+110  2020-04-27   -480.06000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+111  2020-04-27   -239.96000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+112  2020-05-11   -479.99000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+113  2020-05-11   -240.06000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+114  2020-05-25   -480.02000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+115  2020-05-25   -240.01000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+116  2020-06-08   -480.05000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+117  2020-06-08   -240.02000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+118  2020-06-22   -479.92000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+119  2020-06-22   -240.09000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+120  2020-07-06   -480.00000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+121  2020-07-06   -240.07000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+122  2020-07-20   -480.01000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+123  2020-07-20   -239.94000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+124  2020-08-03   -200.01000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+125  2020-08-03   -100.00000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+126  2021-01-18   -480.07000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+127  2021-01-18   -239.90000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+128  2021-02-01   -480.01000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+129  2021-02-01   -240.08000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+130  2021-02-15   -479.97000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+131  2021-02-15   -239.99000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+132  2021-03-01   -480.05000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+133  2021-03-01   -239.95000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+134  2021-03-15   -480.00000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+135  2021-03-15   -240.07000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+136  2021-03-29   -480.02000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+137  2021-03-29   -240.01000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+138  2021-04-12   -480.04000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+139  2021-04-12   -239.95000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+140  2021-04-26   -480.04000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+141  2021-04-26   -239.95000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+142  2021-05-10   -480.02000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+143  2021-05-10   -239.93000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+144  2021-05-24   -480.09000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+145  2021-05-24   -239.97000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+146  2021-06-07   -480.02000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+147  2021-06-07   -239.93000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+148  2021-06-21   -479.95000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+149  2021-06-21   -240.13000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+150  2021-07-05   -479.97000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+151  2021-07-05   -239.99000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+152  2021-07-19   -479.98000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+153  2021-07-19   -239.99000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+154  2021-08-02   -480.03000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+155  2021-08-02   -240.02000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+156  2021-08-16   -199.92000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+157  2021-08-16   -100.04000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+158  2022-01-17   -480.01000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+159  2022-01-17   -240.00000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+160  2022-01-31   -480.05000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+161  2022-01-31   -239.94000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+162  2022-02-14   -479.99000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+163  2022-02-14   -239.99000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+164  2022-02-28   -480.07000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+165  2022-02-28   -239.95000      USD        False   cash                       NaN  Investing 40% of cash in VBMPX
+166  2026-07-11  28014.42410      USD        False  close  Assets:US:Vanguard:VBMPX                                
+167  2020-12-03  -4393.11000      USD        False   cash                       NaN               Buy shares of VEA
+168  2021-04-21   4556.71000      USD        False   cash                       NaN              Sell shares of VEA
+169  2021-04-22  -1046.60000      USD        False   cash                       NaN               Buy shares of VEA
+170  2021-09-14  -1543.42000      USD        False   cash                       NaN               Buy shares of VEA
+171  2021-09-24   -224.22000      USD        False   cash                       NaN               Buy shares of VEA
+172  2021-10-24   -903.63000      USD        False   cash                       NaN               Buy shares of VEA
+173  2021-11-17   1142.30000      USD        False   cash                       NaN              Sell shares of VEA
+174  2021-12-06  -1553.08000      USD        False   cash                       NaN               Buy shares of VEA
+175  2026-07-11   4457.40000      USD        False  close      Assets:US:ETrade:VEA                                
+176  2020-10-04   -971.85000      USD        False   cash                       NaN               Buy shares of VHT
+177  2021-04-22   -899.51000      USD        False   cash                       NaN               Buy shares of VHT
+178  2021-09-14  -1706.24000      USD        False   cash                       NaN               Buy shares of VHT
+179  2021-09-22   1209.35000      USD        False   cash                       NaN              Sell shares of VHT
+180  2021-09-24   -255.00000      USD        False   cash                       NaN               Buy shares of VHT
+181  2021-10-24   -955.79000      USD        False   cash                       NaN               Buy shares of VHT
+182  2026-07-11   3850.56000      USD        False  close      Assets:US:ETrade:VHT                                

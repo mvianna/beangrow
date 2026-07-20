@@ -1,0 +1,151 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+description: ?
+number_entries: 7
+
+2026-02-18 * "Compra de GRUPO MATEUS ON NM"
+  institution: "genial"
+  no_nota: "728084"
+  data_liquidacao: "2026-02-20"
+  signature: "ASSET_EXPENSES_INCOME_OTHER"
+  Assets:Genial:Carteira                      -554.00 BRL
+    category: Cat.OTHER
+  Assets:Investimentos:Variável:Genial            100 GMAT3 {5.54 BRL, 2026-02-18} @ 5.5400000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem     2.99 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros         0.30 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:IRPF           0.00 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:ISS            0.15 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável                 -3.40 BRL
+    category: Cat.INCOME
+
+
+2026-02-18 * "Compra de GRUPO MATEUS ON NM"
+  institution: "genial"
+  no_nota: "728084"
+  data_liquidacao: "2026-02-20"
+  signature: "ASSET_EXPENSES_INCOME_OTHER"
+  Assets:Genial:Carteira                      -554.00 BRL
+    category: Cat.OTHER
+  Assets:Investimentos:Variável:Genial            100 GMAT3 {5.54 BRL, 2026-02-18} @ 5.5400000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem     2.99 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros         0.29 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:IRPF           0.00 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:ISS            0.14 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável                 -3.40 BRL
+    category: Cat.INCOME
+
+
+2026-02-19 * "Compra de CHEVRON DRN ED"
+  institution: "genial"
+  no_nota: "732621"
+  data_liquidacao: "2026-02-23"
+  signature: "ASSET_EXPENSES_INCOME_OTHER"
+  Assets:Genial:Carteira                      -1459.05 BRL
+    category: Cat.OTHER
+  Assets:Investimentos:Variável:Genial              15 CHVX34 {97.27 BRL, 2026-02-19} @ 97.2700000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem     88.15 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros          0.58 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:IRPF            0.01 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:ISS             0.10 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável                 -88.84 BRL
+    category: Cat.INCOME
+
+
+2026-02-19 * "Venda de GRUPO MATEUS ON"
+  institution: "genial"
+  no_nota: "732621"
+  data_liquidacao: "2026-02-23"
+  signature: "ASSET_EXPENSES_INCOME_OTHER"
+  Assets:Genial:Carteira                      1124.00 BRL
+    category: Cat.OTHER
+  Assets:Investimentos:Variável:Genial           -200 GMAT3 {5.54 BRL, 2026-02-18} @ 5.6200000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem    67.90 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros         0.44 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:IRPF           0.01 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:ISS            0.08 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável                -84.40 BRL
+    category: Cat.INCOME
+
+
+2026-02-19 * "Venda de CHEVRON DRN ED"
+  institution: "genial"
+  no_nota: "732621"
+  data_liquidacao: "2026-02-23"
+  signature: "ASSET_EXPENSES_INCOME_OTHER"
+  Assets:Genial:Carteira                      1456.95 BRL
+    category: Cat.OTHER
+  Assets:Investimentos:Variável:Genial            -15 CHVX34 {97.27 BRL, 2026-02-19} @ 97.1300000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem    88.02 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros         0.58 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:IRPF           0.02 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:ISS            0.11 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável                -86.63 BRL
+    category: Cat.INCOME
+
+
+2026-02-19 * "Compra de CHEVRON DRN ED"
+  institution: "genial"
+  no_nota: "732621"
+  data_liquidacao: "2026-02-23"
+  signature: "ASSET_EXPENSES_INCOME_OTHER"
+  Assets:Genial:Carteira                      -1453.80 BRL
+    category: Cat.OTHER
+  Assets:Investimentos:Variável:Genial              15 CHVX34 {96.92 BRL, 2026-02-19} @ 96.9200000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem     87.83 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros          0.57 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:IRPF            0.01 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:ISS             0.10 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável                 -88.50 BRL
+    category: Cat.INCOME
+
+
+2026-02-25 * "Venda de CHEVRON DRN ED"
+  institution: "genial"
+  no_nota: "788486"
+  data_liquidacao: "2026-02-27"
+  signature: "ASSET_EXPENSES_INCOME_OTHER"
+  Assets:Genial:Carteira                      1415.40 BRL
+    category: Cat.OTHER
+  Assets:Investimentos:Variável:Genial            -15 CHVX34 {96.92 BRL, 2026-02-19} @ 94.3600000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem     0.14 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros         3.40 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:IRPF           0.00 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:ISS            0.07 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável                 34.80 BRL
+    category: Cat.INCOME
+
+

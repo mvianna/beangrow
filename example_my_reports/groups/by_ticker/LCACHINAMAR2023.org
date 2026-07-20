@@ -1,0 +1,6 @@
+* by_ticker/LCACHINAMAR2023
+** Cash Flows
+
+         date   amount currency  is_dividend source investment                                                  transaction
+0  2022-11-25 -5462.64      BRL        False   cash       None  COMPRA 22C00196169 | LCA China Construction Bank - MAR/2023
+1  2023-03-08  5632.63      BRL        False   cash       None                                      RESGATE LCA 22C00196169

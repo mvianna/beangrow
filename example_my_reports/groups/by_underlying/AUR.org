@@ -1,0 +1,6 @@
+* by_underlying/AUR
+** Cash Flows
+
+         date   amount currency  is_dividend source investment           transaction
+0  2026-02-25 -1185.34      BRL        False   cash       None    Compra de AUREN NM
+1  2026-05-07  1398.00      BRL        False   cash       None  Venda de AUREN ON NM

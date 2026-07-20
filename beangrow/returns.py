@@ -63,8 +63,17 @@ class Pricer:
 def net_present_value(irr: float, cash_flows: Array, years: Array) -> float:
     """Net present value; objective function for optimizer."""
     # Note: We handle negative roots as per https://github.com/beancount/beangrow/issues/4.
-    r = 1.0 + irr
-    return np.sum(cash_flows / (np.sign(r) * (np.abs(r) ** years)))
+    irr_value = float(np.atleast_1d(irr)[0])
+    r = 1.0 + irr_value
+    if np.isclose(r, 0.0):
+        return float(np.sign(np.sum(cash_flows)) or 1.0) * 1e18
+
+    with np.errstate(divide="ignore", invalid="ignore", over="ignore"):
+        npv = np.sum(cash_flows / (np.sign(r) * (np.abs(r) ** years)))
+
+    if not np.isfinite(npv):
+        return float(np.sign(np.sum(cash_flows)) or 1.0) * 1e18
+    return float(npv)
 
 
 def compute_dietz(
@@ -137,7 +146,7 @@ def compute_dietz(
             if start_date is None:
                 logging.debug("Setting start date to %s", flow.date)
                 start_date = flow.date
-                days_in_period = (end_date - start_date).days
+                days_in_period = max((end_date - start_date).days, 1)
 
             # Formula: W_i = (C - D_i) / C
             weight = (
@@ -163,7 +172,6 @@ def compute_dietz(
     #   start of the period.
     pnl = end_value + start_value - np.sum(cash_flows)
     average_capital = -start_value + weight_sum
-    dietz = pnl / average_capital
     logging.debug("Start date: %s", start_date)
     logging.debug("End date: %s", end_date)
 
@@ -173,6 +181,13 @@ def compute_dietz(
     logging.debug(
         "Average capital: %s + %s = %s", -start_value, weight_sum, average_capital
     )
+
+    if np.isclose(average_capital, 0.0):
+        logging.debug("Average capital is zero; returning 0.0 for Dietz.")
+        return 0.0
+
+    dietz = pnl / average_capital
+
     logging.debug("Dietz return: %s", dietz)
 
     return dietz
@@ -193,6 +208,11 @@ def compute_irr(
         usd_flows.append(float(usd_amount.number))  # type: ignore[]
     cash_flows = np.array(usd_flows)
 
+    if len(cash_flows) < 2:
+        return 0.0
+    if not (np.any(cash_flows > 0) and np.any(cash_flows < 0)):
+        return 0.0
+
     # Array of time in years.
     years = [(flow.date - end_date).days / 365 for flow in dated_flows]
     years = np.array(years)
@@ -201,10 +221,14 @@ def compute_irr(
     estimated_irr = 0.2 * np.sign(np.sum(cash_flows))
 
     # Solve for the root of the NPV equation.
-    irr, *_ = fsolve(
+    irr, info, ier, _ = fsolve(
         net_present_value, x0=estimated_irr, args=(cash_flows, years), full_output=True
     )
-    return np.maximum(irr.item(), -1)
+    irr_value = irr.item()
+    if ier != 1 or not np.isfinite(irr_value):
+        logging.debug("IRR solver did not converge cleanly; returning 0.0. info=%s", info)
+        return 0.0
+    return np.maximum(irr_value, -1)
 
 
 class Returns(typing.NamedTuple):
@@ -229,6 +253,76 @@ class Returns(typing.NamedTuple):
     exdiv: float
     div: float
     flows: List[CashFlow]
+
+
+def _safe_dividend_return(total: float, exdiv: float) -> float:
+    """Return the dividend component without propagating invalid math."""
+    if not np.isfinite(total) or not np.isfinite(exdiv):
+        return 0.0
+    return total - exdiv
+
+
+def _sum_inventory_amounts(balance: Inventory) -> Optional[Amount]:
+    """Collapse a reduced inventory into a single amount when currencies agree."""
+    totals = collections.defaultdict(lambda: ZERO)
+    for pos in balance:
+        totals[pos.units.currency] += pos.units.number
+
+    if not totals:
+        return None
+    if len(totals) != 1:
+        return None
+
+    currency, number = next(iter(totals.items()))
+    return Amount(number, currency)
+
+
+def _value_balance(
+    balance: Inventory,
+    pricer: Pricer,
+    date: Date,
+    target_currency: Optional[Currency],
+) -> Optional[Amount]:
+    """Value a balance, with a fallback path for partially valued inventories."""
+    valued_balance = balance.reduce(pricer.get_value, date)
+    amount = _sum_inventory_amounts(valued_balance)
+    if amount is not None:
+        return amount
+
+    if not target_currency:
+        logging.warning("Could not reduce balance to one value on %s: %s", date, valued_balance)
+        return None
+
+    total = ZERO
+    skipped = []
+    for pos in balance:
+        amount = pricer.convert_amount(
+            pricer.get_value(pos, date), target_currency, date=date
+        )
+        if amount.currency == target_currency:
+            total += amount.number
+            continue
+
+        cost_amount = pricer.convert_amount(
+            convert.get_cost(pos), target_currency, date=date
+        )
+        if cost_amount.currency == target_currency:
+            total += cost_amount.number
+            continue
+
+        skipped.append(str(pos))
+
+    if skipped:
+        logging.warning(
+            "Could not fully value balance on %s in %s; skipped positions: %s",
+            date,
+            target_currency,
+            skipped,
+        )
+        if total == ZERO:
+            return None
+
+    return Amount(total, target_currency)
 
 
 def compute_returns(
@@ -258,7 +352,8 @@ def compute_returns(
     last_date = flows[-1].date
     years = (last_date - first_date).days / 365
     return Returns(
-        "?", first_date, last_date, years, irr, irr_exdiv, (irr - irr_exdiv), flows
+        "?", first_date, last_date, years, irr, irr_exdiv,
+        _safe_dividend_return(irr, irr_exdiv), flows
     )
 
 
@@ -277,19 +372,24 @@ def truncate_cash_flows( # noqa: C901
         # Truncate before the start date.
         balance = compute_balance_at(account_data.transactions, date_start)
         if not balance.is_empty():
-            cost_balance = balance.reduce(pricer.get_value, date_start)
-            cost_position = cost_balance.get_only_position()
-            if cost_position:
+            valued_amount = _value_balance(
+                balance,
+                pricer,
+                date_start,
+                account_data.cost_currency or account_data.currency,
+            )
+            if valued_amount:
                 start_flows.append(
-                    CashFlow(
-                        date_start,
-                        -cost_position.units,
-                        False,  # noqa: FBT003
-                        "open",
-                        account_data.account,
-                        None
-                    )
+                CashFlow(
+                    account_data.id,
+                    date_start,
+                    Amount(-valued_amount.number, valued_amount.currency),
+                    False,  # noqa: FBT003
+                    "open",
+                    account_data.account,
+                    None
                 )
+            )
 
     if date_end is not None:
         # Truncate after the end date.
@@ -297,14 +397,18 @@ def truncate_cash_flows( # noqa: C901
         # caching it on every single transaction.
         balance = compute_balance_at(account_data.transactions, date_end)
         if not balance.is_empty():
-            cost_balance = balance.reduce(pricer.get_value, date_end - ONE_DAY)
-            cost_position = cost_balance.get_only_position()
-            if cost_position:
+            valued_amount = _value_balance(
+                balance,
+                pricer,
+                date_end - ONE_DAY,
+                account_data.cost_currency or account_data.currency,
+            )
+            if valued_amount:
                 end_flows.append(
                     CashFlow(
                         account_data.id,
                         date_end,
-                        cost_position.units,
+                        valued_amount,
                         False,  # noqa: FBT003
                         "close",
                         account_data.account,
@@ -375,6 +479,7 @@ def compute_portfolio_values(
     value_dates = []
     value_values = []
     balance = Inventory()
+    pricer = Pricer(price_map)
     for date, group in itertools.groupby(price_dates, key=first):
         # Update balances.
         for _, entry in group:
@@ -385,12 +490,8 @@ def compute_portfolio_values(
                     balance.add_position(posting)
 
         # Convert to market value.
-        value_balance = balance.reduce(convert.get_value, price_map, date)
-        cost_balance = value_balance.reduce(
-            convert.convert_position, target_currency, price_map
-        )
-        pos = cost_balance.get_only_position()
-        value = pos.units.number if pos else ZERO
+        amount = _value_balance(balance, pricer, date, target_currency)
+        value = amount.number if amount else ZERO
 
         # Add one data point.
         value_dates.append(date)

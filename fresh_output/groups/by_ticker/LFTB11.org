@@ -1,0 +1,12 @@
+* by_ticker/LFTB11
+** Cash Flows
+
+         date    amount currency  is_dividend source                            investment       transaction
+0  2026-03-10  -2968.56      BRL        False   cash                                  None  Compra de LFTB11
+1  2026-03-23 -11088.31      BRL        False   cash                                  None  Compra de LFTB11
+2  2026-04-01  -5028.15      BRL        False   cash                                  None  Compra de LFTB11
+3  2026-04-08  -9001.50      BRL        False   cash                                  None  Compra de LFTB11
+4  2026-05-15   4975.38      BRL        False   cash                                  None   Venda de LFTB11
+5  2026-05-21   4255.65      BRL        False   cash                                  None   Venda de LFTB11
+6  2026-05-28   2075.36      BRL        False   cash                                  None   Venda de LFTB11
+7  2026-07-11  17335.36      BRL        False  close  Assets:Investimentos:Variável:Necton                  

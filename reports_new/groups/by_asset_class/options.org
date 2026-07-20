@@ -1,0 +1,9 @@
+* by_asset_class/options
+** Cash Flows
+
+         date  amount currency  is_dividend source             investment   transaction
+0  2023-02-01  -110.0      USD        False   cash                   None  Buy 100 CORP
+1  2023-03-15  -210.0      USD        False   cash                   None  Buy 100 CORP
+2  2023-05-01  -310.0      USD        False   cash                   None  Buy 100 CORP
+3  2023-06-01    90.0      USD        False   cash                   None  Sell 50 CORP
+4  2026-07-11   750.0      USD        False  close  Assets:US:ETrade:CORP              

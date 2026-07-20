@@ -1,0 +1,93 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Investimentos:Variável:Cm-capital
+Balance: (50 LFTB11)
+** Category map
+
+
+{'Assets:Cm-capital:Liquidação': <Cat.CASH: 2>,
+ 'Assets:Investimentos:IR-retido:Ações:Swing': None,
+ 'Assets:Investimentos:Variável:Cm-capital': <Cat.ASSET: 1>,
+ 'Expenses:Investimentos:Variável:Corretagem': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:ISS': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:Outros': <Cat.EXPENSES: 4>,
+ 'Income:Investimentos:Variável': <Cat.INCOME: 5>}
+
+
+
+** Transactions
+
+2026-02-25 * "Compra de INVESTO LFTBF11"
+  institution: "cm_capital"
+  no_nota: "589029"
+  data_liquidacao: "2026-02-27"
+  signature: "ASSET_CASH_EXPENSES_OTHER"
+  Assets:Cm-capital:Liquidação                -1652.77 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='LFTB11_20230208_00', date=datetime.date(2026, 2, 25), amount=-1652.77 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 297, 'institution': 'cm_capital', 'no_nota': '589029', 'data_liquidacao': '2026-02-27', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 2, 25), flag='*', payee=None, narration='Compra de INVESTO LFTBF11', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Cm-capital:Liquidação', units=-1652.77 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 301, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='LFTB11_20230208_00', date=datetime.date(2026, 2, 25), amount=-1652.77 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 297, 'institution': 'cm_capital', 'no_nota': '589029', 'data_liquidacao': '2026-02-27', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 2, 25), flag='*', payee=None, narration='Compra de INVESTO LFTBF11', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Cm-capital', units=14 LFTB11, cost=Cost(number=Decimal('118.02'), currency='BRL', date=datetime.date(2026, 2, 25), label=None), price=118.02 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 302, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 303, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=0.49 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 304, 'category': <Cat.EXPENSES: 4>}), Posting(account='Assets:Investimentos:IR-retido:Ações:Swing', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 305, 'category': <Cat.OTHER: 6>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 306, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:Investimentos:Variável:Cm-capital          14 LFTB11 {118.02 BRL, 2026-02-25} @ 118.0200000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem      0.00 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros          0.49 BRL
+    category: Cat.EXPENSES
+  Assets:Investimentos:IR-retido:Ações:Swing      0.00 BRL
+    category: Cat.OTHER
+  Expenses:Investimentos:Variável:ISS             0.00 BRL
+    category: Cat.EXPENSES
+
+2026-02-27 * "Compra de INVESTO LFTB"
+  institution: "cm_capital"
+  no_nota: "593782"
+  data_liquidacao: "2026-03-02"
+  signature: "ASSET_CASH_EXPENSES_INCOME_OTHER"
+  Assets:Cm-capital:Liquidação                -2248.46 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='LFTB11_20230208_00', date=datetime.date(2026, 2, 27), amount=-2248.46 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 321, 'institution': 'cm_capital', 'no_nota': '593782', 'data_liquidacao': '2026-03-02', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHER'}, date=datetime.date(2026, 2, 27), flag='*', payee=None, narration='Compra de INVESTO LFTB', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Cm-capital:Liquidação', units=-2248.46 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 325, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='LFTB11_20230208_00', date=datetime.date(2026, 2, 27), amount=-2248.46 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 321, 'institution': 'cm_capital', 'no_nota': '593782', 'data_liquidacao': '2026-03-02', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHER'}, date=datetime.date(2026, 2, 27), flag='*', payee=None, narration='Compra de INVESTO LFTB', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Cm-capital', units=19 LFTB11, cost=Cost(number=Decimal('118.34'), currency='BRL', date=datetime.date(2026, 2, 27), label=None), price=118.34 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 326, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 327, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=0.63 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 328, 'category': <Cat.EXPENSES: 4>}), Posting(account='Assets:Investimentos:IR-retido:Ações:Swing', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 329, 'category': <Cat.OTHER: 6>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 330, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável', units=-0.63 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 331, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Variável:Cm-capital          19 LFTB11 {118.34 BRL, 2026-02-27} @ 118.3400000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem      0.00 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros          0.63 BRL
+    category: Cat.EXPENSES
+  Assets:Investimentos:IR-retido:Ações:Swing      0.00 BRL
+    category: Cat.OTHER
+  Expenses:Investimentos:Variável:ISS             0.00 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável                  -0.63 BRL
+    category: Cat.INCOME
+
+2026-02-27 * "Compra de INVESTO LFTB"
+  institution: "cm_capital"
+  no_nota: "593782"
+  data_liquidacao: "2026-03-02"
+  signature: "ASSET_CASH_EXPENSES_INCOME_OTHER"
+  Assets:Cm-capital:Liquidação                -2011.78 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='LFTB11_20230208_00', date=datetime.date(2026, 2, 27), amount=-2011.78 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 333, 'institution': 'cm_capital', 'no_nota': '593782', 'data_liquidacao': '2026-03-02', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHER'}, date=datetime.date(2026, 2, 27), flag='*', payee=None, narration='Compra de INVESTO LFTB', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Cm-capital:Liquidação', units=-2011.78 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 337, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='LFTB11_20230208_00', date=datetime.date(2026, 2, 27), amount=-2011.78 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 333, 'institution': 'cm_capital', 'no_nota': '593782', 'data_liquidacao': '2026-03-02', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHER'}, date=datetime.date(2026, 2, 27), flag='*', payee=None, narration='Compra de INVESTO LFTB', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Cm-capital', units=17 LFTB11, cost=Cost(number=Decimal('118.34'), currency='BRL', date=datetime.date(2026, 2, 27), label=None), price=118.34 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 338, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 339, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=0.55 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 340, 'category': <Cat.EXPENSES: 4>}), Posting(account='Assets:Investimentos:IR-retido:Ações:Swing', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 341, 'category': <Cat.OTHER: 6>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 342, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável', units=-0.55 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 343, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Variável:Cm-capital          17 LFTB11 {118.34 BRL, 2026-02-27} @ 118.3400000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem      0.00 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros          0.55 BRL
+    category: Cat.EXPENSES
+  Assets:Investimentos:IR-retido:Ações:Swing      0.00 BRL
+    category: Cat.OTHER
+  Expenses:Investimentos:Variável:ISS             0.00 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável                  -0.55 BRL
+    category: Cat.INCOME
+
+
+
+
+** Cash flows
+
+         date   amount currency  is_dividend source investment                transaction
+0  2026-02-25 -1652.77      BRL        False   cash       None  Compra de INVESTO LFTBF11
+1  2026-02-27 -2248.46      BRL        False   cash       None     Compra de INVESTO LFTB
+2  2026-02-27 -2011.78      BRL        False   cash       None     Compra de INVESTO LFTB
+
+
+

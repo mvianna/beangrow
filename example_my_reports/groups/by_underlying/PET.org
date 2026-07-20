@@ -1,0 +1,8 @@
+* by_underlying/PET
+** Cash Flows
+
+         date  amount currency  is_dividend source                          investment                                     transaction
+0  2024-09-16 -852.09      BRL        False   cash                                 NaN  Comprovante de Bolsa para 2024-09-16 NC: 69475
+1  2024-09-16   59.52      BRL        False  other                                 NaN  Comprovante de Bolsa para 2024-09-16 NC: 69475
+2  2024-09-16  194.56      BRL        False  other                                 NaN  Comprovante de Bolsa para 2024-09-16 NC: 69475
+3  2026-07-19  597.76      BRL        False  close  Assets:Investimentos:Variável:Toro                                                

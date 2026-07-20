@@ -1,0 +1,6 @@
+* by_ticker/CMINI521
+** Cash Flows
+
+         date  amount currency  is_dividend source                            investment            transaction
+0  2026-05-07   -80.0      BRL        False   cash                                   NaN  Compra de CMINI521 ON
+1  2026-07-11    80.0      BRL        False  close  Assets:Investimentos:Variável:Necton                       

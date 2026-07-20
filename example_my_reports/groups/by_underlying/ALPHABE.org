@@ -1,0 +1,6 @@
+* by_underlying/ALPHABE
+** Cash Flows
+
+         date  amount currency  is_dividend source                          investment         transaction
+0  2021-10-22  -103.4      BRL        False   cash                                 NaN  Compra de ALPHABET
+1  2026-07-19   103.4      BRL        False  close  Assets:Investimentos:Variável:Toro                    

@@ -1,0 +1,54 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Bancos:Rico
+Balance: (27.81 BRL)
+** Category map
+
+
+{'Assets:Bancos:Rico': <Cat.ASSET: 1>,
+ 'Income:Investimentos:GC': <Cat.INCOME: 5>}
+
+
+
+** Transactions
+
+2020-02-18 * "VALOR REF. LIQUIDO DA NOTA 536826 DO PREGÃO"
+  mov: 2020-02-14
+  signature: "ASSET"
+  Assets:Bancos:Rico         1 OZ2D {3041.53 BRL, 2020-02-18}
+    category: Cat.ASSET
+  Assets:Bancos:Rico  -3041.53 BRL
+    category: Cat.ASSET
+
+2020-04-29 * "PREMIO A PAGAR DIS"
+  mov: 2020-04-28
+  signature: "ASSET"
+  Assets:Bancos:Rico  -3036.96 BRL
+    category: Cat.ASSET
+  Assets:Bancos:Rico         1 OZ2D {3036.96 BRL, 2020-04-29}
+    category: Cat.ASSET
+
+2020-11-27 * "PREMIO A RECEBER DIS"
+  mov: 2020-11-26
+  signature: "ASSET_INCOME"
+  Assets:Bancos:Rico       6106.30 BRL
+    category: Cat.ASSET
+  Assets:Bancos:Rico            -1 OZ2D {3041.53 BRL, 2020-02-18}
+    category: Cat.ASSET
+  Assets:Bancos:Rico            -1 OZ2D {3036.96 BRL, 2020-04-29}
+    category: Cat.ASSET
+  Income:Investimentos:GC   -27.81 BRL
+    category: Cat.INCOME
+
+
+
+
+** Cash flows
+
+Empty DataFrame
+Columns: [date, amount, currency, is_dividend, source, investment, transaction]
+Index: []
+
+
+

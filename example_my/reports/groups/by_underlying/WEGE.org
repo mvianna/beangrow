@@ -1,0 +1,8 @@
+* by_underlying/WEGE
+** Cash Flows
+
+         date   amount currency  is_dividend source                            investment             transaction
+0  2026-05-19 -4170.42      BRL        False   cash                                   NaN      Compra de WEGE3 ON
+1  2026-06-19  4178.81      BRL        False   cash                                   NaN  Exercício de WEGEF420E
+2  2026-06-19  -185.00      BRL        False  other                                   NaN  Exercício de WEGEF420E
+3  2026-07-11  9014.00      BRL        False  close  Assets:Investimentos:Variável:Necton                        

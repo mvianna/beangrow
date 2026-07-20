@@ -1,0 +1,9 @@
+* by_asset_class/fixed_income
+** Cash Flows
+
+         date    amount currency  is_dividend source investment                              transaction
+0  2022-11-25  -9999.91      BRL        False   cash       None  COMPRA CDB422AJWEU | CDB BMG - NOV/2024
+1  2022-11-25  -4499.93      BRL        False   cash       None  COMPRA CDB422HCXRD | CDB BMG - NOV/2024
+2  2024-11-04  12544.25      BRL        False   cash       None              RESGATE CDB FLU CDB422AJWEU
+3  2024-11-22   5673.62      BRL        False   cash       None              RESGATE CDB FLU CDB422HCXRD
+4  2024-11-22   -176.05      BRL        False   cash       None         IR - RESGATE CDB FLU CDB422HCXRD

@@ -1,0 +1,333 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+description: Regular purchase or sale, with expense and P/L
+number_entries: 19
+
+2020-03-26 * "VENDA TESOURO DIRETO"
+  liquido: "2020-03-26"
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:Investimentos:Renda-fixa:Pós:Tesouro:Clear    -0.40 TESOUROSELIC2025 {10045.36 BRL, 2019-04-15} @ 10551.1100000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Custos-operacionais            2.44 BRL
+    category: Cat.EXPENSES
+  Assets:Clear:Cc-inv                                4218.00 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='TESOUROSELIC2025', date=datetime.date(2020, 3, 26), amount=4218.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 847, 'liquido': '2020-03-26', '__tolerances__': {'TESOUROSELIC2025': Decimal('0.005'), 'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2020, 3, 26), flag='*', payee=None, narration='VENDA TESOURO DIRETO', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Investimentos:Renda-fixa:Pós:Tesouro:Clear', units=-0.40 TESOUROSELIC2025, cost=Cost(number=Decimal('10045.36'), currency='BRL', date=datetime.date(2019, 4, 15), label=None), price=10551.11 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 849, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Custos-operacionais', units=2.44 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 850, 'category': <Cat.EXPENSES: 4>}), Posting(account='Assets:Clear:Cc-inv', units=4218.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 851, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='TESOUROSELIC2025', date=datetime.date(2020, 3, 26), amount=4218.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 847, 'liquido': '2020-03-26', '__tolerances__': {'TESOUROSELIC2025': Decimal('0.005'), 'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2020, 3, 26), flag='*', payee=None, narration='VENDA TESOURO DIRETO', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Income:Investimentos:Renda-fixa:Pós', units=-202.30 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 852, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Income:Investimentos:Renda-fixa:Pós                -202.30 BRL
+    category: Cat.INCOME
+
+
+2020-04-01 * "VENDA TESOURO DIRETO"
+  liquido: "2020-04-01"
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:Investimentos:Renda-fixa:Pós:Tesouro:Clear    -0.24 TESOUROSELIC2025 {10045.36 BRL, 2019-04-15} @ 10557.1800000000 BRL
+    category: Cat.ASSET
+  Assets:Clear:Cc-inv                                2532.15 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='TESOUROSELIC2025', date=datetime.date(2020, 4, 1), amount=2532.15 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 894, 'liquido': '2020-04-01', '__tolerances__': {'TESOUROSELIC2025': Decimal('0.005'), 'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2020, 4, 1), flag='*', payee=None, narration='VENDA TESOURO DIRETO', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Investimentos:Renda-fixa:Pós:Tesouro:Clear', units=-0.24 TESOUROSELIC2025, cost=Cost(number=Decimal('10045.36'), currency='BRL', date=datetime.date(2019, 4, 15), label=None), price=10557.18 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 896, 'category': <Cat.ASSET: 1>}), Posting(account='Assets:Clear:Cc-inv', units=2532.15 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 897, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='TESOUROSELIC2025', date=datetime.date(2020, 4, 1), amount=2532.15 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 894, 'liquido': '2020-04-01', '__tolerances__': {'TESOUROSELIC2025': Decimal('0.005'), 'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2020, 4, 1), flag='*', payee=None, narration='VENDA TESOURO DIRETO', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Expenses:Investimentos:Custos-operacionais', units=1.57 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 898, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Renda-fixa:Pós', units=-122.83 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 899, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Expenses:Investimentos:Custos-operacionais            1.57 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Renda-fixa:Pós                -122.83 BRL
+    category: Cat.INCOME
+
+
+2020-05-06 * "VENDA TESOURO DIRETO"
+  liquido: "2020-05-06"
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:Investimentos:Renda-fixa:Pós:Tesouro:Clear    -0.29 TESOUROSELIC2025 {10045.36 BRL, 2019-04-15} @ 10590.6400000000 BRL
+    category: Cat.ASSET
+  Assets:Clear:Cc-inv                                3068.65 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='TESOUROSELIC2025', date=datetime.date(2020, 5, 6), amount=3068.65 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 946, 'liquido': '2020-05-06', '__tolerances__': {'TESOUROSELIC2025': Decimal('0.005'), 'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2020, 5, 6), flag='*', payee=None, narration='VENDA TESOURO DIRETO', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Investimentos:Renda-fixa:Pós:Tesouro:Clear', units=-0.29 TESOUROSELIC2025, cost=Cost(number=Decimal('10045.36'), currency='BRL', date=datetime.date(2019, 4, 15), label=None), price=10590.64 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 948, 'category': <Cat.ASSET: 1>}), Posting(account='Assets:Clear:Cc-inv', units=3068.65 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 949, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='TESOUROSELIC2025', date=datetime.date(2020, 5, 6), amount=3068.65 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 946, 'liquido': '2020-05-06', '__tolerances__': {'TESOUROSELIC2025': Decimal('0.005'), 'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2020, 5, 6), flag='*', payee=None, narration='VENDA TESOURO DIRETO', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Expenses:Investimentos:Custos-operacionais', units=2.63 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 950, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Renda-fixa:Pós', units=-158.13 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 951, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Expenses:Investimentos:Custos-operacionais            2.63 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Renda-fixa:Pós                -158.13 BRL
+    category: Cat.INCOME
+
+
+2020-06-12 * "VENDA TESOURO DIRETO"
+  liquido: "2020-06-12"
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:Investimentos:Renda-fixa:Pós:Tesouro:Clear    -0.14 TESOUROSELIC2025 {10045.36 BRL, 2019-04-15} @ 10620.4700000000 BRL
+    category: Cat.ASSET
+  Assets:Clear:Cc-inv                                1485.23 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='TESOUROSELIC2025', date=datetime.date(2020, 6, 12), amount=1485.23 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1068, 'liquido': '2020-06-12', '__tolerances__': {'TESOUROSELIC2025': Decimal('0.005'), 'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2020, 6, 12), flag='*', payee=None, narration='VENDA TESOURO DIRETO', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Investimentos:Renda-fixa:Pós:Tesouro:Clear', units=-0.14 TESOUROSELIC2025, cost=Cost(number=Decimal('10045.36'), currency='BRL', date=datetime.date(2019, 4, 15), label=None), price=10620.47 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1070, 'category': <Cat.ASSET: 1>}), Posting(account='Assets:Clear:Cc-inv', units=1485.23 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1071, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='TESOUROSELIC2025', date=datetime.date(2020, 6, 12), amount=1485.23 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1068, 'liquido': '2020-06-12', '__tolerances__': {'TESOUROSELIC2025': Decimal('0.005'), 'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2020, 6, 12), flag='*', payee=None, narration='VENDA TESOURO DIRETO', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Expenses:Investimentos:Custos-operacionais', units=1.63 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1072, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Renda-fixa:Pós', units=-80.51 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1073, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Expenses:Investimentos:Custos-operacionais            1.63 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Renda-fixa:Pós                 -80.51 BRL
+    category: Cat.INCOME
+
+
+2020-08-07 * "VENDA TESOURO DIRETO"
+  liquido: "2020-08-07"
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:Investimentos:Renda-fixa:Pós:Tesouro:Clear    -0.66 TESOUROSELIC2025 {10045.36 BRL, 2019-04-15} @ 10658.2700000000 BRL
+    category: Cat.ASSET
+  Assets:Clear:Cc-inv                                7032.76 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='TESOUROSELIC2025', date=datetime.date(2020, 8, 7), amount=7032.76 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1130, 'liquido': '2020-08-07', '__tolerances__': {'TESOUROSELIC2025': Decimal('0.005'), 'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2020, 8, 7), flag='*', payee=None, narration='VENDA TESOURO DIRETO', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Investimentos:Renda-fixa:Pós:Tesouro:Clear', units=-0.66 TESOUROSELIC2025, cost=Cost(number=Decimal('10045.36'), currency='BRL', date=datetime.date(2019, 4, 15), label=None), price=10658.27 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1132, 'category': <Cat.ASSET: 1>}), Posting(account='Assets:Clear:Cc-inv', units=7032.76 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1133, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='TESOUROSELIC2025', date=datetime.date(2020, 8, 7), amount=7032.76 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1130, 'liquido': '2020-08-07', '__tolerances__': {'TESOUROSELIC2025': Decimal('0.005'), 'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2020, 8, 7), flag='*', payee=None, narration='VENDA TESOURO DIRETO', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Expenses:Investimentos:Custos-operacionais', units=1.69 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1134, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Renda-fixa:Pós', units=-404.51 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1135, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Expenses:Investimentos:Custos-operacionais            1.69 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Renda-fixa:Pós                -404.51 BRL
+    category: Cat.INCOME
+
+
+2020-11-26 * "VENDA TESOURO DIRETO"
+  liquido: "2020-11-26"
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:Investimentos:Renda-fixa:Pós:Tesouro:Clear    -0.13 TESOUROSELIC2025 {10045.36 BRL, 2019-04-15} @ 10635.8300000000 BRL
+    category: Cat.ASSET
+  Assets:Clear:Cc-inv                                1381.84 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='TESOUROSELIC2025', date=datetime.date(2020, 11, 26), amount=1381.84 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1162, 'liquido': '2020-11-26', '__tolerances__': {'TESOUROSELIC2025': Decimal('0.005'), 'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2020, 11, 26), flag='*', payee=None, narration='VENDA TESOURO DIRETO', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Investimentos:Renda-fixa:Pós:Tesouro:Clear', units=-0.13 TESOUROSELIC2025, cost=Cost(number=Decimal('10045.36'), currency='BRL', date=datetime.date(2019, 4, 15), label=None), price=10635.83 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1164, 'category': <Cat.ASSET: 1>}), Posting(account='Assets:Clear:Cc-inv', units=1381.84 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1165, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='TESOUROSELIC2025', date=datetime.date(2020, 11, 26), amount=1381.84 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1162, 'liquido': '2020-11-26', '__tolerances__': {'TESOUROSELIC2025': Decimal('0.005'), 'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2020, 11, 26), flag='*', payee=None, narration='VENDA TESOURO DIRETO', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Expenses:Investimentos:Custos-operacionais', units=0.81 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1166, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Renda-fixa:Pós', units=-76.75 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1167, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Expenses:Investimentos:Custos-operacionais            0.81 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Renda-fixa:Pós                 -76.75 BRL
+    category: Cat.INCOME
+
+
+2021-11-30 * "VENDA TESOURO DIRETO"
+  liquido: "2021-11-30"
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:Investimentos:Renda-fixa:Pós:Tesouro:Clear    -0.45 TESOUROSELIC2025 {10045.36 BRL, 2019-04-15} @ 11093.8200000000 BRL
+    category: Cat.ASSET
+  Assets:Clear:Cc-inv                                4989.63 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='TESOUROSELIC2025', date=datetime.date(2021, 11, 30), amount=4989.63 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1189, 'liquido': '2021-11-30', '__tolerances__': {'TESOUROSELIC2025': Decimal('0.005'), 'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2021, 11, 30), flag='*', payee=None, narration='VENDA TESOURO DIRETO', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Investimentos:Renda-fixa:Pós:Tesouro:Clear', units=-0.45 TESOUROSELIC2025, cost=Cost(number=Decimal('10045.36'), currency='BRL', date=datetime.date(2019, 4, 15), label=None), price=11093.82 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1191, 'category': <Cat.ASSET: 1>}), Posting(account='Assets:Clear:Cc-inv', units=4989.63 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1192, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='TESOUROSELIC2025', date=datetime.date(2021, 11, 30), amount=4989.63 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1189, 'liquido': '2021-11-30', '__tolerances__': {'TESOUROSELIC2025': Decimal('0.005'), 'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2021, 11, 30), flag='*', payee=None, narration='VENDA TESOURO DIRETO', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Expenses:Investimentos:Custos-operacionais', units=2.58 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1193, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Renda-fixa:Pós', units=-471.80 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1194, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Expenses:Investimentos:Custos-operacionais            2.58 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Renda-fixa:Pós                -471.80 BRL
+    category: Cat.INCOME
+
+
+2025-01-02 * "LIQUIDAÇÃO TESOURO DIRETO" ^resgate-tesouro-pre-2025-01-02
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:Clear:Cc-inv                             3496.84 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='TESOUROPRE2025', date=datetime.date(2025, 1, 2), amount=3496.84 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1251, '__tolerances__': {'BRL': Decimal('0.005'), 'TESOUROPRE2025': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2025, 1, 2), flag='*', payee=None, narration='LIQUIDAÇÃO TESOURO DIRETO', tags=frozenset(), links=frozenset({'resgate-tesouro-pre-2025-01-02'}), postings=[Posting(account='Assets:Clear:Cc-inv', units=3496.84 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1252, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='TESOUROPRE2025', date=datetime.date(2025, 1, 2), amount=3496.84 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1251, '__tolerances__': {'BRL': Decimal('0.005'), 'TESOUROPRE2025': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2025, 1, 2), flag='*', payee=None, narration='LIQUIDAÇÃO TESOURO DIRETO', tags=frozenset(), links=frozenset({'resgate-tesouro-pre-2025-01-02'}), postings=[...]))}), Posting(account='Assets:Investimentos:Renda-fixa:Pré:Tesouro:Xp', units=-3.51 TESOUROPRE2025, cost=Cost(number=Decimal('765.3589743589743589743589744'), currency='BRL', date=datetime.date(2022, 11, 29), label=None), price=1000 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1253, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Custos-operacionais', units=3.15 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1254, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Renda-fixa:Pré', units=-813.58 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1255, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Renda-fixa:Pré:Tesouro:Xp    -3.51 TESOUROPRE2025 {765.36 BRL, 2022-11-29} @ 1000.0000000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Custos-operacionais         3.15 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Renda-fixa:Pré             -813.58 BRL
+    category: Cat.INCOME
+
+
+2025-03-05 * "LIQUIDAÇÃO TESOURO DIRETO I" ^resgate-tesouro-pos-2025-03-05a
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:Clear:Cc-inv                              3227.00 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='TESOUROSELIC2025', date=datetime.date(2025, 3, 5), amount=3227.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1265, '__tolerances__': {'BRL': Decimal('0.005'), 'TESOUROSELIC2025': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2025, 3, 5), flag='*', payee=None, narration='LIQUIDAÇÃO TESOURO DIRETO I', tags=frozenset(), links=frozenset({'resgate-tesouro-pos-2025-03-05a'}), postings=[Posting(account='Assets:Clear:Cc-inv', units=3227.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1266, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='TESOUROSELIC2025', date=datetime.date(2025, 3, 5), amount=3227.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1265, '__tolerances__': {'BRL': Decimal('0.005'), 'TESOUROSELIC2025': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2025, 3, 5), flag='*', payee=None, narration='LIQUIDAÇÃO TESOURO DIRETO I', tags=frozenset(), links=frozenset({'resgate-tesouro-pos-2025-03-05a'}), postings=[...]))}), Posting(account='Assets:Investimentos:Renda-fixa:Pós:Tesouro:Xp', units=-0.20 TESOUROSELIC2025, cost=Cost(number=Decimal('10090.11'), currency='BRL', date=datetime.date(2024, 11, 14), label=None), price=15988.7 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1267, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Custos-operacionais', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1268, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Renda-fixa:Pós', units=-1208.98 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1269, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Renda-fixa:Pós:Tesouro:Xp     -0.20 TESOUROSELIC2025 {10090.11 BRL, 2024-11-14} @ 15988.7000000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Custos-operacionais          0.00 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Renda-fixa:Pós             -1208.98 BRL
+    category: Cat.INCOME
+
+
+2025-03-05 * "LIQUIDAÇÃO TESOURO DIRETO II" ^resgate-tesouro-pos-2025-03-05b
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:Clear:Cc-inv                              3549.70 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='TESOUROSELIC2025', date=datetime.date(2025, 3, 5), amount=3549.70 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1275, '__tolerances__': {'BRL': Decimal('0.005'), 'TESOUROSELIC2025': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2025, 3, 5), flag='*', payee=None, narration='LIQUIDAÇÃO TESOURO DIRETO II', tags=frozenset(), links=frozenset({'resgate-tesouro-pos-2025-03-05b'}), postings=[Posting(account='Assets:Clear:Cc-inv', units=3549.70 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1276, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='TESOUROSELIC2025', date=datetime.date(2025, 3, 5), amount=3549.70 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1275, '__tolerances__': {'BRL': Decimal('0.005'), 'TESOUROSELIC2025': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2025, 3, 5), flag='*', payee=None, narration='LIQUIDAÇÃO TESOURO DIRETO II', tags=frozenset(), links=frozenset({'resgate-tesouro-pos-2025-03-05b'}), postings=[...]))}), Posting(account='Assets:Investimentos:Renda-fixa:Pós:Tesouro:Xp', units=-0.22 TESOUROSELIC2025, cost=Cost(number=Decimal('10077.66'), currency='BRL', date=datetime.date(2024, 11, 14), label=None), price=15988.68181818181818181818182 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1277, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Custos-operacionais', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1278, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Renda-fixa:Pós', units=-1332.61 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1279, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Renda-fixa:Pós:Tesouro:Xp     -0.22 TESOUROSELIC2025 {10077.66 BRL, 2024-11-14} @ 15988.6818181818 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Custos-operacionais          0.00 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Renda-fixa:Pós             -1332.61 BRL
+    category: Cat.INCOME
+
+
+2025-03-05 * "LIQUIDAÇÃO TESOURO DIRETO III" ^resgate-tesouro-pos-2025-03-05c
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:Clear:Cc-inv                              8874.25 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='TESOUROSELIC2025', date=datetime.date(2025, 3, 5), amount=8874.25 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1285, '__tolerances__': {'BRL': Decimal('0.005'), 'TESOUROSELIC2025': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2025, 3, 5), flag='*', payee=None, narration='LIQUIDAÇÃO TESOURO DIRETO III', tags=frozenset(), links=frozenset({'resgate-tesouro-pos-2025-03-05c'}), postings=[Posting(account='Assets:Clear:Cc-inv', units=8874.25 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1286, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='TESOUROSELIC2025', date=datetime.date(2025, 3, 5), amount=8874.25 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1285, '__tolerances__': {'BRL': Decimal('0.005'), 'TESOUROSELIC2025': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2025, 3, 5), flag='*', payee=None, narration='LIQUIDAÇÃO TESOURO DIRETO III', tags=frozenset(), links=frozenset({'resgate-tesouro-pos-2025-03-05c'}), postings=[...]))}), Posting(account='Assets:Investimentos:Renda-fixa:Pós:Tesouro:Xp', units=-0.02 TESOUROSELIC2025, cost=Cost(number=Decimal('10077.66'), currency='BRL', date=datetime.date(2024, 11, 14), label=None), price=15988.69090909090909090909091 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1287, 'category': <Cat.ASSET: 1>}), Posting(account='Assets:Investimentos:Renda-fixa:Pós:Tesouro:Xp', units=-0.53 TESOUROSELIC2025, cost=Cost(number=Decimal('10045.36'), currency='BRL', date=datetime.date(2024, 11, 14), label=None), price=15988.69090909090909090909091 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1287, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Custos-operacionais', units=9.98 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1288, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Renda-fixa:Pós', units=-3358.64 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1289, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Renda-fixa:Pós:Tesouro:Xp     -0.02 TESOUROSELIC2025 {10077.66 BRL, 2024-11-14} @ 15988.6909090909 BRL
+    category: Cat.ASSET
+  Assets:Investimentos:Renda-fixa:Pós:Tesouro:Xp     -0.53 TESOUROSELIC2025 {10045.36 BRL, 2024-11-14} @ 15988.6909090909 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Custos-operacionais          9.98 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Renda-fixa:Pós             -3358.64 BRL
+    category: Cat.INCOME
+
+
+2026-02-02 * "Compra de SILVER TRUST BSLV39 DRE"
+  institution: "xp"
+  no_nota: "129224343"
+  data_liquidacao: "2026-02-04"
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:Xp:Cc-inv                            -4884.00 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='BSLV39', date=datetime.date(2026, 2, 2), amount=-4884.0 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 175, 'institution': 'xp', 'no_nota': '129224343', 'data_liquidacao': '2026-02-04', '__tolerances__': {'BRL': Decimal('0.05')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2026, 2, 2), flag='*', payee=None, narration='Compra de SILVER TRUST BSLV39 DRE', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Xp:Cc-inv', units=-4884.0 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 179, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='BSLV39', date=datetime.date(2026, 2, 2), amount=-4884.0 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 175, 'institution': 'xp', 'no_nota': '129224343', 'data_liquidacao': '2026-02-04', '__tolerances__': {'BRL': Decimal('0.05')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2026, 2, 2), flag='*', payee=None, narration='Compra de SILVER TRUST BSLV39 DRE', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Xp', units=37 BSLV39, cost=Cost(number=Decimal('132.00'), currency='BRL', date=datetime.date(2026, 2, 2), label=None), price=132.0 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 180, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=20.06 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 181, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=1.64 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 182, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:IRPF', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 183, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=2.03 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 184, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável', units=-23.7 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 185, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Variável:Xp                  37 BSLV39 {132.00 BRL, 2026-02-02} @ 132.0000000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem     20.06 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros          1.64 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:IRPF            0.00 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:ISS             2.03 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável                 -23.70 BRL
+    category: Cat.INCOME
+
+
+2026-02-02 * "Compra de SILVER TRUST BSLV39 DRE"
+  institution: "xp"
+  no_nota: "129224343"
+  data_liquidacao: "2026-02-04"
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:Xp:Cc-inv                            -9768.00 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='BSLV39', date=datetime.date(2026, 2, 2), amount=-9768.0 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 187, 'institution': 'xp', 'no_nota': '129224343', 'data_liquidacao': '2026-02-04', '__tolerances__': {'BRL': Decimal('0.05')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2026, 2, 2), flag='*', payee=None, narration='Compra de SILVER TRUST BSLV39 DRE', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Xp:Cc-inv', units=-9768.0 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 191, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='BSLV39', date=datetime.date(2026, 2, 2), amount=-9768.0 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 187, 'institution': 'xp', 'no_nota': '129224343', 'data_liquidacao': '2026-02-04', '__tolerances__': {'BRL': Decimal('0.05')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2026, 2, 2), flag='*', payee=None, narration='Compra de SILVER TRUST BSLV39 DRE', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Xp', units=74 BSLV39, cost=Cost(number=Decimal('132.00'), currency='BRL', date=datetime.date(2026, 2, 2), label=None), price=132.0 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 192, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=40.13 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 193, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=3.29 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 194, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:IRPF', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 195, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=4.05 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 196, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável', units=-47.5 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 197, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Variável:Xp                  74 BSLV39 {132.00 BRL, 2026-02-02} @ 132.0000000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem     40.13 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros          3.29 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:IRPF            0.00 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:ISS             4.05 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável                 -47.50 BRL
+    category: Cat.INCOME
+
+
+2026-02-02 * "Compra de SILVER TRUST BSLV39 DRE"
+  institution: "xp"
+  no_nota: "129224343"
+  data_liquidacao: "2026-02-04"
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:Xp:Cc-inv                            -4810.00 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='BSLV39', date=datetime.date(2026, 2, 2), amount=-4810.0 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 199, 'institution': 'xp', 'no_nota': '129224343', 'data_liquidacao': '2026-02-04', '__tolerances__': {'BRL': Decimal('0.05')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2026, 2, 2), flag='*', payee=None, narration='Compra de SILVER TRUST BSLV39 DRE', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Xp:Cc-inv', units=-4810.0 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 203, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='BSLV39', date=datetime.date(2026, 2, 2), amount=-4810.0 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 199, 'institution': 'xp', 'no_nota': '129224343', 'data_liquidacao': '2026-02-04', '__tolerances__': {'BRL': Decimal('0.05')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2026, 2, 2), flag='*', payee=None, narration='Compra de SILVER TRUST BSLV39 DRE', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Xp', units=37 BSLV39, cost=Cost(number=Decimal('130.00'), currency='BRL', date=datetime.date(2026, 2, 2), label=None), price=130.0 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 204, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=19.76 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 205, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=1.62 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 206, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:IRPF', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 207, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=1.99 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 208, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável', units=-23.4 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 209, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Variável:Xp                  37 BSLV39 {130.00 BRL, 2026-02-02} @ 130.0000000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem     19.76 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros          1.62 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:IRPF            0.00 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:ISS             1.99 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável                 -23.40 BRL
+    category: Cat.INCOME
+
+
+2026-04-22 * "RESGATE DO FUNDO BRADESCO FC FI MULT OURO USD" "BRADESCO FC FI MULT OURO USD" ^2026-04-22_resg_bradescoourodolar
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:Cm-capital:Cc-inv                           3819.93 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='BRADESCOOURODOLAR', date=datetime.date(2026, 4, 22), amount=3819.93 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 357, '__tolerances__': {'BRL': Decimal('0.005'), 'BRADESCOOURODOLAR': Decimal('5E-9')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2026, 4, 22), flag='*', payee='RESGATE DO FUNDO BRADESCO FC FI MULT OURO USD', narration='BRADESCO FC FI MULT OURO USD', tags=frozenset(), links=frozenset({'2026-04-22_resg_bradescoourodolar'}), postings=[Posting(account='Assets:Cm-capital:Cc-inv', units=3819.93 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 358, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='BRADESCOOURODOLAR', date=datetime.date(2026, 4, 22), amount=3819.93 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 357, '__tolerances__': {'BRL': Decimal('0.005'), 'BRADESCOOURODOLAR': Decimal('5E-9')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2026, 4, 22), flag='*', payee='RESGATE DO FUNDO BRADESCO FC FI MULT OURO USD', narration='BRADESCO FC FI MULT OURO USD', tags=frozenset(), links=frozenset({'2026-04-22_resg_bradescoourodolar'}), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Cm-capital', units=-1457.14205942 BRADESCOOURODOLAR, cost=Cost(number=Decimal('1.1007982000'), currency='BRL', date=datetime.date(2023, 6, 2), label=None), price=2.5384788 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 359, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 360, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 361, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 362, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável', units=-2215.91 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\cm_capital.beancount', 'lineno': 363, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Variável:Cm-capital    -1457.14205942 BRADESCOOURODOLAR {1.10 BRL, 2023-06-02} @ 2.5384788000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem            0.00 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros                0.00 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:ISS                   0.00 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável                     -2215.91 BRL
+    category: Cat.INCOME
+
+
+2026-04-23 * "Venda de SILVER TRUST DRE"
+  institution: "xp"
+  no_nota: "134789104"
+  data_liquidacao: "2026-04-27"
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:Xp:Liquidação                        8462.64 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='BSLV39', date=datetime.date(2026, 4, 23), amount=8462.64 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 243, 'institution': 'xp', 'no_nota': '134789104', 'data_liquidacao': '2026-04-27', '__tolerances__': {'BRL': Decimal('0.005'), 'BSLV39': Decimal('0.05')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2026, 4, 23), flag='*', payee=None, narration='Venda de SILVER TRUST DRE', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Xp:Liquidação', units=8462.64 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 247, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='BSLV39', date=datetime.date(2026, 4, 23), amount=8462.64 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 243, 'institution': 'xp', 'no_nota': '134789104', 'data_liquidacao': '2026-04-27', '__tolerances__': {'BRL': Decimal('0.005'), 'BSLV39': Decimal('0.05')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2026, 4, 23), flag='*', payee=None, narration='Venda de SILVER TRUST DRE', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Xp', units=-74.0 BSLV39, cost=Cost(number=Decimal('131.50'), currency='BRL', date=datetime.date(2026, 2, 2), label=None), price=114.36 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 248, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=18.90 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 249, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=3.97 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 250, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:IRPF', units=0.42 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 251, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 252, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável', units=1245.07 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 253, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Variável:Xp                -74 BSLV39 {131.50 BRL, 2026-02-02} @ 114.3600000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem    18.90 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros         3.97 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:IRPF           0.42 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:ISS            0.00 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável               1245.07 BRL
+    category: Cat.INCOME
+
+
+2026-05-15 * "EXERC OPC VENDA SUZBQ497"
+  institution: "necton"
+  no_nota: "3199974"
+  data_liquidacao: "2026-05-19"
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:Necton:Liquidação                    -14597.28 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='SUZB3', date=datetime.date(2026, 5, 15), amount=-14597.28 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 305, 'institution': 'necton', 'no_nota': '3199974', 'data_liquidacao': '2026-05-19', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2026, 5, 15), flag='*', payee=None, narration='EXERC OPC VENDA SUZBQ497', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Necton:Liquidação', units=-14597.28 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 309, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='SUZB3', date=datetime.date(2026, 5, 15), amount=-14597.28 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 305, 'institution': 'necton', 'no_nota': '3199974', 'data_liquidacao': '2026-05-19', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2026, 5, 15), flag='*', payee=None, narration='EXERC OPC VENDA SUZBQ497', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Necton', units=300 SUZBQ497, cost=Cost(number=Decimal('1.71'), currency='BRL', date=datetime.date(2026, 4, 16), label=None), price=6.93 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 310, 'category': <Cat.ASSET: 1>}), Posting(account='Assets:Investimentos:Variável:Necton', units=300 SUZB3, cost=Cost(number=Decimal('41.70'), currency='BRL', date=datetime.date(2026, 5, 15), label='tax-cost: 48.63 BRL'), price=41.70 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 311, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=3.55 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 312, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=4.36 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 313, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:IRPF', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 314, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.37 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 315, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável:Opções', units=1566.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 316, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Variável:Necton              300 SUZBQ497 {1.71 BRL, 2026-04-16} @ 6.9300000000 BRL
+    category: Cat.ASSET
+  Assets:Investimentos:Variável:Necton              300 SUZB3 {41.70 BRL, 2026-05-15, "tax-cost: 48.63 BRL"} @ 41.7000000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem       3.55 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros           4.36 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:IRPF             0.00 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:ISS              0.37 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável:Opções          1566.00 BRL
+    category: Cat.INCOME
+
+
+2026-05-15 * "EXERC OPC VENDA SUZBQ497"
+  institution: "necton"
+  no_nota: "3199974"
+  data_liquidacao: "2026-05-19"
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:Necton:Liquidação                    -14597.28 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='SUZBQ497', date=datetime.date(2026, 5, 15), amount=-14597.28 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 305, 'institution': 'necton', 'no_nota': '3199974', 'data_liquidacao': '2026-05-19', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2026, 5, 15), flag='*', payee=None, narration='EXERC OPC VENDA SUZBQ497', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Necton:Liquidação', units=-14597.28 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 309, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='SUZBQ497', date=datetime.date(2026, 5, 15), amount=-14597.28 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 305, 'institution': 'necton', 'no_nota': '3199974', 'data_liquidacao': '2026-05-19', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2026, 5, 15), flag='*', payee=None, narration='EXERC OPC VENDA SUZBQ497', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Necton', units=300 SUZBQ497, cost=Cost(number=Decimal('1.71'), currency='BRL', date=datetime.date(2026, 4, 16), label=None), price=6.93 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 310, 'category': <Cat.ASSET: 1>}), Posting(account='Assets:Investimentos:Variável:Necton', units=300 SUZB3, cost=Cost(number=Decimal('41.70'), currency='BRL', date=datetime.date(2026, 5, 15), label='tax-cost: 48.63 BRL'), price=41.70 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 311, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=3.55 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 312, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=4.36 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 313, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:IRPF', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 314, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.37 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 315, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável:Opções', units=1566.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 316, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Variável:Necton              300 SUZBQ497 {1.71 BRL, 2026-04-16} @ 6.9300000000 BRL
+    category: Cat.ASSET
+  Assets:Investimentos:Variável:Necton              300 SUZB3 {41.70 BRL, 2026-05-15, "tax-cost: 48.63 BRL"} @ 41.7000000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem       3.55 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros           4.36 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:IRPF             0.00 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:ISS              0.37 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável:Opções          1566.00 BRL
+    category: Cat.INCOME
+
+
+2026-05-15 * "Venda de LFTB11"
+  institution: "necton"
+  no_nota: "31999975"
+  data_liquidacao: "2026-05-18"
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:Necton:Liquidação                    4975.38 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='LFTB11', date=datetime.date(2026, 5, 15), amount=4975.38 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 318, 'institution': 'necton', 'no_nota': '31999975', 'data_liquidacao': '2026-05-18', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2026, 5, 15), flag='*', payee=None, narration='Venda de LFTB11', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Necton:Liquidação', units=4975.38 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 322, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='LFTB11', date=datetime.date(2026, 5, 15), amount=4975.38 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 318, 'institution': 'necton', 'no_nota': '31999975', 'data_liquidacao': '2026-05-18', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2026, 5, 15), flag='*', payee=None, narration='Venda de LFTB11', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Necton', units=-25 LFTB11, cost=Cost(number=Decimal('118.7424'), currency='BRL', date=datetime.date(2026, 3, 10), label=None), price=121.44 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 323, 'category': <Cat.ASSET: 1>}), Posting(account='Assets:Investimentos:Variável:Necton', units=-16 LFTB11, cost=Cost(number=Decimal('119.17'), currency='BRL', date=datetime.date(2026, 3, 23), label=None), price=121.44 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 323, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=1.99 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 324, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=1.47 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 325, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:IRPF', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 326, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.20 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 327, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável:ETF', units=-103.76 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 328, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Variável:Necton            -25 LFTB11 {118.74 BRL, 2026-03-10} @ 121.4400000000 BRL
+    category: Cat.ASSET
+  Assets:Investimentos:Variável:Necton            -16 LFTB11 {119.17 BRL, 2026-03-23} @ 121.4400000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem     1.99 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros         1.47 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:IRPF           0.00 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:ISS            0.20 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável:ETF           -103.76 BRL
+    category: Cat.INCOME
+
+

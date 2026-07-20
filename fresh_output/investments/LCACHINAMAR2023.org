@@ -1,0 +1,42 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Investimentos:Renda-fixa:Pós:Xp
+Balance: ()
+** Category map
+
+
+{'Assets:Investimentos:Renda-fixa:Pós:Xp': <Cat.ASSET: 1>,
+ 'Assets:Xp:Cc-inv': <Cat.CASH: 2>}
+
+
+
+** Transactions
+
+2022-11-25 * "COMPRA 22C00196169 | LCA China Construction Bank - MAR/2023"
+  signature: "ASSET_CASH"
+  Assets:Xp:Cc-inv                        -5462.64 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='LCACHINAMAR2023', date=datetime.date(2022, 11, 25), amount=-5462.64 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 62, '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2022, 11, 25), flag='*', payee=None, narration='COMPRA 22C00196169 | LCA China Construction Bank - MAR/2023', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Xp:Cc-inv', units=-5462.64 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 63, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='LCACHINAMAR2023', date=datetime.date(2022, 11, 25), amount=-5462.64 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 62, '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2022, 11, 25), flag='*', payee=None, narration='COMPRA 22C00196169 | LCA China Construction Bank - MAR/2023', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Renda-fixa:Pós:Xp', units=1 LCACHINAMAR2023, cost=None, price=5462.64 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 64, 'category': <Cat.ASSET: 1>})]))
+  Assets:Investimentos:Renda-fixa:Pós:Xp         1 LCACHINAMAR2023 @ 5462.6400000000 BRL
+    category: Cat.ASSET
+
+2023-03-08 * "RESGATE LCA 22C00196169"
+  signature: "ASSET_CASH"
+  Assets:Xp:Cc-inv                        5632.63 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='LCACHINAMAR2023', date=datetime.date(2023, 3, 8), amount=5632.63 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 106, '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2023, 3, 8), flag='*', payee=None, narration='RESGATE LCA 22C00196169', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Xp:Cc-inv', units=5632.63 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 107, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='LCACHINAMAR2023', date=datetime.date(2023, 3, 8), amount=5632.63 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 106, '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2023, 3, 8), flag='*', payee=None, narration='RESGATE LCA 22C00196169', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Renda-fixa:Pós:Xp', units=-1 LCACHINAMAR2023, cost=None, price=5632.63 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 109, 'category': <Cat.ASSET: 1>})]))
+  Assets:Investimentos:Renda-fixa:Pós:Xp       -1 LCACHINAMAR2023 @ 5632.6300000000 BRL
+    category: Cat.ASSET
+
+
+
+
+** Cash flows
+
+         date   amount currency  is_dividend source investment                                                  transaction
+0  2022-11-25 -5462.64      BRL        False   cash       None  COMPRA 22C00196169 | LCA China Construction Bank - MAR/2023
+1  2023-03-08  5632.63      BRL        False   cash       None                                      RESGATE LCA 22C00196169
+
+
+

@@ -1,0 +1,6 @@
+* by_underlying/I
+** Cash Flows
+
+         date   amount currency  is_dividend source                                investment            transaction
+0  2026-02-27 -1602.04      BRL        False   cash                                       NaN  Compra de IT NOW IB5M
+1  2026-07-19  1576.38      BRL        False  close  Assets:Investimentos:Variável:Cm-capital                       

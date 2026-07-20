@@ -1,0 +1,43 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Direitos-creditórios
+Balance: (620.90 DIRFALENCIAFTXPOS)
+** Category map
+
+
+{'Assets:Bitgo': None,
+ 'Assets:Direitos-creditórios': <Cat.ASSET: 1>,
+ 'Assets:Ftx': None}
+
+
+
+** Transactions
+
+2022-11-11 * "falência da FTX"
+  signature: "ASSET_OTHER"
+  Assets:Ftx                   -3500.00 USD
+    category: Cat.OTHER
+  Assets:Direitos-creditórios   2879.10 DIRFALENCIAFTX {1.00 USD, 2022-11-11}
+    category: Cat.ASSET
+  Assets:Direitos-creditórios    620.90 DIRFALENCIAFTXPOS {1.00 USD, 2022-11-11}
+    category: Cat.ASSET
+
+2026-03-15 * "Pagamento da massa falida da FTX"
+  signature: "ASSET_OTHER"
+  Assets:Bitgo                  2879.10 USD
+    category: Cat.OTHER
+  Assets:Direitos-creditórios  -2879.10 DIRFALENCIAFTX {1.00 USD, 2022-11-11}
+    category: Cat.ASSET
+
+
+
+
+** Cash flows
+
+Empty DataFrame
+Columns: [date, amount, currency, is_dividend, source, investment, transaction]
+Index: []
+
+
+

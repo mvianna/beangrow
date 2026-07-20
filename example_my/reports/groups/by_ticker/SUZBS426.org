@@ -1,0 +1,6 @@
+* by_ticker/SUZBS426
+** Cash Flows
+
+         date  amount currency  is_dividend source                            investment           transaction
+0  2026-05-08  235.48      BRL        False   cash                                   NaN  Venda de SUZBS426 ON
+1  2026-07-11 -240.00      BRL        False  close  Assets:Investimentos:Variável:Necton                      

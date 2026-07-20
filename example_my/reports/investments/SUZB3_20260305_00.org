@@ -1,0 +1,55 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Investimentos:Variável:Necton
+Balance: (300 SUZB3)
+** Category map
+
+
+{'Assets:Investimentos:Variável:Necton': <Cat.ASSET: 1>,
+ 'Assets:Necton:Liquidação': <Cat.CASH: 2>,
+ 'Expenses:Investimentos:Variável:Corretagem': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:IRPF': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:ISS': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:Outros': <Cat.EXPENSES: 4>,
+ 'Income:Investimentos:Variável:Opções': <Cat.INCOME: 5>}
+
+
+
+** Transactions
+
+2026-05-15 * "EXERC OPC VENDA SUZBQ497"
+  institution: "necton"
+  no_nota: "3199974"
+  data_liquidacao: "2026-05-19"
+  signature: "ASSET_CASH_EXPENSES_INCOME_OTHERASSET"
+  Assets:Necton:Liquidação                    -14597.28 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='SUZB3_20260305_00', date=datetime.date(2026, 5, 15), amount=-14597.28 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 305, 'institution': 'necton', 'no_nota': '3199974', 'data_liquidacao': '2026-05-19', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHERASSET'}, date=datetime.date(2026, 5, 15), flag='*', payee=None, narration='EXERC OPC VENDA SUZBQ497', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Necton:Liquidação', units=-14597.28 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 309, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='SUZB3_20260305_00', date=datetime.date(2026, 5, 15), amount=-14597.28 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 305, 'institution': 'necton', 'no_nota': '3199974', 'data_liquidacao': '2026-05-19', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHERASSET'}, date=datetime.date(2026, 5, 15), flag='*', payee=None, narration='EXERC OPC VENDA SUZBQ497', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Necton', units=300 SUZBQ497, cost=Cost(number=Decimal('1.71'), currency='BRL', date=datetime.date(2026, 4, 16), label=None), price=6.93 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 310, 'category': <Cat.OTHERASSET: 7>, 'flow': CashFlow(id='SUZB3_20260305_00', date=datetime.date(2026, 5, 15), amount=513.00 BRL, is_dividend=False, source='other', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 305, 'institution': 'necton', 'no_nota': '3199974', 'data_liquidacao': '2026-05-19', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHERASSET'}, date=datetime.date(2026, 5, 15), flag='*', payee=None, narration='EXERC OPC VENDA SUZBQ497', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Necton', units=300 SUZB3, cost=Cost(number=Decimal('41.70'), currency='BRL', date=datetime.date(2026, 5, 15), label='tax-cost: 48.63 BRL'), price=41.70 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 311, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=3.55 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 312, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=4.36 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 313, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:IRPF', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 314, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.37 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 315, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável:Opções', units=1566.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 316, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Variável:Necton              300 SUZBQ497 {1.71 BRL, 2026-04-16} @ 6.9300000000 BRL
+    category: Cat.OTHERASSET
+    flow: CashFlow(id='SUZB3_20260305_00', date=datetime.date(2026, 5, 15), amount=513.00 BRL, is_dividend=False, source='other', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 305, 'institution': 'necton', 'no_nota': '3199974', 'data_liquidacao': '2026-05-19', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHERASSET'}, date=datetime.date(2026, 5, 15), flag='*', payee=None, narration='EXERC OPC VENDA SUZBQ497', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Necton:Liquidação', units=-14597.28 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 309, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='SUZB3_20260305_00', date=datetime.date(2026, 5, 15), amount=-14597.28 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 305, 'institution': 'necton', 'no_nota': '3199974', 'data_liquidacao': '2026-05-19', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHERASSET'}, date=datetime.date(2026, 5, 15), flag='*', payee=None, narration='EXERC OPC VENDA SUZBQ497', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Necton', units=300 SUZBQ497, cost=Cost(number=Decimal('1.71'), currency='BRL', date=datetime.date(2026, 4, 16), label=None), price=6.93 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 310, 'category': <Cat.OTHERASSET: 7>, 'flow': CashFlow(id='SUZB3_20260305_00', date=datetime.date(2026, 5, 15), amount=513.00 BRL, is_dividend=False, source='other', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 305, 'institution': 'necton', 'no_nota': '3199974', 'data_liquidacao': '2026-05-19', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME_OTHERASSET'}, date=datetime.date(2026, 5, 15), flag='*', payee=None, narration='EXERC OPC VENDA SUZBQ497', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Necton', units=300 SUZB3, cost=Cost(number=Decimal('41.70'), currency='BRL', date=datetime.date(2026, 5, 15), label='tax-cost: 48.63 BRL'), price=41.70 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 311, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=3.55 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 312, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=4.36 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 313, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:IRPF', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 314, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.37 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 315, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Variável:Opções', units=1566.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 316, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Variável:Necton              300 SUZB3 {41.70 BRL, 2026-05-15, "tax-cost: 48.63 BRL"} @ 41.7000000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem       3.55 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros           4.36 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:IRPF             0.00 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:ISS              0.37 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável:Opções          1566.00 BRL
+    category: Cat.INCOME
+
+
+
+
+** Cash flows
+
+         date    amount currency  is_dividend source investment               transaction
+0  2026-05-15 -14597.28      BRL        False   cash       None  EXERC OPC VENDA SUZBQ497
+1  2026-05-15    513.00      BRL        False  other       None  EXERC OPC VENDA SUZBQ497
+
+
+

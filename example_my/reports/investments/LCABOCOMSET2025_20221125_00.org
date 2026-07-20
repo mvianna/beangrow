@@ -1,0 +1,45 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Investimentos:Renda-fixa:Pós:Xp
+Balance: ()
+** Category map
+
+
+{'Assets:Investimentos:Renda-fixa:Pós:Xp': <Cat.ASSET: 1>,
+ 'Assets:Xp:Cc-inv': <Cat.CASH: 2>,
+ 'Income:Investimentos:Renda-fixa:Pós': <Cat.INCOME: 5>}
+
+
+
+** Transactions
+
+2025-01-09 * "COMPRA 24I02532519 | LCA BANCO BOCOM BBM SA - SET/2025"
+  signature: "ASSET_CASH"
+  Assets:Xp:Cc-inv                        -19535.11 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='LCABOCOMSET2025_20221125_00', date=datetime.date(2025, 1, 9), amount=-19535.11 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 141, '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2025, 1, 9), flag='*', payee=None, narration='COMPRA 24I02532519 | LCA BANCO BOCOM BBM SA - SET/2025', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Xp:Cc-inv', units=-19535.11 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 142, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='LCABOCOMSET2025_20221125_00', date=datetime.date(2025, 1, 9), amount=-19535.11 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 141, '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2025, 1, 9), flag='*', payee=None, narration='COMPRA 24I02532519 | LCA BANCO BOCOM BBM SA - SET/2025', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Renda-fixa:Pós:Xp', units=1 LCABOCOMSET2025, cost=Cost(number=Decimal('19535.11'), currency='BRL', date=datetime.date(2025, 1, 9), label=None), price=19535.11 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 143, 'category': <Cat.ASSET: 1>})]))
+  Assets:Investimentos:Renda-fixa:Pós:Xp          1 LCABOCOMSET2025 {19535.11 BRL, 2025-01-09} @ 19535.1100000000 BRL
+    category: Cat.ASSET
+
+2025-09-30 * "Vencimento 24I02532519 | LCA BANCO BOCOM BBM SA - SET/2025"
+  signature: "ASSET_CASH_INCOME"
+  Assets:Xp:Cc-inv                        21171.00 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='LCABOCOMSET2025_20221125_00', date=datetime.date(2025, 9, 30), amount=21171 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 153, '__tolerances__': {}, 'signature': 'ASSET_CASH_INCOME'}, date=datetime.date(2025, 9, 30), flag='*', payee=None, narration='Vencimento 24I02532519 | LCA BANCO BOCOM BBM SA - SET/2025', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Xp:Cc-inv', units=21171 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 154, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='LCABOCOMSET2025_20221125_00', date=datetime.date(2025, 9, 30), amount=21171 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 153, '__tolerances__': {}, 'signature': 'ASSET_CASH_INCOME'}, date=datetime.date(2025, 9, 30), flag='*', payee=None, narration='Vencimento 24I02532519 | LCA BANCO BOCOM BBM SA - SET/2025', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Income:Investimentos:Renda-fixa:Pós', units=0.63 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 155, '__automatic__': True, 'category': <Cat.INCOME: 5>}), Posting(account='Assets:Investimentos:Renda-fixa:Pós:Xp', units=-1 LCABOCOMSET2025, cost=None, price=21171.63 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 156, 'category': <Cat.ASSET: 1>})]))
+  Income:Investimentos:Renda-fixa:Pós         0.63 BRL
+    category: Cat.INCOME
+  Assets:Investimentos:Renda-fixa:Pós:Xp        -1 LCABOCOMSET2025 @ 21171.6300000000 BRL
+    category: Cat.ASSET
+
+
+
+
+** Cash flows
+
+         date    amount currency  is_dividend source investment                                                 transaction
+0  2025-01-09 -19535.11      BRL        False   cash       None      COMPRA 24I02532519 | LCA BANCO BOCOM BBM SA - SET/2025
+1  2025-09-30  21171.00      BRL        False   cash       None  Vencimento 24I02532519 | LCA BANCO BOCOM BBM SA - SET/2025
+
+
+

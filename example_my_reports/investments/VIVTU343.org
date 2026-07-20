@@ -1,0 +1,49 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Investimentos:Variável:Necton
+Balance: (-200 VIVTU343)
+** Category map
+
+
+{'Assets:Investimentos:Variável:IRPF-prévio': None,
+ 'Assets:Investimentos:Variável:Necton': <Cat.ASSET: 1>,
+ 'Assets:Necton:Liquidação': <Cat.CASH: 2>,
+ 'Expenses:Investimentos:Variável:Corretagem': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:ISS': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:Outros': <Cat.EXPENSES: 4>}
+
+
+
+** Transactions
+
+2026-06-24 * "Venda de VIVTU343 ON"
+  institution: "necton"
+  no_nota: "32737636"
+  data_liquidacao: "2026-06-25"
+  operacao: "Combo de alta VIVT OTM"
+  signature: "ASSET_CASH_EXPENSES_OTHER"
+  Assets:Necton:Liquidação                    158.32 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='VIVTU343', date=datetime.date(2026, 6, 24), amount=158.32 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 14, 'institution': 'necton', 'no_nota': '32737636', 'data_liquidacao': '2026-06-25', 'operacao': 'Combo de alta VIVT OTM', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 6, 24), flag='*', payee=None, narration='Venda de VIVTU343 ON', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Necton:Liquidação', units=158.32 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 19, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='VIVTU343', date=datetime.date(2026, 6, 24), amount=158.32 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 14, 'institution': 'necton', 'no_nota': '32737636', 'data_liquidacao': '2026-06-25', 'operacao': 'Combo de alta VIVT OTM', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 6, 24), flag='*', payee=None, narration='Venda de VIVTU343 ON', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Necton', units=-200 VIVTU343, cost=Cost(number=Decimal('0.8'), currency='BRL', date=datetime.date(2026, 6, 24), label=None), price=0.8 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 20, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=1.33 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 21, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=0.21 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 22, 'category': <Cat.EXPENSES: 4>}), Posting(account='Assets:Investimentos:Variável:IRPF-prévio', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 23, 'category': <Cat.OTHER: 6>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.14 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 24, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:Investimentos:Variável:Necton          -200 VIVTU343 {0.80 BRL, 2026-06-24} @ 0.8000000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem    1.33 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros        0.21 BRL
+    category: Cat.EXPENSES
+  Assets:Investimentos:Variável:IRPF-prévio     0.00 BRL
+    category: Cat.OTHER
+  Expenses:Investimentos:Variável:ISS           0.14 BRL
+    category: Cat.EXPENSES
+
+
+
+
+** Cash flows
+
+         date  amount currency  is_dividend source investment           transaction
+0  2026-06-24  158.32      BRL        False   cash       None  Venda de VIVTU343 ON
+
+
+

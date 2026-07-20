@@ -1,0 +1,49 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Investimentos:Variável:Necton
+Balance: (-200 BBASF218)
+** Category map
+
+
+{'Assets:Investimentos:Variável:Necton': <Cat.ASSET: 1>,
+ 'Assets:Investimentos:Variável:Swing:IRPF-prévio': None,
+ 'Assets:Necton:Liquidação': <Cat.CASH: 2>,
+ 'Expenses:Investimentos:Variável:Corretagem': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:ISS': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:Outros': <Cat.EXPENSES: 4>}
+
+
+
+** Transactions
+
+2026-05-22 * "Venda de BBASF218 ON"
+  institution: "necton"
+  no_nota: "32134656"
+  data_liquidacao: "2026-05-25"
+  trade: "Collar BBAS"
+  signature: "ASSET_CASH_EXPENSES_OTHER"
+  Assets:Necton:Liquidação                         70.60 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='BBASF218_20260305_00', date=datetime.date(2026, 5, 22), amount=70.60 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 218, 'institution': 'necton', 'no_nota': '32134656', 'data_liquidacao': '2026-05-25', 'trade': 'Collar BBAS', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 5, 22), flag='*', payee=None, narration='Venda de BBASF218 ON', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Necton:Liquidação', units=70.60 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 223, '__automatic__': True, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='BBASF218_20260305_00', date=datetime.date(2026, 5, 22), amount=70.60 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 218, 'institution': 'necton', 'no_nota': '32134656', 'data_liquidacao': '2026-05-25', 'trade': 'Collar BBAS', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 5, 22), flag='*', payee=None, narration='Venda de BBASF218 ON', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Necton', units=-200 BBASF218, cost=Cost(number=Decimal('0.37'), currency='BRL', date=datetime.date(2026, 5, 22), label=None), price=0.37 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 224, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=3.01 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 225, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=0.08 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 226, 'category': <Cat.EXPENSES: 4>}), Posting(account='Assets:Investimentos:Variável:Swing:IRPF-prévio', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 227, 'category': <Cat.OTHER: 6>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.31 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 228, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:Investimentos:Variável:Necton              -200 BBASF218 {0.37 BRL, 2026-05-22} @ 0.3700000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem        3.01 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros            0.08 BRL
+    category: Cat.EXPENSES
+  Assets:Investimentos:Variável:Swing:IRPF-prévio   0.00 BRL
+    category: Cat.OTHER
+  Expenses:Investimentos:Variável:ISS               0.31 BRL
+    category: Cat.EXPENSES
+
+
+
+
+** Cash flows
+
+         date  amount currency  is_dividend source investment           transaction
+0  2026-05-22    70.6      BRL        False   cash       None  Venda de BBASF218 ON
+
+
+

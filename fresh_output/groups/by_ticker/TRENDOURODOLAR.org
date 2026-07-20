@@ -1,0 +1,7 @@
+* by_ticker/TRENDOURODOLAR
+** Cash Flows
+
+         date       amount currency  is_dividend source                               investment                                                                      transaction
+0  2020-02-20 -2000.000000      BRL        False   cash                                     None  TED TER BCO 017 AGE 0001 CTA 3979 9 - TED APLICAÇÃO FUNDOS Trend Ouro Dólar FIM
+1  2022-11-28 -2000.000000      BRL        False   cash                                     None      TED TER BCO 17 AGE 1 CTA 3979 9 - TED APLICAÇÃO FUNDOS Trend Ouro Dólar FIM
+2  2026-07-11  4452.564578      BRL        False  close  Assets:Investimentos:Variável:Fundos:Xp                                                                                 

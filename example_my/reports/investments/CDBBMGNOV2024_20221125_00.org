@@ -1,0 +1,73 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Investimentos:Renda-fixa:Pós:Xp
+Balance: ()
+** Category map
+
+
+{'Assets:Investimentos:Renda-fixa:Pós:Xp': <Cat.ASSET: 1>,
+ 'Assets:Xp:Cc-inv': <Cat.CASH: 2>,
+ 'Expenses:Investimentos:IR': <Cat.EXPENSES: 4>,
+ 'Income:Investimentos:Renda-fixa:Pós': <Cat.INCOME: 5>}
+
+
+
+** Transactions
+
+2022-11-25 * "COMPRA CDB422AJWEU | CDB BMG - NOV/2024"
+  signature: "ASSET_CASH"
+  Assets:Xp:Cc-inv                        -9999.91 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='CDBBMGNOV2024_20221125_00', date=datetime.date(2022, 11, 25), amount=-9999.91 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 70, '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2022, 11, 25), flag='*', payee=None, narration='COMPRA CDB422AJWEU | CDB BMG - NOV/2024', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Xp:Cc-inv', units=-9999.91 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 71, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='CDBBMGNOV2024_20221125_00', date=datetime.date(2022, 11, 25), amount=-9999.91 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 70, '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2022, 11, 25), flag='*', payee=None, narration='COMPRA CDB422AJWEU | CDB BMG - NOV/2024', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Renda-fixa:Pós:Xp', units=1 CDBBMGNOV2024, cost=Cost(number=Decimal('9999.91'), currency='BRL', date=datetime.date(2022, 11, 25), label=None), price=9999.91 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 72, 'category': <Cat.ASSET: 1>})]))
+  Assets:Investimentos:Renda-fixa:Pós:Xp      1.00 CDBBMGNOV2024 {9999.91 BRL, 2022-11-25} @ 9999.9100000000 BRL
+    category: Cat.ASSET
+
+2022-11-25 * "COMPRA CDB422HCXRD | CDB BMG - NOV/2024" ^resgate-cdb-2024-11-22
+  signature: "ASSET_CASH"
+  Assets:Xp:Cc-inv                        -4499.93 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='CDBBMGNOV2024_20221125_00', date=datetime.date(2022, 11, 25), amount=-4499.93 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 74, '__tolerances__': {'BRL': Decimal('0.005'), 'CDBBMGNOV2024': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2022, 11, 25), flag='*', payee=None, narration='COMPRA CDB422HCXRD | CDB BMG - NOV/2024', tags=frozenset(), links=frozenset({'resgate-cdb-2024-11-22'}), postings=[Posting(account='Assets:Xp:Cc-inv', units=-4499.93 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 75, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='CDBBMGNOV2024_20221125_00', date=datetime.date(2022, 11, 25), amount=-4499.93 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 74, '__tolerances__': {'BRL': Decimal('0.005'), 'CDBBMGNOV2024': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2022, 11, 25), flag='*', payee=None, narration='COMPRA CDB422HCXRD | CDB BMG - NOV/2024', tags=frozenset(), links=frozenset({'resgate-cdb-2024-11-22'}), postings=[...]))}), Posting(account='Assets:Investimentos:Renda-fixa:Pós:Xp', units=4499.93 CDBBMGNOV2024, cost=Cost(number=Decimal('1'), currency='BRL', date=datetime.date(2022, 11, 25), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 76, 'category': <Cat.ASSET: 1>})]))
+  Assets:Investimentos:Renda-fixa:Pós:Xp   4499.93 CDBBMGNOV2024 {1.00 BRL, 2022-11-25}
+    category: Cat.ASSET
+
+2024-11-04 ! "RESGATE CDB FLU CDB422AJWEU"
+  signature: "ASSET_CASH"
+  Assets:Xp:Cc-inv                        12544.25 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='CDBBMGNOV2024_20221125_00', date=datetime.date(2024, 11, 4), amount=12544.25 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 111, '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2024, 11, 4), flag='!', payee=None, narration='RESGATE CDB FLU CDB422AJWEU', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Xp:Cc-inv', units=12544.25 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 112, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='CDBBMGNOV2024_20221125_00', date=datetime.date(2024, 11, 4), amount=12544.25 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 111, '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2024, 11, 4), flag='!', payee=None, narration='RESGATE CDB FLU CDB422AJWEU', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Renda-fixa:Pós:Xp', units=-1 CDBBMGNOV2024, cost=None, price=12544.25 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 114, 'category': <Cat.ASSET: 1>})]))
+  Assets:Investimentos:Renda-fixa:Pós:Xp     -1.00 CDBBMGNOV2024 @ 12544.2500000000 BRL
+    category: Cat.ASSET
+
+2024-11-22 * "RESGATE CDB FLU CDB422HCXRD" ^resgate-cdb-2024-11-22
+  signature: "ASSET_CASH_INCOME"
+  Assets:Xp:Cc-inv                         5673.62 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='CDBBMGNOV2024_20221125_00', date=datetime.date(2024, 11, 22), amount=5673.62 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 128, '__tolerances__': {'BRL': Decimal('0.005'), 'CDBBMGNOV2024': Decimal('0.005')}, 'signature': 'ASSET_CASH_INCOME'}, date=datetime.date(2024, 11, 22), flag='*', payee=None, narration='RESGATE CDB FLU CDB422HCXRD', tags=frozenset(), links=frozenset({'resgate-cdb-2024-11-22'}), postings=[Posting(account='Assets:Xp:Cc-inv', units=5673.62 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 129, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='CDBBMGNOV2024_20221125_00', date=datetime.date(2024, 11, 22), amount=5673.62 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 128, '__tolerances__': {'BRL': Decimal('0.005'), 'CDBBMGNOV2024': Decimal('0.005')}, 'signature': 'ASSET_CASH_INCOME'}, date=datetime.date(2024, 11, 22), flag='*', payee=None, narration='RESGATE CDB FLU CDB422HCXRD', tags=frozenset(), links=frozenset({'resgate-cdb-2024-11-22'}), postings=[...]))}), Posting(account='Income:Investimentos:Renda-fixa:Pós', units=-1173.69 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 130, '__automatic__': True, 'category': <Cat.INCOME: 5>}), Posting(account='Assets:Investimentos:Renda-fixa:Pós:Xp', units=-4499.93 CDBBMGNOV2024, cost=Cost(number=Decimal('1'), currency='BRL', date=datetime.date(2022, 11, 25), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 131, 'category': <Cat.ASSET: 1>})]))
+  Income:Investimentos:Renda-fixa:Pós     -1173.69 BRL
+    category: Cat.INCOME
+  Assets:Investimentos:Renda-fixa:Pós:Xp  -4499.93 CDBBMGNOV2024 {1.00 BRL, 2022-11-25}
+    category: Cat.ASSET
+
+2024-11-22 * "IR - RESGATE CDB FLU CDB422HCXRD" ^resgate-cdb-2024-11-22
+  signature: "CASH_EXPENSES"
+  Assets:Xp:Cc-inv           -176.05 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='CDBBMGNOV2024_20221125_00', date=datetime.date(2024, 11, 22), amount=-176.05 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 124, '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'CASH_EXPENSES'}, date=datetime.date(2024, 11, 22), flag='*', payee=None, narration='IR - RESGATE CDB FLU CDB422HCXRD', tags=frozenset(), links=frozenset({'resgate-cdb-2024-11-22'}), postings=[Posting(account='Assets:Xp:Cc-inv', units=-176.05 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 125, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='CDBBMGNOV2024_20221125_00', date=datetime.date(2024, 11, 22), amount=-176.05 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 124, '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'CASH_EXPENSES'}, date=datetime.date(2024, 11, 22), flag='*', payee=None, narration='IR - RESGATE CDB FLU CDB422HCXRD', tags=frozenset(), links=frozenset({'resgate-cdb-2024-11-22'}), postings=[...]))}), Posting(account='Expenses:Investimentos:IR', units=176.05 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 126, 'category': <Cat.EXPENSES: 4>})]))
+  Expenses:Investimentos:IR   176.05 BRL
+    category: Cat.EXPENSES
+
+
+
+
+** Cash flows
+
+         date    amount currency  is_dividend source investment                              transaction
+0  2022-11-25  -9999.91      BRL        False   cash       None  COMPRA CDB422AJWEU | CDB BMG - NOV/2024
+1  2022-11-25  -4499.93      BRL        False   cash       None  COMPRA CDB422HCXRD | CDB BMG - NOV/2024
+2  2024-11-04  12544.25      BRL        False   cash       None              RESGATE CDB FLU CDB422AJWEU
+3  2024-11-22   5673.62      BRL        False   cash       None              RESGATE CDB FLU CDB422HCXRD
+4  2024-11-22   -176.05      BRL        False   cash       None         IR - RESGATE CDB FLU CDB422HCXRD
+
+
+

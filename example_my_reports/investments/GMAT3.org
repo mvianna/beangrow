@@ -1,0 +1,91 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Investimentos:Variável:Genial
+Balance: ()
+** Category map
+
+
+{'Assets:Genial:Carteira': None,
+ 'Assets:Investimentos:Variável:Genial': <Cat.ASSET: 1>,
+ 'Expenses:Investimentos:Variável:Corretagem': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:IRPF': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:ISS': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:Outros': <Cat.EXPENSES: 4>,
+ 'Income:Investimentos:Variável': <Cat.INCOME: 5>}
+
+
+
+** Transactions
+
+2026-02-18 * "Compra de GRUPO MATEUS ON NM"
+  institution: "genial"
+  no_nota: "728084"
+  data_liquidacao: "2026-02-20"
+  signature: "ASSET_EXPENSES_INCOME_OTHER"
+  Assets:Genial:Carteira                      -554.00 BRL
+    category: Cat.OTHER
+  Assets:Investimentos:Variável:Genial            100 GMAT3 {5.54 BRL, 2026-02-18} @ 5.5400000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem     2.99 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros         0.30 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:IRPF           0.00 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:ISS            0.15 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável                 -3.40 BRL
+    category: Cat.INCOME
+
+2026-02-18 * "Compra de GRUPO MATEUS ON NM"
+  institution: "genial"
+  no_nota: "728084"
+  data_liquidacao: "2026-02-20"
+  signature: "ASSET_EXPENSES_INCOME_OTHER"
+  Assets:Genial:Carteira                      -554.00 BRL
+    category: Cat.OTHER
+  Assets:Investimentos:Variável:Genial            100 GMAT3 {5.54 BRL, 2026-02-18} @ 5.5400000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem     2.99 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros         0.29 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:IRPF           0.00 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:ISS            0.14 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável                 -3.40 BRL
+    category: Cat.INCOME
+
+2026-02-19 * "Venda de GRUPO MATEUS ON"
+  institution: "genial"
+  no_nota: "732621"
+  data_liquidacao: "2026-02-23"
+  signature: "ASSET_EXPENSES_INCOME_OTHER"
+  Assets:Genial:Carteira                      1124.00 BRL
+    category: Cat.OTHER
+  Assets:Investimentos:Variável:Genial           -200 GMAT3 {5.54 BRL, 2026-02-18} @ 5.6200000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem    67.90 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros         0.44 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:IRPF           0.01 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:ISS            0.08 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Variável                -84.40 BRL
+    category: Cat.INCOME
+
+
+
+
+** Cash flows
+
+Empty DataFrame
+Columns: [date, amount, currency, is_dividend, source, investment, transaction]
+Index: []
+
+
+

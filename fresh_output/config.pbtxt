@@ -1,0 +1,1531 @@
+investments {
+  investment {
+    currency: "GMAT3"
+    asset_account: "Assets:Investimentos:Variável:Genial"
+    cash_accounts: "Assets:Genial:Cc-inv"
+    id: "GMAT3"
+  }
+  investment {
+    currency: "BSLV39"
+    asset_account: "Assets:Investimentos:Variável:Xp"
+    cash_accounts: "Assets:Xp:Cc-inv"
+    cash_accounts: "Assets:Xp:Liquidação"
+    id: "BSLV39"
+  }
+  investment {
+    currency: "CDBBVFEV2023"
+    asset_account: "Assets:Investimentos:Renda-fixa:Pós:Xp"
+    cash_accounts: "Assets:Xp:Cc-inv"
+    id: "CDBBVFEV2023"
+  }
+  investment {
+    currency: "LFTB11"
+    asset_account: "Assets:Investimentos:Renda-fixa:Fundos:Genial"
+    cash_accounts: "Assets:Cm-capital:Liquidação"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "LFTB11"
+  }
+  investment {
+    currency: "ROXOG140"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "ROXOG140"
+  }
+  investment {
+    currency: "DIRRF150"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "DIRRF150"
+  }
+  investment {
+    currency: "B3SA3"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    cash_accounts: "Assets:Toro:Cc-inv"
+    id: "B3SA3"
+  }
+  investment {
+    currency: "B3SA3"
+    asset_account: "Assets:Investimentos:Variável:Toro"
+    cash_accounts: "Assets:Necton:Liquidação"
+    cash_accounts: "Assets:Toro:Cc-inv"
+    id: "B3SA3"
+  }
+  investment {
+    currency: "CPLEU15"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "CPLEU15"
+  }
+  investment {
+    currency: "CDBAFINZJAN2026"
+    asset_account: "Assets:Investimentos:Renda-fixa:Pós:Xp"
+    cash_accounts: "Assets:Xp:Cc-inv"
+    id: "CDBAFINZJAN2026"
+  }
+  investment {
+    currency: "TESOUROSELIC2025"
+    asset_account: "Assets:Investimentos:Renda-fixa:Pós:Tesouro:Clear"
+    cash_accounts: "Assets:Clear:Cc-inv"
+    id: "TESOUROSELIC2025"
+  }
+  investment {
+    currency: "TESOUROSELIC2025"
+    asset_account: "Assets:Investimentos:Renda-fixa:Pós:Tesouro:Xp"
+    cash_accounts: "Assets:Clear:Cc-inv"
+    id: "TESOUROSELIC2025"
+  }
+  investment {
+    currency: "TESOUROPRE2025"
+    asset_account: "Assets:Investimentos:Renda-fixa:Pré:Tesouro:Xp"
+    cash_accounts: "Assets:Clear:Cc-inv"
+    cash_accounts: "Assets:Xp:Cc-inv"
+    id: "TESOUROPRE2025"
+  }
+  investment {
+    currency: "BBSES356"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "BBSES356"
+  }
+  investment {
+    currency: "TRENDOURODOLAR"
+    asset_account: "Assets:Investimentos:Variável:Fundos:Xp"
+    cash_accounts: "Assets:Xp:Cc-inv"
+    id: "TRENDOURODOLAR"
+  }
+  investment {
+    currency: "LWSAH450"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "LWSAH450"
+  }
+  investment {
+    currency: "LAPTOP_HP"
+    asset_account: "Assets:Bens"
+    id: "LAPTOP_HP"
+  }
+  investment {
+    currency: "ALPHABET"
+    asset_account: "Assets:Investimentos:Variável:Toro"
+    cash_accounts: "Assets:Toro:Cc-inv"
+    id: "ALPHABET"
+  }
+  investment {
+    currency: "BPACT530"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "BPACT530"
+  }
+  investment {
+    currency: "EUR"
+    asset_account: "Assets:Investimentos:Carteira-de-investimentos"
+    id: "EUR"
+  }
+  investment {
+    currency: "AURE3"
+    asset_account: "Assets:Investimentos:Variável:Cm-capital"
+    cash_accounts: "Assets:Cm-capital:Cc-inv"
+    cash_accounts: "Assets:Cm-capital:Liquidação"
+    id: "AURE3"
+  }
+  investment {
+    currency: "LCASICOOBJAN2027"
+    asset_account: "Assets:Investimentos:Renda-fixa:Pós:Xp"
+    cash_accounts: "Assets:Xp:Cc-inv"
+    id: "LCASICOOBJAN2027"
+  }
+  investment {
+    currency: "WEGE3"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "WEGE3"
+  }
+  investment {
+    currency: "LFTB11"
+    asset_account: "Assets:Investimentos:Variável:Cm-capital"
+    cash_accounts: "Assets:Cm-capital:Cc-inv"
+    cash_accounts: "Assets:Cm-capital:Liquidação"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "LFTB11"
+  }
+  investment {
+    currency: "CDBPOSTIMC6"
+    asset_account: "Assets:Investimentos:Renda-fixa:Pós:C6"
+    id: "CDBPOSTIMC6"
+  }
+  investment {
+    currency: "CDBSANTANDER"
+    asset_account: "Assets:Investimentos:Renda-fixa:Pós:Toro"
+    cash_accounts: "Assets:Toro:Cc-inv"
+    id: "CDBSANTANDER"
+  }
+  investment {
+    currency: "WEGEG449"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "WEGEG449"
+  }
+  investment {
+    currency: "IB5M11"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Cm-capital:Liquidação"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "IB5M11"
+  }
+  investment {
+    currency: "BBDC4"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "BBDC4"
+  }
+  investment {
+    currency: "OZ2D"
+    asset_account: "Assets:Bancos:Rico"
+    id: "OZ2D"
+  }
+  investment {
+    currency: "BRADESCOOURODOLAR"
+    asset_account: "Assets:Investimentos:Variável:Cm-capital"
+    cash_accounts: "Assets:Cm-capital:Cc-inv"
+    cash_accounts: "Assets:Cm-capital:Liquidação"
+    id: "BRADESCOOURODOLAR"
+  }
+  investment {
+    currency: "VIVTU343"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "VIVTU343"
+  }
+  investment {
+    currency: "SANBT292"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "SANBT292"
+  }
+  investment {
+    currency: "CHVX34"
+    asset_account: "Assets:Investimentos:Variável:Genial"
+    cash_accounts: "Assets:Genial:Cc-inv"
+    id: "CHVX34"
+  }
+  investment {
+    currency: "ROXOS125"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "ROXOS125"
+  }
+  investment {
+    currency: "ETIOS_2014"
+    asset_account: "Assets:Bens"
+    id: "ETIOS_2014"
+  }
+  investment {
+    currency: "GOLD11"
+    asset_account: "Assets:Investimentos:Variável:C6"
+    id: "GOLD11"
+  }
+  investment {
+    currency: "BPACH560"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "BPACH560"
+  }
+  investment {
+    currency: "TUPYI145"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "TUPYI145"
+  }
+  investment {
+    currency: "LCIPOSBTG"
+    asset_account: "Assets:Investimentos:Renda-fixa:Pós:Bs2"
+    cash_accounts: "Assets:Bs2:Cc-inv"
+    id: "LCIPOSBTG"
+  }
+  investment {
+    currency: "SUZBS426"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "SUZBS426"
+  }
+  investment {
+    currency: "BBASF218"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "BBASF218"
+  }
+  investment {
+    currency: "CDBPRETIMC6"
+    asset_account: "Assets:Investimentos:Renda-fixa:Pós:C6"
+    id: "CDBPRETIMC6"
+  }
+  investment {
+    currency: "SUZB3"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "SUZB3"
+  }
+  investment {
+    currency: "GGBRR200"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "GGBRR200"
+  }
+  investment {
+    currency: "BBDCR200"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "BBDCR200"
+  }
+  investment {
+    currency: "CYRES272"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "CYRES272"
+  }
+  investment {
+    currency: "SBSPJ289"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "SBSPJ289"
+  }
+  investment {
+    currency: "CDBBMGNOV2024"
+    asset_account: "Assets:Investimentos:Renda-fixa:Pós:Xp"
+    cash_accounts: "Assets:Xp:Cc-inv"
+    id: "CDBBMGNOV2024"
+  }
+  investment {
+    currency: "PETR4"
+    asset_account: "Assets:Investimentos:Variável:Toro"
+    cash_accounts: "Assets:Toro:Cc-inv"
+    id: "PETR4"
+  }
+  investment {
+    currency: "LFTB11"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Cm-capital:Liquidação"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "LFTB11"
+  }
+  investment {
+    currency: "SUZBQ497"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "SUZBQ497"
+  }
+  investment {
+    currency: "VIVTI361"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "VIVTI361"
+  }
+  investment {
+    currency: "WEGEF420"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "WEGEF420"
+  }
+  investment {
+    currency: "EUR"
+    asset_account: "Assets:Trading:Activtrades"
+    id: "EUR"
+  }
+  investment {
+    currency: "LAPTOP_DELL"
+    asset_account: "Assets:Bens"
+    id: "LAPTOP_DELL"
+  }
+  investment {
+    currency: "GOGL34"
+    asset_account: "Assets:Investimentos:Variável:Toro"
+    cash_accounts: "Assets:Toro:Cc-inv"
+    id: "GOGL34"
+  }
+  investment {
+    currency: "BBAS3"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "BBAS3"
+  }
+  investment {
+    currency: "BBASR201"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "BBASR201"
+  }
+  investment {
+    currency: "GLDX11"
+    asset_account: "Assets:Investimentos:Variável:Cm-capital"
+    cash_accounts: "Assets:Cm-capital:Cc-inv"
+    cash_accounts: "Assets:Cm-capital:Liquidação"
+    id: "GLDX11"
+  }
+  investment {
+    currency: "SAPRH434"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "SAPRH434"
+  }
+  investment {
+    currency: "WIZCD120"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "WIZCD120"
+  }
+  investment {
+    currency: "CDBXPFEV2023"
+    asset_account: "Assets:Investimentos:Renda-fixa:Pós:Xp"
+    cash_accounts: "Assets:Xp:Cc-inv"
+    id: "CDBXPFEV2023"
+  }
+  investment {
+    currency: "SBSPZ74"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "SBSPZ74"
+  }
+  investment {
+    currency: "CDBSEMEAR"
+    asset_account: "Assets:Investimentos:Renda-fixa:Pós:Toro"
+    cash_accounts: "Assets:Toro:Cc-inv"
+    id: "CDBSEMEAR"
+  }
+  investment {
+    currency: "KLBNV22"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "KLBNV22"
+  }
+  investment {
+    currency: "LCACHINAMAR2023"
+    asset_account: "Assets:Investimentos:Renda-fixa:Pós:Xp"
+    cash_accounts: "Assets:Xp:Cc-inv"
+    id: "LCACHINAMAR2023"
+  }
+  investment {
+    currency: "DIRFALENCIAFTXPOS"
+    asset_account: "Assets:Direitos-creditórios"
+    id: "DIRFALENCIAFTXPOS"
+  }
+  investment {
+    currency: "B5P211"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "B5P211"
+  }
+  investment {
+    currency: "BBDCF4"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "BBDCF4"
+  }
+  investment {
+    currency: "WEGES417"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "WEGES417"
+  }
+  investment {
+    currency: "SAPRT409"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "SAPRT409"
+  }
+  investment {
+    currency: "AAPL34"
+    asset_account: "Assets:Investimentos:Variável:Toro"
+    cash_accounts: "Assets:Toro:Cc-inv"
+    id: "AAPL34"
+  }
+  investment {
+    currency: "LCABOCOMSET2025"
+    asset_account: "Assets:Investimentos:Renda-fixa:Pós:Xp"
+    cash_accounts: "Assets:Xp:Cc-inv"
+    id: "LCABOCOMSET2025"
+  }
+  investment {
+    currency: "DIRFALENCIAFTX"
+    asset_account: "Assets:Direitos-creditórios"
+    id: "DIRFALENCIAFTX"
+  }
+  investment {
+    currency: "CDBPOSBS2"
+    asset_account: "Assets:Investimentos:Renda-fixa:Pós:Bs2"
+    cash_accounts: "Assets:Bs2:Cc-inv"
+    id: "CDBPOSBS2"
+  }
+  investment {
+    currency: "CMINI521"
+    asset_account: "Assets:Investimentos:Variável:Necton"
+    cash_accounts: "Assets:Necton:Cc-inv"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "CMINI521"
+  }
+  investment {
+    currency: "IB5M11"
+    asset_account: "Assets:Investimentos:Variável:Cm-capital"
+    cash_accounts: "Assets:Cm-capital:Cc-inv"
+    cash_accounts: "Assets:Cm-capital:Liquidação"
+    cash_accounts: "Assets:Necton:Liquidação"
+    id: "IB5M11"
+  }
+}
+groups {
+  group {
+    name: "by_ticker/GMAT3"
+    investment: "GMAT3"
+  }
+  group {
+    name: "by_ticker/BSLV39"
+    investment: "BSLV39"
+  }
+  group {
+    name: "by_ticker/CDBBVFEV2023"
+    investment: "CDBBVFEV2023"
+  }
+  group {
+    name: "by_ticker/LFTB11"
+    investment: "LFTB11"
+  }
+  group {
+    name: "by_ticker/ROXOG140"
+    investment: "ROXOG140"
+  }
+  group {
+    name: "by_ticker/DIRRF150"
+    investment: "DIRRF150"
+  }
+  group {
+    name: "by_ticker/B3SA3"
+    investment: "B3SA3"
+  }
+  group {
+    name: "by_ticker/B3SA3"
+    investment: "B3SA3"
+  }
+  group {
+    name: "by_ticker/CPLEU15"
+    investment: "CPLEU15"
+  }
+  group {
+    name: "by_ticker/CDBAFINZJAN2026"
+    investment: "CDBAFINZJAN2026"
+  }
+  group {
+    name: "by_ticker/TESOUROSELIC2025"
+    investment: "TESOUROSELIC2025"
+  }
+  group {
+    name: "by_ticker/TESOUROSELIC2025"
+    investment: "TESOUROSELIC2025"
+  }
+  group {
+    name: "by_ticker/TESOUROPRE2025"
+    investment: "TESOUROPRE2025"
+  }
+  group {
+    name: "by_ticker/BBSES356"
+    investment: "BBSES356"
+  }
+  group {
+    name: "by_ticker/TRENDOURODOLAR"
+    investment: "TRENDOURODOLAR"
+  }
+  group {
+    name: "by_ticker/LWSAH450"
+    investment: "LWSAH450"
+  }
+  group {
+    name: "by_ticker/LAPTOP_HP"
+    investment: "LAPTOP_HP"
+  }
+  group {
+    name: "by_ticker/ALPHABET"
+    investment: "ALPHABET"
+  }
+  group {
+    name: "by_ticker/BPACT530"
+    investment: "BPACT530"
+  }
+  group {
+    name: "by_ticker/EUR"
+    investment: "EUR"
+  }
+  group {
+    name: "by_ticker/AURE3"
+    investment: "AURE3"
+  }
+  group {
+    name: "by_ticker/LCASICOOBJAN2027"
+    investment: "LCASICOOBJAN2027"
+  }
+  group {
+    name: "by_ticker/WEGE3"
+    investment: "WEGE3"
+  }
+  group {
+    name: "by_ticker/LFTB11"
+    investment: "LFTB11"
+  }
+  group {
+    name: "by_ticker/CDBPOSTIMC6"
+    investment: "CDBPOSTIMC6"
+  }
+  group {
+    name: "by_ticker/CDBSANTANDER"
+    investment: "CDBSANTANDER"
+  }
+  group {
+    name: "by_ticker/WEGEG449"
+    investment: "WEGEG449"
+  }
+  group {
+    name: "by_ticker/IB5M11"
+    investment: "IB5M11"
+  }
+  group {
+    name: "by_ticker/BBDC4"
+    investment: "BBDC4"
+  }
+  group {
+    name: "by_ticker/OZ2D"
+    investment: "OZ2D"
+  }
+  group {
+    name: "by_ticker/BRADESCOOURODOLAR"
+    investment: "BRADESCOOURODOLAR"
+  }
+  group {
+    name: "by_ticker/VIVTU343"
+    investment: "VIVTU343"
+  }
+  group {
+    name: "by_ticker/SANBT292"
+    investment: "SANBT292"
+  }
+  group {
+    name: "by_ticker/CHVX34"
+    investment: "CHVX34"
+  }
+  group {
+    name: "by_ticker/ROXOS125"
+    investment: "ROXOS125"
+  }
+  group {
+    name: "by_ticker/ETIOS_2014"
+    investment: "ETIOS_2014"
+  }
+  group {
+    name: "by_ticker/GOLD11"
+    investment: "GOLD11"
+  }
+  group {
+    name: "by_ticker/BPACH560"
+    investment: "BPACH560"
+  }
+  group {
+    name: "by_ticker/TUPYI145"
+    investment: "TUPYI145"
+  }
+  group {
+    name: "by_ticker/LCIPOSBTG"
+    investment: "LCIPOSBTG"
+  }
+  group {
+    name: "by_ticker/SUZBS426"
+    investment: "SUZBS426"
+  }
+  group {
+    name: "by_ticker/BBASF218"
+    investment: "BBASF218"
+  }
+  group {
+    name: "by_ticker/CDBPRETIMC6"
+    investment: "CDBPRETIMC6"
+  }
+  group {
+    name: "by_ticker/SUZB3"
+    investment: "SUZB3"
+  }
+  group {
+    name: "by_ticker/GGBRR200"
+    investment: "GGBRR200"
+  }
+  group {
+    name: "by_ticker/BBDCR200"
+    investment: "BBDCR200"
+  }
+  group {
+    name: "by_ticker/CYRES272"
+    investment: "CYRES272"
+  }
+  group {
+    name: "by_ticker/SBSPJ289"
+    investment: "SBSPJ289"
+  }
+  group {
+    name: "by_ticker/CDBBMGNOV2024"
+    investment: "CDBBMGNOV2024"
+  }
+  group {
+    name: "by_ticker/PETR4"
+    investment: "PETR4"
+  }
+  group {
+    name: "by_ticker/LFTB11"
+    investment: "LFTB11"
+  }
+  group {
+    name: "by_ticker/SUZBQ497"
+    investment: "SUZBQ497"
+  }
+  group {
+    name: "by_ticker/VIVTI361"
+    investment: "VIVTI361"
+  }
+  group {
+    name: "by_ticker/WEGEF420"
+    investment: "WEGEF420"
+  }
+  group {
+    name: "by_ticker/EUR"
+    investment: "EUR"
+  }
+  group {
+    name: "by_ticker/LAPTOP_DELL"
+    investment: "LAPTOP_DELL"
+  }
+  group {
+    name: "by_ticker/GOGL34"
+    investment: "GOGL34"
+  }
+  group {
+    name: "by_ticker/BBAS3"
+    investment: "BBAS3"
+  }
+  group {
+    name: "by_ticker/BBASR201"
+    investment: "BBASR201"
+  }
+  group {
+    name: "by_ticker/GLDX11"
+    investment: "GLDX11"
+  }
+  group {
+    name: "by_ticker/SAPRH434"
+    investment: "SAPRH434"
+  }
+  group {
+    name: "by_ticker/WIZCD120"
+    investment: "WIZCD120"
+  }
+  group {
+    name: "by_ticker/CDBXPFEV2023"
+    investment: "CDBXPFEV2023"
+  }
+  group {
+    name: "by_ticker/SBSPZ74"
+    investment: "SBSPZ74"
+  }
+  group {
+    name: "by_ticker/CDBSEMEAR"
+    investment: "CDBSEMEAR"
+  }
+  group {
+    name: "by_ticker/KLBNV22"
+    investment: "KLBNV22"
+  }
+  group {
+    name: "by_ticker/LCACHINAMAR2023"
+    investment: "LCACHINAMAR2023"
+  }
+  group {
+    name: "by_ticker/DIRFALENCIAFTXPOS"
+    investment: "DIRFALENCIAFTXPOS"
+  }
+  group {
+    name: "by_ticker/B5P211"
+    investment: "B5P211"
+  }
+  group {
+    name: "by_ticker/BBDCF4"
+    investment: "BBDCF4"
+  }
+  group {
+    name: "by_ticker/WEGES417"
+    investment: "WEGES417"
+  }
+  group {
+    name: "by_ticker/SAPRT409"
+    investment: "SAPRT409"
+  }
+  group {
+    name: "by_ticker/AAPL34"
+    investment: "AAPL34"
+  }
+  group {
+    name: "by_ticker/LCABOCOMSET2025"
+    investment: "LCABOCOMSET2025"
+  }
+  group {
+    name: "by_ticker/DIRFALENCIAFTX"
+    investment: "DIRFALENCIAFTX"
+  }
+  group {
+    name: "by_ticker/CDBPOSBS2"
+    investment: "CDBPOSBS2"
+  }
+  group {
+    name: "by_ticker/CMINI521"
+    investment: "CMINI521"
+  }
+  group {
+    name: "by_ticker/IB5M11"
+    investment: "IB5M11"
+  }
+  group {
+    name: "by_underlying/GMAT"
+    investment: "GMAT3"
+  }
+  group {
+    name: "by_underlying/BSLV"
+    investment: "BSLV39"
+  }
+  group {
+    name: "by_underlying/CDBBVFEV"
+    investment: "CDBBVFEV2023"
+  }
+  group {
+    name: "by_underlying/LFTB"
+    investment: "LFTB11"
+  }
+  group {
+    name: "by_underlying/ROXOG"
+    investment: "ROXOG140"
+  }
+  group {
+    name: "by_underlying/DIRRF"
+    investment: "DIRRF150"
+  }
+  group {
+    name: "by_underlying/B"
+    investment: "B3SA3"
+  }
+  group {
+    name: "by_underlying/B"
+    investment: "B3SA3"
+  }
+  group {
+    name: "by_underlying/CPLEU"
+    investment: "CPLEU15"
+  }
+  group {
+    name: "by_underlying/CDBAFINZJAN"
+    investment: "CDBAFINZJAN2026"
+  }
+  group {
+    name: "by_underlying/TESOUROSELIC"
+    investment: "TESOUROSELIC2025"
+  }
+  group {
+    name: "by_underlying/TESOUROSELIC"
+    investment: "TESOUROSELIC2025"
+  }
+  group {
+    name: "by_underlying/TESOUROPRE"
+    investment: "TESOUROPRE2025"
+  }
+  group {
+    name: "by_underlying/BBSES"
+    investment: "BBSES356"
+  }
+  group {
+    name: "by_underlying/TRENDOURODOLAR"
+    investment: "TRENDOURODOLAR"
+  }
+  group {
+    name: "by_underlying/LWSAH"
+    investment: "LWSAH450"
+  }
+  group {
+    name: "by_underlying/LAPTOP"
+    investment: "LAPTOP_HP"
+  }
+  group {
+    name: "by_underlying/ALPHABET"
+    investment: "ALPHABET"
+  }
+  group {
+    name: "by_underlying/BPACT"
+    investment: "BPACT530"
+  }
+  group {
+    name: "by_underlying/EUR"
+    investment: "EUR"
+  }
+  group {
+    name: "by_underlying/AURE"
+    investment: "AURE3"
+  }
+  group {
+    name: "by_underlying/LCASICOOBJAN"
+    investment: "LCASICOOBJAN2027"
+  }
+  group {
+    name: "by_underlying/WEGE"
+    investment: "WEGE3"
+  }
+  group {
+    name: "by_underlying/LFTB"
+    investment: "LFTB11"
+  }
+  group {
+    name: "by_underlying/CDBPOSTIMC"
+    investment: "CDBPOSTIMC6"
+  }
+  group {
+    name: "by_underlying/CDBSANTANDER"
+    investment: "CDBSANTANDER"
+  }
+  group {
+    name: "by_underlying/WEGEG"
+    investment: "WEGEG449"
+  }
+  group {
+    name: "by_underlying/IB"
+    investment: "IB5M11"
+  }
+  group {
+    name: "by_underlying/BBDC"
+    investment: "BBDC4"
+  }
+  group {
+    name: "by_underlying/OZ"
+    investment: "OZ2D"
+  }
+  group {
+    name: "by_underlying/BRADESCOOURODOLAR"
+    investment: "BRADESCOOURODOLAR"
+  }
+  group {
+    name: "by_underlying/VIVTU"
+    investment: "VIVTU343"
+  }
+  group {
+    name: "by_underlying/SANBT"
+    investment: "SANBT292"
+  }
+  group {
+    name: "by_underlying/CHVX"
+    investment: "CHVX34"
+  }
+  group {
+    name: "by_underlying/ROXOS"
+    investment: "ROXOS125"
+  }
+  group {
+    name: "by_underlying/ETIOS"
+    investment: "ETIOS_2014"
+  }
+  group {
+    name: "by_underlying/GOLD"
+    investment: "GOLD11"
+  }
+  group {
+    name: "by_underlying/BPACH"
+    investment: "BPACH560"
+  }
+  group {
+    name: "by_underlying/TUPYI"
+    investment: "TUPYI145"
+  }
+  group {
+    name: "by_underlying/LCIPOSBTG"
+    investment: "LCIPOSBTG"
+  }
+  group {
+    name: "by_underlying/SUZBS"
+    investment: "SUZBS426"
+  }
+  group {
+    name: "by_underlying/BBASF"
+    investment: "BBASF218"
+  }
+  group {
+    name: "by_underlying/CDBPRETIMC"
+    investment: "CDBPRETIMC6"
+  }
+  group {
+    name: "by_underlying/SUZB"
+    investment: "SUZB3"
+  }
+  group {
+    name: "by_underlying/GGBRR"
+    investment: "GGBRR200"
+  }
+  group {
+    name: "by_underlying/BBDCR"
+    investment: "BBDCR200"
+  }
+  group {
+    name: "by_underlying/CYRES"
+    investment: "CYRES272"
+  }
+  group {
+    name: "by_underlying/SBSPJ"
+    investment: "SBSPJ289"
+  }
+  group {
+    name: "by_underlying/CDBBMGNOV"
+    investment: "CDBBMGNOV2024"
+  }
+  group {
+    name: "by_underlying/PETR"
+    investment: "PETR4"
+  }
+  group {
+    name: "by_underlying/LFTB"
+    investment: "LFTB11"
+  }
+  group {
+    name: "by_underlying/SUZBQ"
+    investment: "SUZBQ497"
+  }
+  group {
+    name: "by_underlying/VIVTI"
+    investment: "VIVTI361"
+  }
+  group {
+    name: "by_underlying/WEGEF"
+    investment: "WEGEF420"
+  }
+  group {
+    name: "by_underlying/EUR"
+    investment: "EUR"
+  }
+  group {
+    name: "by_underlying/LAPTOP"
+    investment: "LAPTOP_DELL"
+  }
+  group {
+    name: "by_underlying/GOGL"
+    investment: "GOGL34"
+  }
+  group {
+    name: "by_underlying/BBAS"
+    investment: "BBAS3"
+  }
+  group {
+    name: "by_underlying/BBASR"
+    investment: "BBASR201"
+  }
+  group {
+    name: "by_underlying/GLDX"
+    investment: "GLDX11"
+  }
+  group {
+    name: "by_underlying/SAPRH"
+    investment: "SAPRH434"
+  }
+  group {
+    name: "by_underlying/WIZCD"
+    investment: "WIZCD120"
+  }
+  group {
+    name: "by_underlying/CDBXPFEV"
+    investment: "CDBXPFEV2023"
+  }
+  group {
+    name: "by_underlying/SBSPZ"
+    investment: "SBSPZ74"
+  }
+  group {
+    name: "by_underlying/CDBSEMEAR"
+    investment: "CDBSEMEAR"
+  }
+  group {
+    name: "by_underlying/KLBNV"
+    investment: "KLBNV22"
+  }
+  group {
+    name: "by_underlying/LCACHINAMAR"
+    investment: "LCACHINAMAR2023"
+  }
+  group {
+    name: "by_underlying/DIRFALENCIAFTXPOS"
+    investment: "DIRFALENCIAFTXPOS"
+  }
+  group {
+    name: "by_underlying/B"
+    investment: "B5P211"
+  }
+  group {
+    name: "by_underlying/BBDCF"
+    investment: "BBDCF4"
+  }
+  group {
+    name: "by_underlying/WEGES"
+    investment: "WEGES417"
+  }
+  group {
+    name: "by_underlying/SAPRT"
+    investment: "SAPRT409"
+  }
+  group {
+    name: "by_underlying/AAPL"
+    investment: "AAPL34"
+  }
+  group {
+    name: "by_underlying/LCABOCOMSET"
+    investment: "LCABOCOMSET2025"
+  }
+  group {
+    name: "by_underlying/DIRFALENCIAFTX"
+    investment: "DIRFALENCIAFTX"
+  }
+  group {
+    name: "by_underlying/CDBPOSBS"
+    investment: "CDBPOSBS2"
+  }
+  group {
+    name: "by_underlying/CMINI"
+    investment: "CMINI521"
+  }
+  group {
+    name: "by_underlying/IB"
+    investment: "IB5M11"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "GMAT3"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "BSLV39"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "CDBBVFEV2023"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "LFTB11"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "ROXOG140"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "DIRRF150"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "B3SA3"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "B3SA3"
+  }
+  group {
+    name: "by_asset_class/options"
+    investment: "CPLEU15"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "CDBAFINZJAN2026"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "TESOUROSELIC2025"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "TESOUROSELIC2025"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "TESOUROPRE2025"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "BBSES356"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "TRENDOURODOLAR"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "LWSAH450"
+  }
+  group {
+    name: "by_asset_class/options"
+    investment: "LAPTOP_HP"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "ALPHABET"
+  }
+  group {
+    name: "by_asset_class/options"
+    investment: "BPACT530"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "EUR"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "AURE3"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "LCASICOOBJAN2027"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "WEGE3"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "LFTB11"
+  }
+  group {
+    name: "by_asset_class/options"
+    investment: "CDBPOSTIMC6"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "CDBSANTANDER"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "WEGEG449"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "IB5M11"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "BBDC4"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "OZ2D"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "BRADESCOOURODOLAR"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "VIVTU343"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "SANBT292"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "CHVX34"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "ROXOS125"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "ETIOS_2014"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "GOLD11"
+  }
+  group {
+    name: "by_asset_class/options"
+    investment: "BPACH560"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "TUPYI145"
+  }
+  group {
+    name: "by_asset_class/options"
+    investment: "LCIPOSBTG"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "SUZBS426"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "BBASF218"
+  }
+  group {
+    name: "by_asset_class/options"
+    investment: "CDBPRETIMC6"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "SUZB3"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "GGBRR200"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "BBDCR200"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "CYRES272"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "SBSPJ289"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "CDBBMGNOV2024"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "PETR4"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "LFTB11"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "SUZBQ497"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "VIVTI361"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "WEGEF420"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "EUR"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "LAPTOP_DELL"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "GOGL34"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "BBAS3"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "BBASR201"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "GLDX11"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "SAPRH434"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "WIZCD120"
+  }
+  group {
+    name: "by_asset_class/options"
+    investment: "CDBXPFEV2023"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "SBSPZ74"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "CDBSEMEAR"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "KLBNV22"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "LCACHINAMAR2023"
+  }
+  group {
+    name: "by_asset_class/options"
+    investment: "DIRFALENCIAFTXPOS"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "B5P211"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "BBDCF4"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "WEGES417"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "SAPRT409"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "AAPL34"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "LCABOCOMSET2025"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "DIRFALENCIAFTX"
+  }
+  group {
+    name: "by_asset_class/options"
+    investment: "CDBPOSBS2"
+  }
+  group {
+    name: "by_asset_class/stocks"
+    investment: "CMINI521"
+  }
+  group {
+    name: "by_asset_class/fixed_income"
+    investment: "IB5M11"
+  }
+  group {
+    name: "whole_portfolio"
+    investment: "GMAT3"
+    investment: "BSLV39"
+    investment: "CDBBVFEV2023"
+    investment: "LFTB11"
+    investment: "ROXOG140"
+    investment: "DIRRF150"
+    investment: "B3SA3"
+    investment: "B3SA3"
+    investment: "CPLEU15"
+    investment: "CDBAFINZJAN2026"
+    investment: "TESOUROSELIC2025"
+    investment: "TESOUROSELIC2025"
+    investment: "TESOUROPRE2025"
+    investment: "BBSES356"
+    investment: "TRENDOURODOLAR"
+    investment: "LWSAH450"
+    investment: "LAPTOP_HP"
+    investment: "ALPHABET"
+    investment: "BPACT530"
+    investment: "EUR"
+    investment: "AURE3"
+    investment: "LCASICOOBJAN2027"
+    investment: "WEGE3"
+    investment: "LFTB11"
+    investment: "CDBPOSTIMC6"
+    investment: "CDBSANTANDER"
+    investment: "WEGEG449"
+    investment: "IB5M11"
+    investment: "BBDC4"
+    investment: "OZ2D"
+    investment: "BRADESCOOURODOLAR"
+    investment: "VIVTU343"
+    investment: "SANBT292"
+    investment: "CHVX34"
+    investment: "ROXOS125"
+    investment: "ETIOS_2014"
+    investment: "GOLD11"
+    investment: "BPACH560"
+    investment: "TUPYI145"
+    investment: "LCIPOSBTG"
+    investment: "SUZBS426"
+    investment: "BBASF218"
+    investment: "CDBPRETIMC6"
+    investment: "SUZB3"
+    investment: "GGBRR200"
+    investment: "BBDCR200"
+    investment: "CYRES272"
+    investment: "SBSPJ289"
+    investment: "CDBBMGNOV2024"
+    investment: "PETR4"
+    investment: "LFTB11"
+    investment: "SUZBQ497"
+    investment: "VIVTI361"
+    investment: "WEGEF420"
+    investment: "EUR"
+    investment: "LAPTOP_DELL"
+    investment: "GOGL34"
+    investment: "BBAS3"
+    investment: "BBASR201"
+    investment: "GLDX11"
+    investment: "SAPRH434"
+    investment: "WIZCD120"
+    investment: "CDBXPFEV2023"
+    investment: "SBSPZ74"
+    investment: "CDBSEMEAR"
+    investment: "KLBNV22"
+    investment: "LCACHINAMAR2023"
+    investment: "DIRFALENCIAFTXPOS"
+    investment: "B5P211"
+    investment: "BBDCF4"
+    investment: "WEGES417"
+    investment: "SAPRT409"
+    investment: "AAPL34"
+    investment: "LCABOCOMSET2025"
+    investment: "DIRFALENCIAFTX"
+    investment: "CDBPOSBS2"
+    investment: "CMINI521"
+    investment: "IB5M11"
+  }
+}
+

@@ -1,0 +1,6 @@
+* by_underlying/CYRE
+** Cash Flows
+
+         date  amount currency  is_dividend source                            investment           transaction
+0  2026-04-24  1030.0      BRL        False   cash                                   NaN  Venda de CYRES272 ON
+1  2026-07-19 -1030.0      BRL        False  close  Assets:Investimentos:Variável:Necton                      

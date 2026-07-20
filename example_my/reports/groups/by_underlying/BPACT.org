@@ -1,0 +1,6 @@
+* by_underlying/BPACT
+** Cash Flows
+
+         date  amount currency  is_dividend source                            investment            transaction
+0  2026-05-27  374.12      BRL        False   cash                                   NaN  Venda de BPACT530 UNT
+1  2026-07-11 -376.00      BRL        False  close  Assets:Investimentos:Variável:Necton                       

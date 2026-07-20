@@ -1,0 +1,16 @@
+# Beangrow Returns Reporting Configuration
+
+# Output directory for generated reports
+output_dir = "reports_new"
+
+# Transaction metadata keys to use for grouping
+[metadata_groups]
+# Each key here will generate a "by_<key>" group category
+# For each key, you can optionally specify allowed values
+investment_id = []  # Empty list = allow any value
+strategy = ["seagull", "collar", "covered_call"]  # Only allow these values
+
+# Asset class configuration
+[asset_classes]
+# List of supported asset classes
+classes = ["stocks", "etfs", "fixed_income", "futures", "options"]

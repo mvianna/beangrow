@@ -1,0 +1,124 @@
+investments {
+  investment {
+    currency: "GLD"
+    asset_account: "Assets:US:ETrade:GLD"
+    dividend_accounts: "Income:US:ETrade:GLD:Dividend"
+    cash_accounts: "Assets:US:ETrade:Cash"
+    id: "gld"
+  }
+  investment {
+    currency: "ITOT"
+    asset_account: "Assets:US:ETrade:ITOT"
+    dividend_accounts: "Income:US:ETrade:ITOT:Dividend"
+    cash_accounts: "Assets:US:ETrade:Cash"
+    id: "itot"
+  }
+  investment {
+    currency: "VEA"
+    asset_account: "Assets:US:ETrade:VEA"
+    dividend_accounts: "Income:US:ETrade:VEA:Dividend"
+    cash_accounts: "Assets:US:ETrade:Cash"
+    id: "vea"
+  }
+  investment {
+    currency: "VHT"
+    asset_account: "Assets:US:ETrade:VHT"
+    dividend_accounts: "Income:US:ETrade:VHT:Dividend"
+    cash_accounts: "Assets:US:ETrade:Cash"
+    id: "vht"
+  }
+  investment {
+    currency: "CORP"
+    asset_account: "Assets:US:ETrade:CORP"
+    dividend_accounts: "Income:US:ETrade:CORP:Dividend"
+    cash_accounts: "Assets:US:ETrade:Cash"
+    id: "corp"
+  }
+  investment {
+    currency: "CORPEUR"
+    asset_account: "Assets:US:ETrade:CORPEUR"
+    cash_accounts: "Assets:US:ETrade:CashEUR"
+    id: "corpeur"
+  }
+  investment {
+    currency: "CORPSPL"
+    asset_account: "Assets:US:ETrade:CORPSPL"
+    cash_accounts: "Assets:US:ETrade:Cash"
+    id: "corpspl"
+  }
+  investment {
+    currency: "RGAGX"
+    asset_account: "Assets:US:Vanguard:RGAGX"
+    cash_accounts: "Assets:US:Vanguard:Cash"
+    id: "rgagx"
+  }
+  investment {
+    currency: "VBMPX"
+    asset_account: "Assets:US:Vanguard:VBMPX"
+    cash_accounts: "Assets:US:Vanguard:Cash"
+    id: "vbmp"
+  }
+}
+groups {
+  group {
+    name: "Gold"
+    investment: "gld"
+  }
+  group {
+    name: "iShares Core S&P Total U.S. Stock Market ETF"
+    investment: "itot"
+  }
+  group {
+    name: "American Funds Growth Fund of America"
+    investment: "rgagx"
+  }
+  group {
+    name: "Vanguard Total Bond Market Index Fund Institutional Plus Shares"
+    investment: "vbmp"
+  }
+  group {
+    name: "Vanguard FTSE Developed Markets ETF"
+    investment: "vea"
+  }
+  group {
+    name: "Vanguard Health Care ETF"
+    investment: "vht"
+  }
+  group {
+    name: "CORP"
+    investment: "corp"
+  }
+  group {
+    name: "CORP (converted to EUR)"
+    investment: "corp"
+    currency: "EUR"
+  }
+  group {
+    name: "CORPEUR"
+    investment: "corpeur"
+  }
+  group {
+    name: "CORPSPL"
+    investment: "corpspl"
+  }
+  group {
+    name: "CORP (all)"
+    investment: "corp"
+    investment: "corpeur"
+    currency: "USD"
+  }
+  group {
+    name: "All investments"
+    investment: "gld"
+    investment: "itot"
+    investment: "vea"
+    investment: "vht"
+    investment: "corp"
+    investment: "corpeur"
+    investment: "corpspl"
+    investment: "rgagx"
+    investment: "vbmp"
+    currency: "USD"
+  }
+}
+

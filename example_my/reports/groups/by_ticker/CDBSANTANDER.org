@@ -1,0 +1,6 @@
+* by_ticker/CDBSANTANDER
+** Cash Flows
+
+         date  amount currency  is_dividend source                                investment                                       transaction
+0  2024-09-16 -6000.0      BRL        False   cash                                       NaN  Investimento renda fixa CDB BANCO SANTANDER S.A.
+1  2026-07-11  6000.0      BRL        False  close  Assets:Investimentos:Renda-fixa:Pós:Toro                                                  

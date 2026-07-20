@@ -1,0 +1,8 @@
+* by_ticker/LFTB11
+** Cash Flows
+
+         date   amount currency  is_dividend source                                investment                transaction
+0  2026-02-25 -1652.77      BRL        False   cash                                       NaN  Compra de INVESTO LFTBF11
+1  2026-02-27 -2248.46      BRL        False   cash                                       NaN     Compra de INVESTO LFTB
+2  2026-02-27 -2011.78      BRL        False   cash                                       NaN     Compra de INVESTO LFTB
+3  2026-07-19  6104.00      BRL        False  close  Assets:Investimentos:Variável:Cm-capital                           

@@ -1,0 +1,6 @@
+* by_ticker/DIRRU142
+** Cash Flows
+
+         date  amount currency  is_dividend source                            investment           transaction
+0  2026-07-15  378.24      BRL        False   cash                                   NaN  Venda de DIRRU142 ON
+1  2026-07-19 -387.00      BRL        False  close  Assets:Investimentos:Variável:Necton                      

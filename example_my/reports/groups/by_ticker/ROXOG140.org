@@ -1,0 +1,6 @@
+* by_ticker/ROXOG140
+** Cash Flows
+
+         date  amount currency  is_dividend source                            investment         transaction
+0  2026-04-17 -243.67      BRL        False   cash                                   NaN  Compra de ROXOG140
+1  2026-07-11  240.00      BRL        False  close  Assets:Investimentos:Variável:Necton                    

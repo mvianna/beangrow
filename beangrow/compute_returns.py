@@ -10,6 +10,7 @@ import argparse
 import datetime
 import logging
 import os
+from pathlib import Path
 
 from beancount import loader
 from beancount.core import getters
@@ -18,8 +19,28 @@ from beancount.core import prices
 from beangrow import investments
 from beangrow import reports
 from beangrow import config as configlib
+from beangrow import configure
+from beangrow.config_new import load_reporting_config, render_output_dir
 
-from icecream import ic
+# from icecream import ic
+
+
+def emit_progress(message: str) -> None:
+    """Print a concise progress message for long-running stages."""
+    print(f"INFO: {message}")
+
+
+def ensure_file_logging(output_dir: str) -> None:
+    """Mirror root logger messages to a log file inside the output directory."""
+    root_logger = logging.getLogger()
+    log_path = Path(output_dir).resolve() / "beangrow.log"
+    for handler in root_logger.handlers:
+        if isinstance(handler, logging.FileHandler) and Path(handler.baseFilename) == log_path:
+            return
+    file_handler = logging.FileHandler(log_path, encoding="utf-8")
+    file_handler.setFormatter(logging.Formatter("%(levelname)-8s: %(message)s"))
+    root_logger.addHandler(file_handler)
+
 
 def main():
     """Top-level function."""
@@ -27,10 +48,10 @@ def main():
 
     parser.add_argument('ledger',
                         help="Beancount ledger file")
-    parser.add_argument('config', action='store',
-                        help='Configuration for accounts and reports.')
-    parser.add_argument('output',
-                        help="Output directory to write all output files to.")
+    parser.add_argument('config', nargs='?',
+                        help='Configuration for accounts and reports (optional, will infer if not provided).')
+    parser.add_argument('output', nargs='?',
+                        help="Output directory (optional, uses returns_reporting.toml if available).")
 
     parser.add_argument('filter_reports', nargs='*',
                         help="Optional names of specific subset of reports to analyze.")
@@ -58,6 +79,33 @@ def main():
                               "per signature."))
 
     args = parser.parse_args()
+    # Temporary debug prints
+    # print(f"DEBUG args: {args}")
+    # print(f"DEBUG args.ledger: {args.ledger}")
+    # print(f"DEBUG args.config: {args.config}")
+    # print(f"DEBUG args.output: {args.output}")
+    # print(f"DEBUG args.filter_reports: {args.filter_reports}")
+    
+    # Smart argument handling: check if second positional is a config file or output dir
+    config_path = None
+    output_dir = None
+    filter_reports = []
+    if args.config:
+        # Check if it's a config file (exists and is file) or output dir (doesn't exist or is dir)
+        candidate_path = Path(args.config)
+        if candidate_path.is_file() and candidate_path.exists():
+            config_path = args.config
+            if args.output:
+                output_dir = args.output
+            filter_reports = args.filter_reports
+        else:
+            # Treat second positional as output dir
+            output_dir = args.config
+            if args.output:
+                filter_reports = [args.output] + args.filter_reports
+            else:
+                filter_reports = args.filter_reports
+
     if args.verbose:
         logging.basicConfig(level=logging.INFO, format='%(levelname)-8s: %(message)s')
         logging.getLogger('matplotlib.font_manager').disabled = False
@@ -65,27 +113,50 @@ def main():
     # Figure out end date.
     end_date = args.end_date or datetime.date.today()
 
-    # Load the example file.
+    # Load the ledger file.
     logging.info("Reading ledger: %s", args.ledger)
     entries, _, options_map = loader.load_file(args.ledger)
     accounts = getters.get_accounts(entries)
-    ic(accounts)
+    # ic(accounts)
     dcontext = options_map['dcontext']
+    ledger_path = Path(args.ledger).resolve()
 
-    # Load, filter and expand the configuration.
-    config = configlib.read_config(args.config, args.filter_reports, accounts)
-    ic(config)
-    os.makedirs(args.output, exist_ok=True)
-    with open(path.join(args.output, "config.pbtxt"), "w") as efile:
+    # Load reporting config (TOML)
+    reporting_config = load_reporting_config(ledger_path)
+
+    # Determine output directory
+    if not output_dir:
+        output_dir = render_output_dir(reporting_config.output_dir, ledger_path)
+
+    # Load or infer config
+    config = None
+    if config_path and Path(config_path).exists():
+        logging.info("Using provided config: %s", config_path)
+        config = configlib.read_config(config_path, filter_reports, accounts)
+    else:
+        logging.info("No config provided, inferring automatically...")
+        config = configure.infer_configuration(entries, options_map, ledger_path, None)
+
+    # ic(config)
+    emit_progress(
+        "Prepared config with "
+        f"{len(config.investments.investment)} investments and "
+        f"{len(config.groups.group)} report groups."
+    )
+    os.makedirs(output_dir, exist_ok=True)
+    ensure_file_logging(output_dir)
+    with open(path.join(output_dir, "config.pbtxt"), "w") as efile:
         print(config, file=efile)
 
     # Extract data from the ledger.
+    emit_progress("Extracting investment cash flows and balances...")
     account_data_map = investments.extract(
         entries, dcontext, config, end_date, args.check_explicit_flows,
-        path.join(args.output, "investments"))
+        path.join(output_dir, "investments"), reporting_config)
 
     # Generate output reports.
-    output_reports = path.join(args.output, "groups")
+    output_reports = path.join(output_dir, "groups")
+    emit_progress("Generating report pages...")
     pricer = reports.generate_reports(account_data_map, config,
                                       prices.build_price_map(entries),
                                       end_date,
@@ -93,7 +164,8 @@ def main():
                                       parallel=args.parallel, pdf=args.pdf)
 
     # Generate price reports.
-    output_prices = path.join(args.output, "prices")
+    output_prices = path.join(output_dir, "prices")
+    emit_progress("Generating price pages...")
     reports.generate_price_pages(account_data_map,
                                  prices.build_price_map(entries),
                                  output_prices)
@@ -102,6 +174,7 @@ def main():
     # fetching prices).
     reports.write_price_directives(path.join(output_prices, "prices.beancount"),
                                    pricer, args.days_price_threshold)
+    emit_progress("Done.")
 
 
 if __name__ == '__main__':

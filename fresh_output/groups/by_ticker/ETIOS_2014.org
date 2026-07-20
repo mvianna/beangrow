@@ -1,0 +1,5 @@
+* by_ticker/ETIOS_2014
+** Cash Flows
+
+         date   amount currency  is_dividend source   investment transaction
+0  2026-07-11  29000.0      BRL        False  close  Assets:Bens            

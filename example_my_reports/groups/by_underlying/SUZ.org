@@ -1,0 +1,7 @@
+* by_underlying/SUZ
+** Cash Flows
+
+         date    amount currency  is_dividend source                            investment               transaction
+0  2026-05-15 -14597.28      BRL        False   cash                                   NaN  EXERC OPC VENDA SUZBQ497
+1  2026-05-15    513.00      BRL        False  other                                   NaN  EXERC OPC VENDA SUZBQ497
+2  2026-07-19  12510.00      BRL        False  close  Assets:Investimentos:Variável:Necton                          

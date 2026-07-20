@@ -1,0 +1,94 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:US:ETrade:VHT
+Balance: (16 VHT)
+** Category map
+
+
+{'Assets:US:ETrade:Cash': <Cat.CASH: 2>,
+ 'Assets:US:ETrade:VHT': <Cat.ASSET: 1>,
+ 'Expenses:Financial:Commissions': <Cat.EXPENSES: 4>,
+ 'Income:US:ETrade:PnL': <Cat.INCOME: 5>}
+
+
+
+** Transactions
+
+2020-10-04 * "Buy shares of VHT"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash           -971.85 USD
+    category: Cat.CASH
+    flow: CashFlow(id='VHT', date=datetime.date(2020, 10, 4), amount=-971.85 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2610, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2020, 10, 4), flag='*', payee=None, narration='Buy shares of VHT', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-971.85 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2611, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='VHT', date=datetime.date(2020, 10, 4), amount=-971.85 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2610, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2020, 10, 4), flag='*', payee=None, narration='Buy shares of VHT', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:VHT', units=5 VHT, cost=Cost(number=Decimal('192.58'), currency='USD', date=datetime.date(2020, 10, 4), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2612, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2613, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:VHT                  5 VHT {192.58 USD, 2020-10-04}
+    category: Cat.ASSET
+  Expenses:Financial:Commissions     8.95 USD
+    category: Cat.EXPENSES
+
+2021-04-22 * "Buy shares of VHT"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash           -899.51 USD
+    category: Cat.CASH
+    flow: CashFlow(id='VHT', date=datetime.date(2021, 4, 22), amount=-899.51 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2654, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 4, 22), flag='*', payee=None, narration='Buy shares of VHT', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-899.51 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2655, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='VHT', date=datetime.date(2021, 4, 22), amount=-899.51 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2654, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 4, 22), flag='*', payee=None, narration='Buy shares of VHT', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:VHT', units=4 VHT, cost=Cost(number=Decimal('222.64'), currency='USD', date=datetime.date(2021, 4, 22), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2656, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2657, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:VHT                  4 VHT {222.64 USD, 2021-04-22}
+    category: Cat.ASSET
+  Expenses:Financial:Commissions     8.95 USD
+    category: Cat.EXPENSES
+
+2021-09-14 * "Buy shares of VHT"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash           -1706.24 USD
+    category: Cat.CASH
+    flow: CashFlow(id='VHT', date=datetime.date(2021, 9, 14), amount=-1706.24 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2668, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 9, 14), flag='*', payee=None, narration='Buy shares of VHT', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-1706.24 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2669, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='VHT', date=datetime.date(2021, 9, 14), amount=-1706.24 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2668, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 9, 14), flag='*', payee=None, narration='Buy shares of VHT', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:VHT', units=7 VHT, cost=Cost(number=Decimal('242.47'), currency='USD', date=datetime.date(2021, 9, 14), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2670, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2671, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:VHT                   7 VHT {242.47 USD, 2021-09-14}
+    category: Cat.ASSET
+  Expenses:Financial:Commissions      8.95 USD
+    category: Cat.EXPENSES
+
+2021-09-22 * "Sell shares of VHT"
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:US:ETrade:VHT                 -5 VHT {192.58 USD, 2020-10-04} @ 243.66 USD
+    category: Cat.ASSET
+  Assets:US:ETrade:Cash           1209.35 USD
+    category: Cat.CASH
+    flow: CashFlow(id='VHT', date=datetime.date(2021, 9, 22), amount=1209.35 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2682, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2021, 9, 22), flag='*', payee=None, narration='Sell shares of VHT', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:VHT', units=-5 VHT, cost=Cost(number=Decimal('192.58'), currency='USD', date=datetime.date(2020, 10, 4), label=None), price=243.66 USD, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2683, 'category': <Cat.ASSET: 1>}), Posting(account='Assets:US:ETrade:Cash', units=1209.35 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2684, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='VHT', date=datetime.date(2021, 9, 22), amount=1209.35 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2682, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2021, 9, 22), flag='*', payee=None, narration='Sell shares of VHT', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2685, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:US:ETrade:PnL', units=-255.40 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2686, 'category': <Cat.INCOME: 5>})]))
+  Expenses:Financial:Commissions     8.95 USD
+    category: Cat.EXPENSES
+  Income:US:ETrade:PnL            -255.40 USD
+    category: Cat.INCOME
+
+2021-09-24 * "Buy shares of VHT"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash           -255.00 USD
+    category: Cat.CASH
+    flow: CashFlow(id='VHT', date=datetime.date(2021, 9, 24), amount=-255.00 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2693, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 9, 24), flag='*', payee=None, narration='Buy shares of VHT', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-255.00 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2694, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='VHT', date=datetime.date(2021, 9, 24), amount=-255.00 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2693, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 9, 24), flag='*', payee=None, narration='Buy shares of VHT', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:VHT', units=1 VHT, cost=Cost(number=Decimal('246.05'), currency='USD', date=datetime.date(2021, 9, 24), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2695, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2696, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:VHT                  1 VHT {246.05 USD, 2021-09-24}
+    category: Cat.ASSET
+  Expenses:Financial:Commissions     8.95 USD
+    category: Cat.EXPENSES
+
+2021-10-24 * "Buy shares of VHT"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash           -955.79 USD
+    category: Cat.CASH
+    flow: CashFlow(id='VHT', date=datetime.date(2021, 10, 24), amount=-955.79 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2713, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 10, 24), flag='*', payee=None, narration='Buy shares of VHT', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-955.79 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2714, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='VHT', date=datetime.date(2021, 10, 24), amount=-955.79 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2713, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 10, 24), flag='*', payee=None, narration='Buy shares of VHT', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:VHT', units=4 VHT, cost=Cost(number=Decimal('236.71'), currency='USD', date=datetime.date(2021, 10, 24), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2715, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2716, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:VHT                  4 VHT {236.71 USD, 2021-10-24}
+    category: Cat.ASSET
+  Expenses:Financial:Commissions     8.95 USD
+    category: Cat.EXPENSES
+
+
+
+
+** Cash flows
+
+         date   amount currency  is_dividend source investment         transaction
+0  2020-10-04  -971.85      USD        False   cash       None   Buy shares of VHT
+1  2021-04-22  -899.51      USD        False   cash       None   Buy shares of VHT
+2  2021-09-14 -1706.24      USD        False   cash       None   Buy shares of VHT
+3  2021-09-22  1209.35      USD        False   cash       None  Sell shares of VHT
+4  2021-09-24  -255.00      USD        False   cash       None   Buy shares of VHT
+5  2021-10-24  -955.79      USD        False   cash       None   Buy shares of VHT
+
+
+

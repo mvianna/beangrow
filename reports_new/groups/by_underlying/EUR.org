@@ -1,0 +1,7 @@
+* by_underlying/EUR
+** Cash Flows
+
+         date  amount currency  is_dividend source                investment       transaction
+0  2023-02-01   100.0      EUR        False  other                      None   Buy 100 CORPEUR
+1  2023-06-01  -100.0      EUR        False  other                      None  Sell 100 CORPEUR
+2  2026-07-11    90.0      EUR        False  close  Assets:US:ETrade:CashEUR                  

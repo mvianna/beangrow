@@ -18,6 +18,7 @@ import collections
 import copy
 import datetime
 import enum
+import hashlib
 import logging
 import os
 import re
@@ -33,18 +34,29 @@ from beancount.core import data
 from beancount.core import getters
 from beancount.core.amount import Amount
 from beancount.core.inventory import Inventory
+from beancount.core.number import ZERO
+from beancount.core.position import Cost
 from beancount.parser import printer
 
+from beangrow.classifiers import get_underlying
 from beangrow.config_pb2 import Config
 from beangrow.config_pb2 import Investment
 from beangrow.config_pb2 import InvestmentConfig
+from beangrow.config_new import (
+    DEFAULT_ACCOUNT_EXPENSES_PATTERNS,
+    DEFAULT_ACCOUNT_INCOME_PATTERNS,
+    ReportingConfig,
+    combine_named_patterns,
+)
 
-from icecream import ic
+# from icecream import ic
 
 # Basic type aliases.
 Account = str
 Currency = str
 Date = datetime.date
+DEFAULT_INCOME_REGEXP = combine_named_patterns(DEFAULT_ACCOUNT_INCOME_PATTERNS)
+DEFAULT_EXPENSES_REGEXP = combine_named_patterns(DEFAULT_ACCOUNT_EXPENSES_PATTERNS)
 
 
 class Cat(enum.Enum):
@@ -107,6 +119,352 @@ AccountData = typing.NamedTuple("AccountData", [
 ])
 
 
+def _compile_patterns(pattern_map: Dict[str, str]) -> List[re.Pattern]:
+    return [re.compile(pattern) for pattern in pattern_map.values()]
+
+
+def _matches_any_pattern(account: Account, patterns: List[re.Pattern]) -> bool:
+    return any(pattern.search(account) for pattern in patterns)
+
+
+def _extract_ticker_letters(
+    ticker: str,
+    underlying_patterns: Dict[str, str],
+) -> str:
+    for pattern in underlying_patterns.values():
+        match = re.search(pattern, ticker)
+        if not match:
+            continue
+        return match.group(1) if match.lastindex else match.group(0)
+    return ticker
+
+
+def _copy_posting(posting: data.Posting) -> data.Posting:
+    meta = dict(posting.meta or {})
+    return posting._replace(meta=meta)
+
+
+def _posting_weight_for_leg(
+    posting: data.Posting,
+    leg: str,
+) -> Amount:
+    primary_kind = (posting.meta or {}).get("exercise_primary_kind")
+    if primary_kind == "option":
+        if posting.price is None:
+            msg = "Option posting is missing a price annotation."
+            raise ValueError(msg)
+        return Amount(posting.units.number * posting.price.number, posting.price.currency)
+    if primary_kind == "underlying":
+        if posting.cost is None:
+            msg = "Underlying posting is missing a cost annotation."
+            raise ValueError(msg)
+        return Amount(posting.units.number * posting.cost.number, posting.cost.currency)
+    weight = convert.get_weight(posting)
+    if not isinstance(weight, Amount):
+        msg = f"{leg} leg contains a posting without a concrete amount: {posting!r}"
+        raise ValueError(msg)
+    return weight
+
+
+def _sum_leg_weights(
+    postings: List[data.Posting],
+    currency: Currency,
+    leg: str,
+) -> Amount:
+    total = ZERO
+    for posting in postings:
+        weight = _posting_weight_for_leg(posting, leg)
+        if weight.currency != currency:
+            msg = (
+                f"{leg} leg posting has currency {weight.currency}, expected {currency}: "
+                f"{posting!r}"
+            )
+            raise ValueError(msg)
+        total += weight.number
+    return Amount(total, currency)
+
+
+def _make_exercise_event_id(entry: data.Transaction) -> str:
+    payload = [
+        entry.date.isoformat(),
+        entry.flag,
+        entry.payee or "",
+        entry.narration,
+    ]
+    for posting in entry.postings:
+        payload.extend(
+            [
+                posting.account,
+                str(posting.units),
+                str(posting.cost),
+                str(posting.price),
+            ]
+        )
+    digest = hashlib.sha1("|".join(payload).encode("utf-8")).hexdigest()[:12]
+    return f"exercise-{digest}"
+
+
+def _create_synthetic_cash_posting(
+    original_cash_posting: data.Posting,
+    amount: Amount,
+    leg: str,
+) -> data.Posting:
+    posting = _copy_posting(original_cash_posting)
+    posting.meta["exercise_leg"] = leg
+    posting.meta["synthetic_cash_split"] = True
+    return posting._replace(units=amount, cost=None, price=None)
+
+
+def _log_unsplittable_exercise(entry: data.Transaction, reason: str) -> None:
+    logging.warning(
+        "Leaving candidate exercise transaction unchanged on %s (%s): %s",
+        entry.date,
+        entry.narration,
+        reason,
+    )
+
+
+def _build_exercise_transaction(
+    entry: data.Transaction,
+    postings: List[data.Posting],
+    leg: str,
+    pair_id: str,
+    dismember_id: str,
+) -> data.Transaction:
+    meta = dict(entry.meta or {})
+    meta["sister"] = pair_id
+    meta["dismember"] = dismember_id
+    meta["exercise_leg"] = leg
+    narration = f"{entry.narration} - auto dismembered from exercise: {leg}"
+    return entry._replace(meta=meta, narration=narration, postings=postings)
+
+
+def _split_exercise_transaction(
+    entry: data.Transaction,
+    reporting_config: ReportingConfig,
+) -> Optional[List[data.Transaction]]:
+    if reporting_config.inference.exercise.split_mode == "proportional":
+        _log_unsplittable_exercise(entry, "split_mode='proportional' is not implemented yet")
+        return None
+
+    cash_patterns = _compile_patterns(reporting_config.matching.account_patterns.cash)
+    expense_patterns = _compile_patterns(reporting_config.matching.account_patterns.expenses)
+    general_income_patterns = _compile_patterns(reporting_config.matching.account_patterns.income)
+    option_income_patterns = _compile_patterns(
+        reporting_config.matching.account_patterns.income_option
+    )
+    underlying_income_patterns = _compile_patterns(
+        reporting_config.matching.account_patterns.income_underlying
+    )
+    underlying_patterns = reporting_config.matching.ticker_patterns.underlying
+    cash_postings: List[data.Posting] = []
+    expense_postings: List[data.Posting] = []
+    option_income_postings: List[data.Posting] = []
+    underlying_income_postings: List[data.Posting] = []
+    unmatched_income_postings: List[data.Posting] = []
+    candidate_asset_postings: List[data.Posting] = []
+    assigned_ids: Set[int] = set()
+
+    for posting in entry.postings:
+        if _matches_any_pattern(posting.account, cash_patterns):
+            cash_postings.append(posting)
+            assigned_ids.add(id(posting))
+            continue
+        if _matches_any_pattern(posting.account, expense_patterns):
+            expense_postings.append(posting)
+            assigned_ids.add(id(posting))
+            continue
+
+        matches_option_income = _matches_any_pattern(posting.account, option_income_patterns)
+        matches_underlying_income = _matches_any_pattern(
+            posting.account, underlying_income_patterns
+        )
+        if matches_option_income and matches_underlying_income:
+            _log_unsplittable_exercise(
+                entry,
+                f"Income posting matches both option and underlying patterns: {posting.account}",
+            )
+            return None
+        if matches_option_income:
+            option_income_postings.append(posting)
+            assigned_ids.add(id(posting))
+            continue
+        if matches_underlying_income:
+            underlying_income_postings.append(posting)
+            assigned_ids.add(id(posting))
+            continue
+        if _matches_any_pattern(posting.account, general_income_patterns):
+            unmatched_income_postings.append(posting)
+            continue
+
+        if posting.units is not None and (posting.cost is not None or posting.price is not None):
+            candidate_asset_postings.append(posting)
+
+    candidate_pairs: List[Tuple[data.Posting, data.Posting]] = []
+    for option_posting in candidate_asset_postings:
+        option_letters = _extract_ticker_letters(option_posting.units.currency, underlying_patterns)
+        expected_underlying = get_underlying(option_posting.units.currency, underlying_patterns)
+        if expected_underlying == option_letters:
+            continue
+        for posting in candidate_asset_postings:
+            if posting is option_posting:
+                continue
+            if posting.cost is None:
+                continue
+            candidate_underlying = _extract_ticker_letters(
+                posting.units.currency, underlying_patterns
+            )
+            if candidate_underlying == expected_underlying:
+                candidate_pairs.append((option_posting, posting))
+
+    if not candidate_pairs:
+        return None
+    if len(candidate_pairs) != 1:
+        _log_unsplittable_exercise(
+            entry,
+            "found more than one option/underlying candidate pair",
+        )
+        return None
+
+    option_posting, underlying_posting = candidate_pairs[0]
+    if len(candidate_asset_postings) != 2:
+        _log_unsplittable_exercise(
+            entry,
+            "candidate exercise contains additional asset postings with cost/price annotations",
+        )
+        return None
+    if unmatched_income_postings:
+        _log_unsplittable_exercise(
+            entry,
+            "candidate exercise contains income postings that do not match "
+            "matching.account_patterns.income_option or income_underlying",
+        )
+        return None
+    if len(cash_postings) != 1:
+        _log_unsplittable_exercise(
+            entry,
+            f"candidate exercise requires exactly one settlement cash posting, found {len(cash_postings)}",
+        )
+        return None
+    if option_posting.price is None:
+        _log_unsplittable_exercise(entry, "option posting is missing a price annotation")
+        return None
+    if underlying_posting.cost is None:
+        _log_unsplittable_exercise(entry, "underlying posting is missing a cost annotation")
+        return None
+
+    original_cash_posting = cash_postings[0]
+    cash_currency = original_cash_posting.units.currency
+    pair_id = _make_exercise_event_id(entry)
+    dismember_id = pair_id
+
+    option_primary_copy = _copy_posting(option_posting)
+    option_primary_copy.meta["exercise_primary_kind"] = "option"
+    underlying_primary_copy = _copy_posting(underlying_posting)
+    underlying_primary_copy.meta["exercise_primary_kind"] = "underlying"
+    option_leg_postings = [option_primary_copy]
+    underlying_leg_postings = [underlying_primary_copy]
+    assigned_ids.update({id(option_posting), id(underlying_posting), id(original_cash_posting)})
+
+    if reporting_config.inference.exercise.split_mode == "option":
+        option_leg_postings.extend(_copy_posting(posting) for posting in expense_postings)
+    elif reporting_config.inference.exercise.split_mode == "underlying":
+        underlying_leg_postings.extend(_copy_posting(posting) for posting in expense_postings)
+    else:
+        _log_unsplittable_exercise(
+            entry,
+            f"split_mode='{reporting_config.inference.exercise.split_mode}' is unsupported",
+        )
+        return None
+
+    option_leg_postings.extend(_copy_posting(posting) for posting in option_income_postings)
+    underlying_leg_postings.extend(_copy_posting(posting) for posting in underlying_income_postings)
+
+    for posting in entry.postings:
+        if id(posting) in assigned_ids:
+            continue
+        underlying_leg_postings.append(_copy_posting(posting))
+
+    try:
+        option_non_cash = _sum_leg_weights(
+            option_leg_postings,
+            cash_currency,
+            "option",
+        )
+        underlying_non_cash = _sum_leg_weights(
+            underlying_leg_postings,
+            cash_currency,
+            "underlying",
+        )
+    except ValueError as exc:
+        _log_unsplittable_exercise(entry, str(exc))
+        return None
+
+    option_cash_amount = Amount(-option_non_cash.number, cash_currency)
+    underlying_cash_amount = Amount(-underlying_non_cash.number, cash_currency)
+    if option_cash_amount.number + underlying_cash_amount.number != original_cash_posting.units.number:
+        _log_unsplittable_exercise(
+            entry,
+            "synthetic cash split does not reconcile to the original settlement cash posting",
+        )
+        return None
+
+    option_leg_postings.append(
+        _create_synthetic_cash_posting(original_cash_posting, option_cash_amount, "option")
+    )
+    underlying_leg_postings.append(
+        _create_synthetic_cash_posting(
+            original_cash_posting,
+            underlying_cash_amount,
+            "underlying",
+        )
+    )
+
+    option_entry = _build_exercise_transaction(
+        entry,
+        option_leg_postings,
+        "option",
+        pair_id,
+        dismember_id,
+    )
+    underlying_entry = _build_exercise_transaction(
+        entry,
+        underlying_leg_postings,
+        "underlying",
+        pair_id,
+        dismember_id,
+    )
+    return [option_entry, underlying_entry]
+
+
+def normalize_exercise_transactions(
+    entries: data.Entries,
+    reporting_config: Optional[ReportingConfig],
+) -> data.Entries:
+    if reporting_config is None or not reporting_config.inference.exercise.enabled:
+        return entries
+
+    normalized_entries: data.Entries = []
+    for entry in entries:
+        if not isinstance(entry, data.Transaction):
+            normalized_entries.append(entry)
+            continue
+        split_entries = _split_exercise_transaction(entry, reporting_config)
+        if split_entries is None:
+            normalized_entries.append(entry)
+        else:
+            normalized_entries.extend(split_entries)
+    return normalized_entries
+
+
+def consolidate_cash_flows_to_cost_currency(
+    cash_flows: List[CashFlow],
+    cost_currency: Optional[Currency],
+) -> List[CashFlow]:
+    """Placeholder for future per-investment cash-flow currency normalization."""
+    return cash_flows
+
+
 def categorize_accounts(config: InvestmentConfig,
                         investment: Investment,
                         accounts: Set[Account]) -> Dict[Account, Cat]:
@@ -122,9 +480,9 @@ def categorize_accounts(config: InvestmentConfig,
             cat = Cat.DIVIDEND
         elif account in investment.cash_accounts:
             cat = Cat.CASH
-        elif re.match(config.income_regexp or "Income:", account):
+        elif re.match(config.income_regexp or DEFAULT_INCOME_REGEXP, account):
             cat = Cat.INCOME
-        elif re.match(config.expenses_regexp or "Expenses:", account):
+        elif re.match(config.expenses_regexp or DEFAULT_EXPENSES_REGEXP, account):
             cat = Cat.EXPENSES
         else:
             # Note: When applied, if the corresponding postings has a cost,
@@ -135,13 +493,38 @@ def categorize_accounts(config: InvestmentConfig,
 
 
 def categorize_entry(catmap: Dict[Account, Cat],
+                     investment: Investment,
                      entry: data.Directive) -> Tuple[Cat]:
     """Assigns metadata to each posting."""
     postings = []
     for posting in entry.postings:
-        category = catmap[posting.account]
+        # An inferred investment is scoped to (asset account, currency), so a
+        # shared asset account must only treat the matching currency as the
+        # tracked asset for this particular investment.
+        if posting.account == investment.asset_account:
+            posting_currency = posting.units.currency if posting.units else None
+            category = (
+                Cat.ASSET
+                if posting_currency == investment.currency
+                else None
+            )
+        else:
+            category = catmap[posting.account]
         if category is None:
             category = Cat.OTHER if posting.cost is None else Cat.OTHERASSET
+
+        # Preserve acquisition value for price-only asset postings so truncated
+        # balances can still be valued later even when no price directive exists.
+        if (
+            category is Cat.ASSET
+            and posting.cost is None
+            and posting.price is not None
+            and posting.units.number > ZERO
+        ):
+            posting = posting._replace(
+                cost=Cost(posting.price.number, posting.price.currency, entry.date, None)
+            )
+
         meta = posting.meta.copy() if posting.meta else {}
         meta["category"] = category
         postings.append(posting._replace(meta=meta))
@@ -209,7 +592,8 @@ def produce_cash_flows_general(entry: data.Directive,
 
 
 def produce_cash_flows_explicit(entry: data.Directive,
-                                account: Account) -> List[CashFlow]:
+                                account: Account,
+                                id: str) -> List[CashFlow]:
     """Produce cash flows using explicit handlers from signatures."""
     sig = entry.meta["signature"]
     try:
@@ -218,7 +602,7 @@ def produce_cash_flows_explicit(entry: data.Directive,
         epr = printer.EntryPrinter(stringify_invalid_types=True)
         print(epr(entry), file=sys.stderr)
         raise
-    return handler(entry, account)
+    return handler(entry, account, id)
 
 
 @register([Cat.ASSET],
@@ -240,7 +624,7 @@ def handle_dividend_reinvestments(entry: data.Directive, account: Account) -> Li
 
 
 def _handle_reinvested_dividend(entry: data.Directive, account: Account,
-                 ) -> List[CashFlow]:
+                 id: str) -> List[CashFlow]:
     "Handle a reinvested dividend as if two separate transactions."
     flows = []
     for posting in entry.postings:
@@ -248,11 +632,11 @@ def _handle_reinvested_dividend(entry: data.Directive, account: Account,
             # This handles a reinvested dividend. This transaction can
             # be split into two cash flows: one for the dividend itself, 
             # and one for the reinvestment
-            cf = CashFlow(entry.date, convert.get_weight(posting), True,
+            cf = CashFlow(id, entry.date, convert.get_weight(posting), True,
                           "dividend", account, entry)
             posting.meta["flow"] = cf
             flows.append(cf)
-            cf = CashFlow(entry.date, -convert.get_weight(posting), False,
+            cf = CashFlow(id, entry.date, -convert.get_weight(posting), False,
                           "reinvest", account, entry)
             posting.meta["flow"] = cf
             flows.append(cf)
@@ -302,9 +686,9 @@ def handle_cost_basis_adjustments(*args) -> List[CashFlow]:
 @register([Cat.ASSET, Cat.CASH, Cat.EXPENSES, Cat.INCOME, Cat.OTHER],
           "Regular purchase or sale")
 @register([Cat.ASSET, Cat.CASH, Cat.EXPENSES], "Regular purchase or sale, with expense")
-def handle_buy_sell(entry: data.Directive, account: Account) -> List[CashFlow]:
+def handle_buy_sell(entry: data.Directive, account: Account, id: str) -> List[CashFlow]:
     "In a regular purchase or sale, use the cash component for sales and purchases."
-    return _handle_cash(entry, account, False)
+    return _handle_cash(entry, account, False, id)
 
 
 @register([Cat.CASH, Cat.DIVIDEND],
@@ -313,9 +697,9 @@ def handle_buy_sell(entry: data.Directive, account: Account) -> List[CashFlow]:
           "Cash dividend")
 @register([Cat.CASH, Cat.EXPENSES, Cat.DIVIDEND],
           "Cash dividend, with expenses")
-def handle_dividends(entry: data.Directive, account: Account) -> List[CashFlow]:
+def handle_dividends(entry: data.Directive, account: Account, id: str) -> List[CashFlow]:
     "Dividends received in cash."
-    return _handle_cash(entry, account, True)
+    return _handle_cash(entry, account, True, id)
 
 
 @register([Cat.CASH, Cat.EXPENSES],
@@ -326,19 +710,19 @@ def handle_dividends(entry: data.Directive, account: Account) -> List[CashFlow]:
           "Cash for expense or something else")
 @register([Cat.CASH, Cat.EXPENSES, Cat.INCOME],
           "Recoveries from P2P lending")
-def handle_cash_simple(entry: data.Directive, account: Account) -> List[CashFlow]:
+def handle_cash_simple(entry: data.Directive, account: Account, id: str) -> List[CashFlow]:
     "Cash for income."
-    return _handle_cash(entry, account, False)
+    return _handle_cash(entry, account, False, id)
 
 
 def _handle_cash(entry: data.Directive, account: Account,
-                 is_dividend: bool) -> List[CashFlow]:
+                 is_dividend: bool, id: str) -> List[CashFlow]:
     "In a regular purchase or sale, use the cash component for sales and purchases."
     flows = []
     for posting in entry.postings:
         if posting.meta["category"] == Cat.CASH:
             assert not posting.cost
-            cf = CashFlow(entry.date, posting.units, is_dividend, "cash", account, entry)
+            cf = CashFlow(id, entry.date, posting.units, is_dividend, "cash", account, entry)
             posting.meta["flow"] = cf
             flows.append(cf)
     return flows
@@ -346,12 +730,12 @@ def _handle_cash(entry: data.Directive, account: Account,
 
 @register([Cat.ASSET, Cat.OTHERASSET],
           "Exchange of assets")
-def handle_stock_exchange(entry: data.Directive, account: Account) -> List[CashFlow]:
+def handle_stock_exchange(entry: data.Directive, account: Account, id: str) -> List[CashFlow]:
     """This is for a stock exchange, similar to the issuance of GOOG from GOOGL."""
     flows = []
     for posting in entry.postings:
         if posting.meta["category"] == Cat.OTHERASSET:
-            cf = CashFlow(entry.date, convert.get_weight(posting), False,
+            cf = CashFlow(id, entry.date, convert.get_weight(posting), False,
                           "other", account, entry)
             posting.meta["flow"] = cf
             flows.append(cf)
@@ -447,7 +831,7 @@ def process_account_entries(entries: data.Entries,
     for entry in transactions:
 
         # Compute the signature of the transaction.
-        entry = categorize_entry(catmap, entry)
+        entry = categorize_entry(catmap, investment, entry)
         signature = compute_transaction_signature(entry)
         entry.meta["signature"] = signature
 
@@ -463,7 +847,7 @@ def process_account_entries(entries: data.Entries,
         flows_general = produce_cash_flows_general(entry, investment_id)
         if check_explicit_flows:
             # Attempt the explicit method.
-            flows_explicit = produce_cash_flows_explicit(entry, account)
+            flows_explicit = produce_cash_flows_explicit(entry, account, investment_id)
             if flows_explicit != flows_general:
                 print("Differences found between general and explicit methods:")
                 print("Explicit handlers:")
@@ -477,13 +861,13 @@ def process_account_entries(entries: data.Entries,
         cash_flows.extend(flows_general)
         decorated_transactions.append(entry)
 
-    cost_currencies = set(cf.amount.currency for cf in cash_flows)
-    #assert len(cost_currencies) == 1, str(cost_currencies)
-    cost_currency = cost_currencies.pop() if cost_currencies else None
+    cost_currencies = {cf.amount.currency for cf in cash_flows if cf.amount.currency}
+    cost_currency = next(iter(cost_currencies)) if len(cost_currencies) == 1 else None
+    cash_flows = consolidate_cash_flows_to_cost_currency(cash_flows, cost_currency)
 
     currency = investment.currency
     commodity_map = getters.get_commodity_directives(entries)
-    comm = commodity_map[currency] if currency else None
+    comm = commodity_map.get(currency, None) if currency else None
 
     open_close_map = getters.get_account_open_close(entries)
     opn, cls = open_close_map[account]
@@ -627,7 +1011,8 @@ def extract(entries: data.Entries,
             config: Config,
             end_date: Date,
             check_explicit_flows: bool,
-            output_dir: str) -> Dict[str, AccountData]:
+            output_dir: str,
+            reporting_config: Optional[ReportingConfig] = None) -> Dict[str, AccountData]:
     """Extract data from the list of entries."""
     # Note: It might be useful to have an option for "the end of its history"
     # for Ledger that aren't updated up to today.
@@ -638,6 +1023,8 @@ def extract(entries: data.Entries,
                    for entry in entries
                    if entry.date < end_date]
 
+    entries = normalize_exercise_transactions(entries, reporting_config)
+
     # Prune the list of entries for performance.
     # pruned_entries = prune_entries(entries, config)
     # ic(pruned_entries)
@@ -647,7 +1034,7 @@ def extract(entries: data.Entries,
     account_data = [process_account_entries(pruned_entries, config.investments, aconfig,
                                             check_explicit_flows)
                     for aconfig in config.investments.investment]
-    ic(account_data, config.investments.investment)
+    # ic(account_data, config.investments.investment)
     account_data = list(filter(None, account_data))
     account_data_map = {ad.id: ad for ad in account_data}
 

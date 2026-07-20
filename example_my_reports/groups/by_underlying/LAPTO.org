@@ -1,0 +1,5 @@
+* by_underlying/LAPTO
+** Cash Flows
+
+         date  amount currency  is_dividend source   investment transaction
+0  2026-07-19  2500.0      BRL        False  close  Assets:Bens            

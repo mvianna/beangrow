@@ -1,0 +1,57 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Investimentos:Renda-fixa:Pós:C6
+Balance: (18482 CDBPOSTIMC6)
+** Category map
+
+
+{'Assets:C6': None,
+ 'Assets:Investimentos:Renda-fixa:Pós:C6': <Cat.ASSET: 1>,
+ 'Income:Investimentos:Renda-fixa:Pós': <Cat.INCOME: 5>}
+
+
+
+** Transactions
+
+2022-11-25 * "EMISSAO DE CDB 103% CDI"
+  signature: "ASSET_OTHER"
+  Assets:C6                               -4000.00 BRL
+    category: Cat.OTHER
+  Assets:Investimentos:Renda-fixa:Pós:C6      4000 CDBPOSTIMC6 {1.00 BRL, 2022-11-25}
+    category: Cat.ASSET
+
+2024-06-13 * "EMISSAO DE CDB 104% CDI"
+  signature: "ASSET_OTHER"
+  Assets:C6                               -13000.00 BRL
+    category: Cat.OTHER
+  Assets:Investimentos:Renda-fixa:Pós:C6      13000 CDBPOSTIMC6 {1.00 BRL, 2024-06-13}
+    category: Cat.ASSET
+
+2025-11-09 * "RESGATE DE CDB VENC 103% CDI"
+  signature: "ASSET_INCOME_OTHER"
+  Assets:C6                                5491.02 BRL
+    category: Cat.OTHER
+  Assets:Investimentos:Renda-fixa:Pós:C6     -4000 CDBPOSTIMC6 {1.00 BRL, 2022-11-25} @ 1.3727550000 BRL
+    category: Cat.ASSET
+  Income:Investimentos:Renda-fixa:Pós     -1491.02 BRL
+    category: Cat.INCOME
+
+2025-11-10 * "EMISSAO DE CDB POS 101,5% CDI"
+  signature: "ASSET_OTHER"
+  Assets:C6                               -5482.00 BRL
+    category: Cat.OTHER
+  Assets:Investimentos:Renda-fixa:Pós:C6      5482 CDBPOSTIMC6 {1.00 BRL, 2025-11-10}
+    category: Cat.ASSET
+
+
+
+
+** Cash flows
+
+Empty DataFrame
+Columns: [date, amount, currency, is_dividend, source, investment, transaction]
+Index: []
+
+
+

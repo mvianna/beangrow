@@ -1,0 +1,80 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:US:ETrade:GLD
+Balance: (52 GLD)
+** Category map
+
+
+{'Assets:US:ETrade:Cash': <Cat.CASH: 2>,
+ 'Assets:US:ETrade:GLD': <Cat.ASSET: 1>,
+ 'Expenses:Financial:Commissions': <Cat.EXPENSES: 4>}
+
+
+
+** Transactions
+
+2020-10-04 * "Buy shares of GLD"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash           -1009.11 USD
+    category: Cat.CASH
+    flow: CashFlow(id='GLD', date=datetime.date(2020, 10, 4), amount=-1009.11 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2615, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2020, 10, 4), flag='*', payee=None, narration='Buy shares of GLD', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-1009.11 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2616, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='GLD', date=datetime.date(2020, 10, 4), amount=-1009.11 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2615, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2020, 10, 4), flag='*', payee=None, narration='Buy shares of GLD', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:GLD', units=8 GLD, cost=Cost(number=Decimal('125.02'), currency='USD', date=datetime.date(2020, 10, 4), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2617, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2618, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:GLD                   8 GLD {125.02 USD, 2020-10-04}
+    category: Cat.ASSET
+  Expenses:Financial:Commissions      8.95 USD
+    category: Cat.EXPENSES
+
+2021-04-22 * "Buy shares of GLD"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash           -985.52 USD
+    category: Cat.CASH
+    flow: CashFlow(id='GLD', date=datetime.date(2021, 4, 22), amount=-985.52 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2644, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 4, 22), flag='*', payee=None, narration='Buy shares of GLD', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-985.52 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2645, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='GLD', date=datetime.date(2021, 4, 22), amount=-985.52 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2644, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 4, 22), flag='*', payee=None, narration='Buy shares of GLD', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:GLD', units=7 GLD, cost=Cost(number=Decimal('139.51'), currency='USD', date=datetime.date(2021, 4, 22), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2646, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2647, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:GLD                  7 GLD {139.51 USD, 2021-04-22}
+    category: Cat.ASSET
+  Expenses:Financial:Commissions     8.95 USD
+    category: Cat.EXPENSES
+
+2021-09-24 * "Buy shares of GLD"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash           -287.41 USD
+    category: Cat.CASH
+    flow: CashFlow(id='GLD', date=datetime.date(2021, 9, 24), amount=-287.41 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2703, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 9, 24), flag='*', payee=None, narration='Buy shares of GLD', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-287.41 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2704, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='GLD', date=datetime.date(2021, 9, 24), amount=-287.41 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2703, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 9, 24), flag='*', payee=None, narration='Buy shares of GLD', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:GLD', units=2 GLD, cost=Cost(number=Decimal('139.23'), currency='USD', date=datetime.date(2021, 9, 24), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2705, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2706, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:GLD                  2 GLD {139.23 USD, 2021-09-24}
+    category: Cat.ASSET
+  Expenses:Financial:Commissions     8.95 USD
+    category: Cat.EXPENSES
+
+2021-10-24 * "Buy shares of GLD"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash           -977.89 USD
+    category: Cat.CASH
+    flow: CashFlow(id='GLD', date=datetime.date(2021, 10, 24), amount=-977.89 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2723, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 10, 24), flag='*', payee=None, narration='Buy shares of GLD', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-977.89 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2724, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='GLD', date=datetime.date(2021, 10, 24), amount=-977.89 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2723, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 10, 24), flag='*', payee=None, narration='Buy shares of GLD', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:GLD', units=7 GLD, cost=Cost(number=Decimal('138.42'), currency='USD', date=datetime.date(2021, 10, 24), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2725, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2726, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:GLD                  7 GLD {138.42 USD, 2021-10-24}
+    category: Cat.ASSET
+  Expenses:Financial:Commissions     8.95 USD
+    category: Cat.EXPENSES
+
+2021-12-20 * "Buy shares of GLD"
+  signature: "ASSET_CASH_EXPENSES"
+  Assets:US:ETrade:Cash           -4012.95 USD
+    category: Cat.CASH
+    flow: CashFlow(id='GLD', date=datetime.date(2021, 12, 20), amount=-4012.95 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2743, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 12, 20), flag='*', payee=None, narration='Buy shares of GLD', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:US:ETrade:Cash', units=-4012.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2744, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='GLD', date=datetime.date(2021, 12, 20), amount=-4012.95 USD, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2743, '__tolerances__': {'USD': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES'}, date=datetime.date(2021, 12, 20), flag='*', payee=None, narration='Buy shares of GLD', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:US:ETrade:GLD', units=28 GLD, cost=Cost(number=Decimal('143.00'), currency='USD', date=datetime.date(2021, 12, 20), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2745, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Financial:Commissions', units=8.95 USD, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\beangrow\\example\\ledger.beancount', 'lineno': 2746, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:US:ETrade:GLD                  28 GLD {143.00 USD, 2021-12-20}
+    category: Cat.ASSET
+  Expenses:Financial:Commissions      8.95 USD
+    category: Cat.EXPENSES
+
+
+
+
+** Cash flows
+
+         date   amount currency  is_dividend source investment        transaction
+0  2020-10-04 -1009.11      USD        False   cash       None  Buy shares of GLD
+1  2021-04-22  -985.52      USD        False   cash       None  Buy shares of GLD
+2  2021-09-24  -287.41      USD        False   cash       None  Buy shares of GLD
+3  2021-10-24  -977.89      USD        False   cash       None  Buy shares of GLD
+4  2021-12-20 -4012.95      USD        False   cash       None  Buy shares of GLD
+
+
+

@@ -1,0 +1,34 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Investimentos:Renda-fixa:Pós:Toro
+Balance: (6000.00 CDBSANTANDER)
+** Category map
+
+
+{'Assets:Investimentos:Renda-fixa:Pós:Toro': <Cat.ASSET: 1>,
+ 'Assets:Toro:Cc-inv': <Cat.CASH: 2>}
+
+
+
+** Transactions
+
+2024-09-16 * "Investimento renda fixa CDB BANCO SANTANDER S.A."
+  liquido: "2024-09-16"
+  signature: "ASSET_CASH"
+  Assets:Toro:Cc-inv                        -6000.00 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='CDBSANTANDER', date=datetime.date(2024, 9, 16), amount=-6000.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\toro.beancount', 'lineno': 96, 'liquido': '2024-09-16', '__tolerances__': {'BRL': Decimal('0.005'), 'CDBSANTANDER': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2024, 9, 16), flag='*', payee=None, narration='Investimento renda fixa CDB BANCO SANTANDER S.A.', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Toro:Cc-inv', units=-6000.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\toro.beancount', 'lineno': 98, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='CDBSANTANDER', date=datetime.date(2024, 9, 16), amount=-6000.00 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\toro.beancount', 'lineno': 96, 'liquido': '2024-09-16', '__tolerances__': {'BRL': Decimal('0.005'), 'CDBSANTANDER': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2024, 9, 16), flag='*', payee=None, narration='Investimento renda fixa CDB BANCO SANTANDER S.A.', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Renda-fixa:Pós:Toro', units=6000.00 CDBSANTANDER, cost=Cost(number=Decimal('1'), currency='BRL', date=datetime.date(2024, 9, 16), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\toro.beancount', 'lineno': 99, 'category': <Cat.ASSET: 1>})]))
+  Assets:Investimentos:Renda-fixa:Pós:Toro   6000.00 CDBSANTANDER {1.00 BRL, 2024-09-16}
+    category: Cat.ASSET
+
+
+
+
+** Cash flows
+
+         date  amount currency  is_dividend source investment                                       transaction
+0  2024-09-16 -6000.0      BRL        False   cash       None  Investimento renda fixa CDB BANCO SANTANDER S.A.
+
+
+

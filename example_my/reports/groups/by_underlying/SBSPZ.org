@@ -1,0 +1,7 @@
+* by_underlying/SBSPZ
+** Cash Flows
+
+         date  amount currency  is_dividend source                            investment          transaction
+0  2026-06-12 -198.37      BRL        False   cash                                   NaN  Venda de SBSPZ74 ON
+1  2026-06-12  396.74      BRL        False   cash                                   NaN  Venda de SBSPZ74 ON
+2  2026-07-11 -200.00      BRL        False  close  Assets:Investimentos:Variável:Necton                     

@@ -1,0 +1,8 @@
+* by_underlying/CDBPOSB
+** Cash Flows
+
+         date   amount currency  is_dividend source investment                  transaction
+0  2020-02-14 -1000.00      BRL        False   cash       None  Aplicação CDB Pós Banco BS2
+1  2021-09-14  1039.08      BRL        False   cash       None    Resgate CDB Pós Banco BS2
+2  2021-09-15 -2539.00      BRL        False   cash       None  Aplicação CDB Pós Banco BS2
+3  2021-12-14  2576.77      BRL        False   cash       None    Resgate CDB Pós Banco BS2

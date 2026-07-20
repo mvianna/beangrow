@@ -1,0 +1,44 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Bens
+Balance: ()
+** Category map
+
+
+{'Assets:Bens': <Cat.ASSET: 1>,
+ 'Equity:Saldo-inicial': None,
+ 'Expenses:Depreciação:Eletrônicos': <Cat.EXPENSES: 4>,
+ 'Expenses:Fraude': <Cat.EXPENSES: 4>}
+
+
+
+** Transactions
+
+2019-01-01 * "Laptop HP"
+  signature: "ASSET_OTHER"
+  Assets:Bens                  1 LAPTOP_HP {1800.00 BRL, 2019-01-01}
+    category: Cat.ASSET
+  Equity:Saldo-inicial  -1800.00 BRL
+    category: Cat.OTHER
+
+2019-01-02 * "Laptop HP"
+  signature: "ASSET_EXPENSES"
+  Assets:Bens                           -1 LAPTOP_HP {1800.00 BRL, 2019-01-01} @ 900.0000000000 BRL
+    category: Cat.ASSET
+  Expenses:Fraude                   900.00 BRL
+    category: Cat.EXPENSES
+  Expenses:Depreciação:Eletrônicos  900.00 BRL
+    category: Cat.EXPENSES
+
+
+
+
+** Cash flows
+
+Empty DataFrame
+Columns: [date, amount, currency, is_dividend, source, investment, transaction]
+Index: []
+
+
+

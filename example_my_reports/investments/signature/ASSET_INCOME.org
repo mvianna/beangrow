@@ -1,0 +1,17 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+description: Cost basis adjustment
+number_entries: 1
+
+2020-11-27 * "PREMIO A RECEBER DIS"
+  mov: 2020-11-26
+  signature: "ASSET_INCOME"
+  Assets:Bancos:Rico       6106.30 BRL
+    category: Cat.ASSET
+  Assets:Bancos:Rico            -1 OZ2D {3041.53 BRL, 2020-02-18}
+    category: Cat.ASSET
+  Assets:Bancos:Rico            -1 OZ2D {3036.96 BRL, 2020-04-29}
+    category: Cat.ASSET
+  Income:Investimentos:GC   -27.81 BRL
+    category: Cat.INCOME
+
+

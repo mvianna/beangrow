@@ -1,0 +1,6 @@
+* by_ticker/CDBAFINZJAN2026
+** Cash Flows
+
+         date    amount currency  is_dividend source investment                                    transaction
+0  2025-01-09 -21000.00      BRL        False   cash       None              COMPRA CDB | CDB AFINZ - JAN/2026
+1  2026-01-09  24328.07      BRL        False   cash       None  Vencimento CDB12532M1A | CDB AFINZ - JAN/2026

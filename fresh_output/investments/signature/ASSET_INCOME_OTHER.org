@@ -1,0 +1,34 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+description: Cost basis adjustment
+number_entries: 3
+
+2023-05-27 * "RESGATE DE CDB VENC" ^resgate-cdb-2023-11-28-b
+  signature: "ASSET_INCOME_OTHER"
+  Assets:C6                               5279.74 BRL
+    category: Cat.OTHER
+  Assets:Investimentos:Renda-fixa:Pós:C6    -5000 CDBPRETIMC6 {1.00 BRL, 2022-11-28} @ 1.0559480000 BRL
+    category: Cat.ASSET
+  Income:Investimentos:Renda-fixa:Pré     -279.74 BRL
+    category: Cat.INCOME
+
+
+2023-11-28 * "RESGATE DE CDB VENC" ^resgate-cdb-2023-11-28-a
+  signature: "ASSET_INCOME_OTHER"
+  Assets:C6                               4515.89 BRL
+    category: Cat.OTHER
+  Assets:Investimentos:Renda-fixa:Pós:C6    -4000 CDBPRETIMC6 {1.00 BRL, 2022-11-28} @ 1.1289725000 BRL
+    category: Cat.ASSET
+  Income:Investimentos:Renda-fixa:Pré     -515.89 BRL
+    category: Cat.INCOME
+
+
+2025-11-09 * "RESGATE DE CDB VENC 103% CDI"
+  signature: "ASSET_INCOME_OTHER"
+  Assets:C6                                5491.02 BRL
+    category: Cat.OTHER
+  Assets:Investimentos:Renda-fixa:Pós:C6     -4000 CDBPOSTIMC6 {1.00 BRL, 2022-11-25} @ 1.3727550000 BRL
+    category: Cat.ASSET
+  Income:Investimentos:Renda-fixa:Pós     -1491.02 BRL
+    category: Cat.INCOME
+
+

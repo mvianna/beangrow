@@ -1,0 +1,59 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Investimentos:Renda-fixa:Pré:Tesouro:Xp
+Balance: ()
+** Category map
+
+
+{'Assets:Clear:Cc-inv': <Cat.CASH: 2>,
+ 'Assets:Investimentos:Renda-fixa:Pré:Tesouro:Xp': <Cat.ASSET: 1>,
+ 'Assets:Xp:Cc-inv': <Cat.CASH: 2>,
+ 'Expenses:Investimentos:Custos-operacionais': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:IR': <Cat.EXPENSES: 4>,
+ 'Income:Investimentos:Renda-fixa:Pré': <Cat.INCOME: 5>}
+
+
+
+** Transactions
+
+2022-11-29 * "COMPRA TESOURO DIRETO CLIENTES PRÉ 13,64 %" ^resgate-tesouro-pre-2025-01-02
+  signature: "ASSET_CASH"
+  Assets:Xp:Cc-inv                                -2686.41 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='TESOUROPRE2025', date=datetime.date(2022, 11, 29), amount=-2686.41 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 82, '__tolerances__': {'BRL': Decimal('0.005'), 'TESOUROPRE2025': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2022, 11, 29), flag='*', payee=None, narration='COMPRA TESOURO DIRETO CLIENTES PRÉ 13,64 %', tags=frozenset(), links=frozenset({'resgate-tesouro-pre-2025-01-02'}), postings=[Posting(account='Assets:Xp:Cc-inv', units=-2686.41 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 83, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='TESOUROPRE2025', date=datetime.date(2022, 11, 29), amount=-2686.41 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 82, '__tolerances__': {'BRL': Decimal('0.005'), 'TESOUROPRE2025': Decimal('0.005')}, 'signature': 'ASSET_CASH'}, date=datetime.date(2022, 11, 29), flag='*', payee=None, narration='COMPRA TESOURO DIRETO CLIENTES PRÉ 13,64 %', tags=frozenset(), links=frozenset({'resgate-tesouro-pre-2025-01-02'}), postings=[...]))}), Posting(account='Assets:Investimentos:Renda-fixa:Pré:Tesouro:Xp', units=3.51 TESOUROPRE2025, cost=Cost(number=Decimal('765.3589743589743589743589744'), currency='BRL', date=datetime.date(2022, 11, 29), label=None), price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\xp_corretora.beancount', 'lineno': 84, '__automatic__': True, 'category': <Cat.ASSET: 1>})]))
+  Assets:Investimentos:Renda-fixa:Pré:Tesouro:Xp      3.51 TESOUROPRE2025 {765.36 BRL, 2022-11-29}
+    category: Cat.ASSET
+
+2025-01-02 * "LIQUIDAÇÃO TESOURO DIRETO" ^resgate-tesouro-pre-2025-01-02
+  signature: "ASSET_CASH_EXPENSES_INCOME"
+  Assets:Clear:Cc-inv                             3496.84 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='TESOUROPRE2025', date=datetime.date(2025, 1, 2), amount=3496.84 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1251, '__tolerances__': {'BRL': Decimal('0.005'), 'TESOUROPRE2025': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2025, 1, 2), flag='*', payee=None, narration='LIQUIDAÇÃO TESOURO DIRETO', tags=frozenset(), links=frozenset({'resgate-tesouro-pre-2025-01-02'}), postings=[Posting(account='Assets:Clear:Cc-inv', units=3496.84 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1252, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='TESOUROPRE2025', date=datetime.date(2025, 1, 2), amount=3496.84 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1251, '__tolerances__': {'BRL': Decimal('0.005'), 'TESOUROPRE2025': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_INCOME'}, date=datetime.date(2025, 1, 2), flag='*', payee=None, narration='LIQUIDAÇÃO TESOURO DIRETO', tags=frozenset(), links=frozenset({'resgate-tesouro-pre-2025-01-02'}), postings=[...]))}), Posting(account='Assets:Investimentos:Renda-fixa:Pré:Tesouro:Xp', units=-3.51 TESOUROPRE2025, cost=Cost(number=Decimal('765.3589743589743589743589744'), currency='BRL', date=datetime.date(2022, 11, 29), label=None), price=1000 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1253, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Custos-operacionais', units=3.15 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1254, 'category': <Cat.EXPENSES: 4>}), Posting(account='Income:Investimentos:Renda-fixa:Pré', units=-813.58 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1255, '__automatic__': True, 'category': <Cat.INCOME: 5>})]))
+  Assets:Investimentos:Renda-fixa:Pré:Tesouro:Xp    -3.51 TESOUROPRE2025 {765.36 BRL, 2022-11-29} @ 1000.0000000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Custos-operacionais         3.15 BRL
+    category: Cat.EXPENSES
+  Income:Investimentos:Renda-fixa:Pré             -813.58 BRL
+    category: Cat.INCOME
+
+2025-01-02 * "IRPF S/ TITULOS" ^resgate-tesouro-pre-2025-01-02
+  signature: "CASH_EXPENSES"
+  Assets:Clear:Cc-inv        -123.54 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='TESOUROPRE2025', date=datetime.date(2025, 1, 2), amount=-123.54 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1257, '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'CASH_EXPENSES'}, date=datetime.date(2025, 1, 2), flag='*', payee=None, narration='IRPF S/ TITULOS', tags=frozenset(), links=frozenset({'resgate-tesouro-pre-2025-01-02'}), postings=[Posting(account='Assets:Clear:Cc-inv', units=-123.54 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1258, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='TESOUROPRE2025', date=datetime.date(2025, 1, 2), amount=-123.54 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1257, '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'CASH_EXPENSES'}, date=datetime.date(2025, 1, 2), flag='*', payee=None, narration='IRPF S/ TITULOS', tags=frozenset(), links=frozenset({'resgate-tesouro-pre-2025-01-02'}), postings=[...]))}), Posting(account='Expenses:Investimentos:IR', units=123.54 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\extrato total clear.beancount', 'lineno': 1259, '__automatic__': True, 'category': <Cat.EXPENSES: 4>})]))
+  Expenses:Investimentos:IR   123.54 BRL
+    category: Cat.EXPENSES
+
+
+
+
+** Cash flows
+
+         date   amount currency  is_dividend source investment                                 transaction
+0  2022-11-29 -2686.41      BRL        False   cash       None  COMPRA TESOURO DIRETO CLIENTES PRÉ 13,64 %
+1  2025-01-02  3496.84      BRL        False   cash       None                   LIQUIDAÇÃO TESOURO DIRETO
+2  2025-01-02  -123.54      BRL        False   cash       None                             IRPF S/ TITULOS
+
+
+

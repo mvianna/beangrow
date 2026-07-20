@@ -1,0 +1,8 @@
+* by_underlying/LCIPOSBTG
+** Cash Flows
+
+         date    amount currency  is_dividend source investment                    transaction
+0  2021-09-14 -15000.00      BRL        False   cash       None  Aplicação LCI Pós BTG Pactual
+1  2021-09-17 -10000.00      BRL        False   cash       None  Aplicação LCI Pós BTG Pactual
+2  2021-12-13  15224.37      BRL        False   cash       None    Resgate LCI Pós BTG Pactual
+3  2021-12-16  10153.78      BRL        False   cash       None    Resgate LCI Pós BTG Pactual

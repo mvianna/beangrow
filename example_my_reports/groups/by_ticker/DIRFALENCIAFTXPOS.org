@@ -1,0 +1,6 @@
+* by_ticker/DIRFALENCIAFTXPOS
+** Cash Flows
+
+         date  amount currency  is_dividend source                   investment      transaction
+0  2022-11-11  2879.1      USD        False  other                          NaN  falência da FTX
+1  2026-07-19   620.9      USD        False  close  Assets:Direitos-creditórios                 

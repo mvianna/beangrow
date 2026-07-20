@@ -1,0 +1,48 @@
+;; -*- mode: beancount; coding: utf-8; fill-column: 400 -*-
+* Summary
+
+Account: Assets:Investimentos:Variável:Necton
+Balance: (300 ROXOG140)
+** Category map
+
+
+{'Assets:Investimentos:IR-retido:Opções:Swing': None,
+ 'Assets:Investimentos:Variável:Necton': <Cat.ASSET: 1>,
+ 'Assets:Necton:Liquidação': <Cat.CASH: 2>,
+ 'Expenses:Investimentos:Variável:Corretagem': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:ISS': <Cat.EXPENSES: 4>,
+ 'Expenses:Investimentos:Variável:Outros': <Cat.EXPENSES: 4>}
+
+
+
+** Transactions
+
+2026-04-17 * "Compra de ROXOG140"
+  institution: "necton"
+  no_nota: "31434768"
+  data_liquidacao: "2026-04-20"
+  signature: "ASSET_CASH_EXPENSES_OTHER"
+  Assets:Necton:Liquidação                     -243.67 BRL
+    category: Cat.CASH
+    flow: CashFlow(id='ROXOG140_20260305_00', date=datetime.date(2026, 4, 17), amount=-243.67 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 484, 'institution': 'necton', 'no_nota': '31434768', 'data_liquidacao': '2026-04-20', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 4, 17), flag='*', payee=None, narration='Compra de ROXOG140', tags=frozenset(), links=frozenset(), postings=[Posting(account='Assets:Necton:Liquidação', units=-243.67 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 488, '__automatic__': True, 'category': <Cat.CASH: 2>, 'flow': CashFlow(id='ROXOG140_20260305_00', date=datetime.date(2026, 4, 17), amount=-243.67 BRL, is_dividend=False, source='cash', account=None, transaction=Transaction(meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 484, 'institution': 'necton', 'no_nota': '31434768', 'data_liquidacao': '2026-04-20', '__tolerances__': {'BRL': Decimal('0.005')}, 'signature': 'ASSET_CASH_EXPENSES_OTHER'}, date=datetime.date(2026, 4, 17), flag='*', payee=None, narration='Compra de ROXOG140', tags=frozenset(), links=frozenset(), postings=[...]))}), Posting(account='Assets:Investimentos:Variável:Necton', units=300 ROXOG140, cost=Cost(number=Decimal('0.8'), currency='BRL', date=datetime.date(2026, 4, 17), label=None), price=0.8 BRL, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 489, 'category': <Cat.ASSET: 1>}), Posting(account='Expenses:Investimentos:Variável:Corretagem', units=3.04 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 490, 'category': <Cat.EXPENSES: 4>}), Posting(account='Expenses:Investimentos:Variável:Outros', units=0.31 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 491, 'category': <Cat.EXPENSES: 4>}), Posting(account='Assets:Investimentos:IR-retido:Opções:Swing', units=0.00 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 492, 'category': <Cat.OTHER: 6>}), Posting(account='Expenses:Investimentos:Variável:ISS', units=0.32 BRL, cost=None, price=None, flag=None, meta={'filename': 'G:\\Meu Drive\\Python_trading\\controle_patrimonio\\beancount\\necton.beancount', 'lineno': 493, 'category': <Cat.EXPENSES: 4>})]))
+  Assets:Investimentos:Variável:Necton             300 ROXOG140 {0.80 BRL, 2026-04-17} @ 0.8000000000 BRL
+    category: Cat.ASSET
+  Expenses:Investimentos:Variável:Corretagem      3.04 BRL
+    category: Cat.EXPENSES
+  Expenses:Investimentos:Variável:Outros          0.31 BRL
+    category: Cat.EXPENSES
+  Assets:Investimentos:IR-retido:Opções:Swing     0.00 BRL
+    category: Cat.OTHER
+  Expenses:Investimentos:Variável:ISS             0.32 BRL
+    category: Cat.EXPENSES
+
+
+
+
+** Cash flows
+
+         date  amount currency  is_dividend source investment         transaction
+0  2026-04-17 -243.67      BRL        False   cash       None  Compra de ROXOG140
+
+
+

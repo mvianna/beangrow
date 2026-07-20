@@ -1,0 +1,10 @@
+* by_underlying/ITOT
+** Cash Flows
+
+         date   amount currency  is_dividend source             investment         transaction
+0  2020-10-04 -1061.65      USD        False   cash                   None  Buy shares of ITOT
+1  2021-04-22 -1046.15      USD        False   cash                   None  Buy shares of ITOT
+2  2021-09-14 -1678.18      USD        False   cash                   None  Buy shares of ITOT
+3  2021-09-24  -305.71      USD        False   cash                   None  Buy shares of ITOT
+4  2021-10-24  -919.03      USD        False   cash                   None  Buy shares of ITOT
+5  2026-07-11  4975.95      USD        False  close  Assets:US:ETrade:ITOT                    
