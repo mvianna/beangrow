@@ -1,6 +1,0 @@
-* by_underlying/LCASICOOBJAN
-** Cash Flows
-
-         date   amount currency  is_dividend source                              investment                                           transaction
-0  2025-01-09 -15000.0      BRL        False   cash                                     NaN  COMPRA LCA | LCA BANCO COOPERATIVO SICOOB - JAN/2027
-1  2026-07-11  15000.0      BRL        False  close  Assets:Investimentos:Renda-fixa:Pós:Xp                                                      

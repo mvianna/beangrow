@@ -15,8 +15,7 @@ from beangrow.config_new import (
 
 
 def test_load_reporting_config_uses_defaults_when_toml_is_missing(tmp_path: Path) -> None:
-    ledger_path = tmp_path / "ledger.beancount"
-    config = load_reporting_config(ledger_path)
+    config = load_reporting_config(tmp_path)
 
     assert config.matching.account_patterns.cash == DEFAULT_ACCOUNT_CASH_PATTERNS
     assert config.matching.account_patterns.income == DEFAULT_ACCOUNT_INCOME_PATTERNS
@@ -32,7 +31,6 @@ def test_load_reporting_config_uses_defaults_when_toml_is_missing(tmp_path: Path
 
 
 def test_load_reporting_config_reads_named_matching_rules(tmp_path: Path) -> None:
-    ledger_path = tmp_path / "ledger.beancount"
     (tmp_path / "returns_reporting.toml").write_text(
         """
 [schema]
@@ -80,7 +78,7 @@ br_etf = "^BOVA11$"
         encoding="utf-8",
     )
 
-    config = load_reporting_config(ledger_path)
+    config = load_reporting_config(tmp_path)
 
     assert config.matching.account_patterns.cash == {
         "broker_cash": "^Assets:Broker:Cash$"
@@ -123,7 +121,6 @@ br_etf = "^BOVA11$"
 
 
 def test_load_reporting_config_reads_exercise_inference_section(tmp_path: Path) -> None:
-    ledger_path = tmp_path / "ledger.beancount"
     (tmp_path / "returns_reporting.toml").write_text(
         """
 [inference.exercise]
@@ -133,14 +130,13 @@ split_mode = "underlying"
         encoding="utf-8",
     )
 
-    config = load_reporting_config(ledger_path)
+    config = load_reporting_config(tmp_path)
 
     assert config.inference.exercise.enabled is True
     assert config.inference.exercise.split_mode == "underlying"
 
 
 def test_load_reporting_config_supports_legacy_metadata_groups(tmp_path: Path) -> None:
-    ledger_path = tmp_path / "ledger.beancount"
     (tmp_path / "returns_reporting.toml").write_text(
         """
 [metadata_groups]
@@ -149,7 +145,7 @@ broker = ["xp", "ibkr"]
         encoding="utf-8",
     )
 
-    config = load_reporting_config(ledger_path)
+    config = load_reporting_config(tmp_path)
 
     assert len(config.grouping.metadata_groups) == 1
     assert config.grouping.metadata_groups[0].name == "broker"

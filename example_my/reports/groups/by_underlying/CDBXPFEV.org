@@ -1,7 +1,0 @@
-* by_underlying/CDBXPFEV
-** Cash Flows
-
-         date   amount currency  is_dividend source investment                              transaction
-0  2022-11-25 -2000.00      BRL        False   cash       None  COMPRA CDB | CDB BANCO XP SA - FEV/2023
-1  2023-02-24  2068.31      BRL        False   cash       None              RESGATE CDB FLU CDB422I0HTJ
-2  2023-02-24   -15.37      BRL        False   cash       None         IR - RESGATE CDB FLU CDB422I0HTJ

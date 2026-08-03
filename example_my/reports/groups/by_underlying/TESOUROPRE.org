@@ -1,7 +1,0 @@
-* by_underlying/TESOUROPRE
-** Cash Flows
-
-         date   amount currency  is_dividend source investment                                 transaction
-0  2022-11-29 -2686.41      BRL        False   cash       None  COMPRA TESOURO DIRETO CLIENTES PRÉ 13,64 %
-1  2025-01-02  3496.84      BRL        False   cash       None                   LIQUIDAÇÃO TESOURO DIRETO
-2  2025-01-02  -123.54      BRL        False   cash       None                             IRPF S/ TITULOS

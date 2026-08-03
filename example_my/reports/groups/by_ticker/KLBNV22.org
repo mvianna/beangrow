@@ -1,6 +1,0 @@
-* by_ticker/KLBNV22
-** Cash Flows
-
-         date  amount currency  is_dividend source                            investment           transaction
-0  2026-06-16  710.09      BRL        False   cash                                   NaN  Venda de KLBNV22 UNT
-1  2026-07-11 -672.00      BRL        False  close  Assets:Investimentos:Variável:Necton                      

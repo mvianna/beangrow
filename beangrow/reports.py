@@ -117,7 +117,12 @@ def render_table(
     for row in table.rows:
         fprint("<tr>")
         for value in row:
-            if isinstance(value, float) and floatfmt:
+            # None means a genuinely undefined value (see returns.py's "0
+            # must mean zero, never undefined" design principle) -- render
+            # as "-", not Python's literal "None" string.
+            if value is None:
+                value = "-"  # noqa: PLW2901
+            elif isinstance(value, float) and floatfmt:
                 value = floatfmt.format(value)  # noqa: PLW2901
             fprint(f"<td>{value}</td>")
         fprint("</tr>")
@@ -495,7 +500,7 @@ def plot_flows(  # noqa: PLR0915, PLR0913
     target_currency: Currency,
     flows: List[CashFlow],
     transactions: data.Entries,
-    returns_rate: float,
+    returns_rate: Optional[float],
 ) -> Dict[str, str]:
     """Produce plots from cash flows and returns, and more."""
 
@@ -530,10 +535,14 @@ def plot_flows(  # noqa: PLR0915, PLR0913
     plt.savefig(filename)
     plt.close(fig)
 
-    # Render cumulative cash flows, with returns growth.
+    # Render cumulative cash flows, with returns growth. Skipped (same as the
+    # "no dates at all" case below) when returns_rate is undefined -- there's
+    # no rate to project a curve at, and outplots simply won't have a
+    # "cumvalue" key; write_returns_html's `if "cumvalue" in plots` already
+    # handles that absence gracefully.
     lw = 0.8
 
-    if sorted_dates:
+    if sorted_dates and returns_rate is not None:
         date_min = sorted_dates[0] - datetime.timedelta(days=1)
         date_max = sorted_dates[-1]
         num_days = (date_max - date_min).days

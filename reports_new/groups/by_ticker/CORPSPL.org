@@ -1,6 +1,0 @@
-* by_ticker/CORPSPL
-** Cash Flows
-
-         date  amount currency  is_dividend source                investment     transaction
-0  2023-08-02  -110.0      USD        False   cash                      None  Buy 50 CORPSPL
-1  2026-07-11    50.0      USD        False  close  Assets:US:ETrade:CORPSPL                

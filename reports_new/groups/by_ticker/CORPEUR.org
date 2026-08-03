@@ -1,6 +1,0 @@
-* by_ticker/CORPEUR
-** Cash Flows
-
-         date  amount currency  is_dividend source investment       transaction
-0  2023-02-01  -110.0      EUR        False   cash       None   Buy 100 CORPEUR
-1  2023-06-01    90.0      EUR        False   cash       None  Sell 100 CORPEUR

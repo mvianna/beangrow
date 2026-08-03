@@ -1,6 +1,6 @@
 # Python artifacts
 /.coverage
-/.pycache
+__pycache__/
 /.pytest_cache
 /.venv
 /dist
@@ -12,3 +12,7 @@
 
 # Nix artifacts
 /result
+
+# Personal reporting config (real broker/account regex rules); the shipped
+# example config lives at example/returns_reporting.toml instead.
+/returns_reporting.toml

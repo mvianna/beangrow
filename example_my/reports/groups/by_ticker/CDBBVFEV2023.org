@@ -1,7 +1,0 @@
-* by_ticker/CDBBVFEV2023
-** Cash Flows
-
-         date   amount currency  is_dividend source investment                                       transaction
-0  2022-11-25 -3281.23      BRL        False   cash       None  COMPRA CDB1222XTO0 | CDB BANCO BV S/A - FEV/2023
-1  2023-02-16  3392.46      BRL        False   cash       None                       RESGATE CDB FLU CDB1222XTO0
-2  2023-02-16   -25.03      BRL        False   cash       None                  IR - RESGATE CDB FLU CDB1222XTO0

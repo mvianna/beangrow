@@ -31,6 +31,14 @@ from beangrow import returns as returnslib
 Date = datetime.date
 
 
+def _load_ledger_via_beancount_loader(ledger_path: str):
+    """Superseded by LedgerIndex.load_ledger() below. Kept for diff visibility; not called."""
+    entries, _, options_map = loader.load_file(ledger_path)
+    accounts = getters.get_accounts(entries)
+    dcontext = options_map['dcontext']
+    return entries, accounts, dcontext
+
+
 def main():
     """Top-level function."""
     parser = argparse.ArgumentParser(description=__doc__.strip())
@@ -77,7 +85,12 @@ def main():
 
     # Load the example file.
     logging.info("Reading ledger: %s", args.ledger)
-    entries, _, options_map = loader.load_file(args.ledger)
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "common_dashboards"))
+    from ledger_index import LedgerIndex
+
+    entries, _errors, options_map = LedgerIndex(args.ledger).load_ledger()
     accounts = getters.get_accounts(entries)
     dcontext = options_map['dcontext']
 

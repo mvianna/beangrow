@@ -1,7 +1,0 @@
-* by_ticker/BBDC4
-** Cash Flows
-
-         date   amount currency  is_dividend source investment             transaction
-0  2026-05-15 -1769.00      BRL        False   cash       None      Compra de BBDC4 PN
-1  2026-06-19  1750.98      BRL        False   cash       None  Exercício de BBDCR200E
-2  2026-06-19   -30.00      BRL        False  other       None  Exercício de BBDCR200E

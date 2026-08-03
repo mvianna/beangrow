@@ -1,6 +1,0 @@
-* by_underlying/LCABOCOMSET
-** Cash Flows
-
-         date    amount currency  is_dividend source investment                                                 transaction
-0  2025-01-09 -19535.11      BRL        False   cash       None      COMPRA 24I02532519 | LCA BANCO BOCOM BBM SA - SET/2025
-1  2025-09-30  21171.00      BRL        False   cash       None  Vencimento 24I02532519 | LCA BANCO BOCOM BBM SA - SET/2025

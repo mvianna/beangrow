@@ -1,0 +1,161 @@
+[table]
+# Columns visible by default when the page first loads. All configured
+# columns below remain toggleable in the UI regardless of this list.
+default_visible = ["group_key", "member_count", "flow_count", "first_date", "last_date", "share", "return_total", "irr_total", "dietz_total"]
+
+[[table.columns]]
+name = "group_key"
+label = "Group"
+type = "string"
+function = "col_group_key"
+
+[[table.columns]]
+name = "member_count"
+label = "Investments"
+type = "number"
+format = "%d"
+function = "col_member_count"
+
+[[table.columns]]
+name = "flow_count"
+label = "Transactions"
+type = "number"
+format = "%d"
+function = "col_flow_count"
+
+[[table.columns]]
+name = "first_date"
+label = "First date"
+type = "date"
+format = "%Y-%m-%d"
+function = "col_first_date"
+
+[[table.columns]]
+name = "last_date"
+label = "Last date"
+type = "date"
+format = "%Y-%m-%d"
+function = "col_last_date"
+
+[[table.columns]]
+name = "currency"
+label = "Currency"
+type = "string"
+function = "col_target_currency"
+
+[[table.columns]]
+name = "share"
+label = "Share"
+type = "percent"
+format = "%.2f"
+function = "col_share"
+
+[[table.columns]]
+name = "return_total"
+label = "Return"
+type = "percent"
+format = "%.2f"
+function = "col_return_total"
+
+[[table.columns]]
+name = "irr_total"
+label = "IRR"
+type = "percent"
+format = "%.2f"
+function = "col_irr_total"
+
+[[table.columns]]
+name = "irr_exdiv"
+label = "IRR (ex-div)"
+type = "percent"
+format = "%.2f"
+function = "col_irr_exdiv"
+
+[[table.columns]]
+name = "irr_div"
+label = "IRR (div contribution)"
+type = "percent"
+format = "%.2f"
+function = "col_irr_div"
+
+[[table.columns]]
+name = "dietz_total"
+label = "Modified Dietz"
+type = "percent"
+format = "%.2f"
+function = "col_dietz_total"
+
+[[table.columns]]
+name = "dietz_exdiv"
+label = "Dietz (ex-div)"
+type = "percent"
+format = "%.2f"
+function = "col_dietz_exdiv"
+
+[[table.columns]]
+name = "dietz_div"
+label = "Dietz (div contribution)"
+type = "percent"
+format = "%.2f"
+function = "col_dietz_div"
+
+# --- The one surviving true filter: a date-range window. It narrows the
+# window truncate_and_merge_cash_flows uses for each row's IRR/Dietz
+# computation; it never clips the chart (chart curves always show a
+# selected row's full transaction history).
+[date_filter]
+name = "date"
+label = "Date range"
+
+# --- Grouping: exactly one dimension is active at a time. 'default' names
+# the dimension active on first page load; each dimension's own
+# default_selected names which of *its* group keys are pre-checked for the
+# chart on first load (keys are dimension-specific: tickers for 'asset',
+# investment ids for 'investment_id', the literal 'portfolio' for
+# 'whole_portfolio'), so the chart is never empty before you touch anything.
+#
+# 'strategy' and 'sector' are structurally wired up but not backed by any
+# real investment_id -> category mapping yet (future work): their grouping
+# functions classify every account-asset-dimension investment into one
+# "Other" catch-all (there's nothing finer to classify by yet) and still
+# exclude investment_id-dimension investments (scoped the same way
+# 'asset'/'whole_portfolio' are, to avoid double-counting a tagged
+# transaction under both its tag and its account-asset home).
+[grouping]
+default = "investment_id"
+
+[[grouping.dimensions]]
+name = "asset"
+label = "Asset"
+function = "group_by_asset"
+default_selected = ["GLD"]
+
+[[grouping.dimensions]]
+name = "asset_account"
+label = "Asset acct"
+function = "group_by_asset_account"
+default_selected = []
+
+[[grouping.dimensions]]
+name = "investment_id"
+label = "Investment ID"
+function = "group_by_investment_id"
+default_selected = ["gld"]
+
+[[grouping.dimensions]]
+name = "whole_portfolio"
+label = "Whole portfolio"
+function = "group_by_whole_portfolio"
+default_selected = ["portfolio"]
+
+[[grouping.dimensions]]
+name = "strategy"
+label = "Strategy"
+function = "group_by_strategy_stub"
+default_selected = []
+
+[[grouping.dimensions]]
+name = "sector"
+label = "Sector"
+function = "group_by_sector_stub"
+default_selected = []

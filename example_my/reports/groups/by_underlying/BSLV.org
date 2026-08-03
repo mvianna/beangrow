@@ -1,9 +1,0 @@
-* by_underlying/BSLV
-** Cash Flows
-
-         date   amount currency  is_dividend source                        investment                        transaction
-0  2026-02-02 -4884.00      BRL        False   cash                               NaN  Compra de SILVER TRUST BSLV39 DRE
-1  2026-02-02 -9768.00      BRL        False   cash                               NaN  Compra de SILVER TRUST BSLV39 DRE
-2  2026-02-02 -4810.00      BRL        False   cash                               NaN  Compra de SILVER TRUST BSLV39 DRE
-3  2026-04-23  8462.64      BRL        False   cash                               NaN          Venda de SILVER TRUST DRE
-4  2026-07-11  8462.64      BRL        False  close  Assets:Investimentos:Variável:Xp                                   

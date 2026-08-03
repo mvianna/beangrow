@@ -1,6 +1,0 @@
-* by_ticker/ROXOS125
-** Cash Flows
-
-         date  amount currency  is_dividend source                            investment        transaction
-0  2026-04-17  118.17      BRL        False   cash                                  None  Venda de ROXOS125
-1  2026-07-11 -120.00      BRL        False  close  Assets:Investimentos:Variável:Necton                   

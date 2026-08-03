@@ -56,7 +56,7 @@ def _load_entries(ledger_text: str):
 
 def test_normalize_exercise_transactions_splits_supported_candidate(tmp_path: Path) -> None:
     _write_reporting_config(tmp_path)
-    reporting_config = load_reporting_config(tmp_path / "ledger.beancount")
+    reporting_config = load_reporting_config(tmp_path)
     entries = _load_entries(LEDGER_TEMPLATE.format(option_price_suffix=" @ 0.24 BRL"))
 
     normalized_entries = normalize_exercise_transactions(entries, reporting_config)
@@ -93,7 +93,7 @@ def test_normalize_exercise_transactions_logs_and_keeps_unsplittable_candidate(
     caplog: pytest.LogCaptureFixture,
 ) -> None:
     _write_reporting_config(tmp_path)
-    reporting_config = load_reporting_config(tmp_path / "ledger.beancount")
+    reporting_config = load_reporting_config(tmp_path)
     entries = _load_entries(LEDGER_TEMPLATE.format(option_price_suffix=""))
 
     with caplog.at_level("WARNING"):

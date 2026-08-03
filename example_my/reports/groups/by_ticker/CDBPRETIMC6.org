@@ -1,6 +1,0 @@
-* by_ticker/CDBPRETIMC6
-** Cash Flows
-
-Empty DataFrame
-Columns: [date, amount, currency, is_dividend, source, investment, transaction]
-Index: []

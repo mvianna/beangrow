@@ -26,20 +26,52 @@ from beangrow.config_new import load_reporting_config, render_output_dir
 
 
 def emit_progress(message: str) -> None:
-    """Print a concise progress message for long-running stages."""
+    """Print a concise progress message for long-running stages, and mirror
+    it into the log file so it's visible alongside the debug trace."""
     print(f"INFO: {message}")
+    logging.info(message)
 
 
-def ensure_file_logging(output_dir: str) -> None:
-    """Mirror root logger messages to a log file inside the output directory."""
+def setup_logging(output_dir: str, verbosity: int) -> Path:
+    """Configure root logging.
+
+    Console output respects -v/-vv (WARNING / INFO / DEBUG), but the
+    beangrow.log file written into output_dir always captures full DEBUG
+    detail regardless of verbosity flags, so a run can be inspected after
+    the fact (e.g. why an exercise transaction wasn't split, or how a
+    transaction's cash flows were derived) without having to know in
+    advance that -vv was needed.
+    """
+    console_level = {0: logging.WARNING, 1: logging.INFO}.get(verbosity, logging.DEBUG)
+
     root_logger = logging.getLogger()
+    root_logger.setLevel(logging.DEBUG)
+
+    console_handler = logging.StreamHandler()
+    console_handler.setLevel(console_level)
+    console_handler.setFormatter(logging.Formatter("%(levelname)-8s %(message)s"))
+    root_logger.addHandler(console_handler)
+
     log_path = Path(output_dir).resolve() / "beangrow.log"
-    for handler in root_logger.handlers:
-        if isinstance(handler, logging.FileHandler) and Path(handler.baseFilename) == log_path:
-            return
-    file_handler = logging.FileHandler(log_path, encoding="utf-8")
-    file_handler.setFormatter(logging.Formatter("%(levelname)-8s: %(message)s"))
+    file_handler = logging.FileHandler(log_path, mode="w", encoding="utf-8")
+    file_handler.setLevel(logging.DEBUG)
+    file_handler.setFormatter(logging.Formatter(
+        "%(asctime)s %(levelname)-8s [%(module)s:%(funcName)s:%(lineno)d] %(message)s"))
     root_logger.addHandler(file_handler)
+
+    # Silence noisy third-party debug chatter that would otherwise drown out
+    # our own DEBUG-level trace in the log file.
+    logging.getLogger("matplotlib.font_manager").setLevel(logging.WARNING)
+
+    return log_path
+
+
+def _load_ledger_via_beancount_loader(ledger_path: str):
+    """Superseded by LedgerIndex.load_ledger() below. Kept for diff visibility; not called."""
+    entries, _, options_map = loader.load_file(ledger_path)
+    accounts = getters.get_accounts(entries)
+    dcontext = options_map['dcontext']
+    return entries, accounts, dcontext
 
 
 def main():
@@ -56,8 +88,10 @@ def main():
     parser.add_argument('filter_reports', nargs='*',
                         help="Optional names of specific subset of reports to analyze.")
 
-    parser.add_argument('-v', '--verbose', action='store_true',
-                        help='Verbose mode')
+    parser.add_argument('-v', '--verbose', action='count', default=0,
+                        help=("Increase console verbosity: -v for INFO, -vv for DEBUG. "
+                              "The full DEBUG trace is always written to "
+                              "<output>/beangrow.log regardless of this flag."))
 
     parser.add_argument('-d', '--days-price-threshold', action='store', type=int,
                         default=5,
@@ -106,27 +140,35 @@ def main():
             else:
                 filter_reports = args.filter_reports
 
-    if args.verbose:
-        logging.basicConfig(level=logging.INFO, format='%(levelname)-8s: %(message)s')
-        logging.getLogger('matplotlib.font_manager').disabled = False
-
     # Figure out end date.
     end_date = args.end_date or datetime.date.today()
 
-    # Load the ledger file.
-    logging.info("Reading ledger: %s", args.ledger)
-    entries, _, options_map = loader.load_file(args.ledger)
-    accounts = getters.get_accounts(entries)
-    # ic(accounts)
-    dcontext = options_map['dcontext']
     ledger_path = Path(args.ledger).resolve()
 
-    # Load reporting config (TOML)
-    reporting_config = load_reporting_config(ledger_path)
+    # Load reporting config (TOML), from the beangrow package directory --
+    # one config applies regardless of which ledger is being processed. This
+    # doesn't need the parsed entries, so we can determine the output
+    # directory -- and set up logging -- before loading the ledger itself.
+    reporting_config = load_reporting_config()
 
     # Determine output directory
     if not output_dir:
         output_dir = render_output_dir(reporting_config.output_dir, ledger_path)
+
+    os.makedirs(output_dir, exist_ok=True)
+    log_path = setup_logging(output_dir, args.verbose)
+    logging.info("Full debug trace is being written to: %s", log_path)
+
+    # Load the ledger file.
+    logging.info("Reading ledger: %s", args.ledger)
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "common_dashboards"))
+    from ledger_index import LedgerIndex
+
+    entries, _errors, options_map = LedgerIndex(args.ledger).load_ledger()
+    accounts = getters.get_accounts(entries)
+    # ic(accounts)
+    dcontext = options_map['dcontext']
 
     # Load or infer config
     config = None
@@ -135,7 +177,7 @@ def main():
         config = configlib.read_config(config_path, filter_reports, accounts)
     else:
         logging.info("No config provided, inferring automatically...")
-        config = configure.infer_configuration(entries, options_map, ledger_path, None)
+        config = configure.infer_configuration(entries, options_map, None)
 
     # ic(config)
     emit_progress(
@@ -143,8 +185,6 @@ def main():
         f"{len(config.investments.investment)} investments and "
         f"{len(config.groups.group)} report groups."
     )
-    os.makedirs(output_dir, exist_ok=True)
-    ensure_file_logging(output_dir)
     with open(path.join(output_dir, "config.pbtxt"), "w") as efile:
         print(config, file=efile)
 

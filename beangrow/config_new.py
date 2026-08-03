@@ -294,9 +294,19 @@ def _load_grouping_metadata_groups(grouping_data: Dict[str, object]) -> List[Met
     return groups
 
 
-def load_reporting_config(ledger_path: Path) -> ReportingConfig:
-    """Load returns_reporting.toml from the same directory as the ledger."""
-    config_path = ledger_path.parent / "returns_reporting.toml"
+# The repo root (one level above this file's package directory, i.e.
+# .../beangrow/, not .../beangrow/beangrow/), where returns_reporting.toml
+# lives alongside pyproject.toml.
+CONFIG_DIR = Path(__file__).resolve().parent.parent
+
+
+def load_reporting_config(config_dir: Optional[Path] = None) -> ReportingConfig:
+    """Load returns_reporting.toml from the beangrow repo root.
+
+    A single config applies regardless of which ledger is being processed;
+    pass config_dir to look elsewhere (mainly for tests).
+    """
+    config_path = (config_dir or CONFIG_DIR) / "returns_reporting.toml"
 
     if not config_path.exists():
         # Use default config if file doesn't exist
@@ -521,7 +531,7 @@ def load_backward_compatible_config(
     from beangrow.config_pb2 import Config, InvestmentConfig, GroupConfig
 
     # First try to use new TOML config to generate proto config
-    reporting_config = load_reporting_config(ledger_path)
+    reporting_config = load_reporting_config()
 
     # For now, create an empty proto config (we'll build it properly later)
     config = Config()

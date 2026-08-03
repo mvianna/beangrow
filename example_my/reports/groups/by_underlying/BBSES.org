@@ -1,6 +1,0 @@
-* by_underlying/BBSES
-** Cash Flows
-
-         date  amount currency  is_dividend source investment            transaction
-0  2026-04-16  429.42      BRL        False   cash       None   Venda de BBSES356 ON
-1  2026-06-18   28.36      BRL        False   cash       None  Compra de BBSES356 ON

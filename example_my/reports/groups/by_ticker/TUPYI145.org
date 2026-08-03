@@ -1,6 +1,0 @@
-* by_ticker/TUPYI145
-** Cash Flows
-
-         date  amount currency  is_dividend source                            investment            transaction
-0  2026-03-11 -337.66      BRL        False   cash                                   NaN  Compra de TUPYI145 ON
-1  2026-07-11  334.00      BRL        False  close  Assets:Investimentos:Variável:Necton                       

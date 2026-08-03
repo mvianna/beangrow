@@ -1,7 +1,0 @@
-* by_ticker/BBDCR200
-** Cash Flows
-
-         date   amount currency  is_dividend source                            investment             transaction
-0  2026-05-26   -31.54      BRL        False   cash                                  None   Compra de BBDCR200 PN
-1  2026-06-19  1750.98      BRL        False   cash                                  None  Exercício de BBDCR200E
-2  2026-07-11 -1717.00      BRL        False  close  Assets:Investimentos:Variável:Necton                        

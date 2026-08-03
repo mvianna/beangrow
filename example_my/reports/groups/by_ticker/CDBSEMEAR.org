@@ -1,7 +1,0 @@
-* by_ticker/CDBSEMEAR
-** Cash Flows
-
-         date   amount currency  is_dividend source investment                                                                                transaction
-0  2021-09-20 -5050.00      BRL        False   cash       None  Investimento renda fixa CDB BANCO SEMEAR 105% CDI resgate a partir de __ e vencimentos em
-1  2024-09-09  7143.02      BRL        False   cash       None                                                        Resgate renda fixa CDB BANCO SEMEAR
-2  2024-09-09  -313.95      BRL        False   cash       None                                                  IR do resgate renda fixa CDB BANCO SEMEAR

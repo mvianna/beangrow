@@ -1,6 +1,0 @@
-* by_ticker/LWSAH450
-** Cash Flows
-
-         date  amount currency  is_dividend source                            investment            transaction
-0  2026-04-24  -270.0      BRL        False   cash                                  None  Compra de LWSAH450 ON
-1  2026-07-11   270.0      BRL        False  close  Assets:Investimentos:Variável:Necton                       

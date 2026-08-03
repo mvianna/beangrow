@@ -1,7 +1,0 @@
-* by_ticker/GGBRR200
-** Cash Flows
-
-         date  amount currency  is_dividend source investment            transaction
-0  2026-03-11  328.37      BRL        False   cash       None   Venda de GGBRR200 PN
-1  2026-05-04  -12.00      BRL        False   cash       None  Compra de GGBRR200 PN
-2  2026-05-08  -10.19      BRL        False   cash       None  Compra de GGBRR200 PN
