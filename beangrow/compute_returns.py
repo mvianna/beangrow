@@ -162,7 +162,7 @@ def main():
     # Load the ledger file.
     logging.info("Reading ledger: %s", args.ledger)
     import sys
-    sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "common_dashboards"))
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "common_dashboards"))
     from ledger_index import LedgerIndex
 
     entries, _errors, options_map = LedgerIndex(args.ledger).load_ledger()
