@@ -56,7 +56,6 @@ license-files = []
 beangrow-returns = "beangrow.compute_returns:main"
 beangrow-prices = "beangrow.download_prices:main"
 beangrow-prices-file = "beangrow.download_prices_from_file:main"
-beangrow-explore = "beangrow.explore_returns:main"
 
 [tool.black]
 line-length = 88
